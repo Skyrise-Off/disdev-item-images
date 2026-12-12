@@ -2,15 +2,14 @@
 title: "Outils"
 permalink: /fr/tools/
 lang: fr
-alt_url: /tools/
+path_key: "tools/"
 nav_exclude: true
 search_exclude: true
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/tools/' | relative_url }}" hreflang="en" lang="en">English</a>
+{% include lang-menu.html inline=true %}
 
-
-<nav class="fr-crumbs" aria-label="Fil d'Ariane"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <span>Outils</span></nav>
+<nav class="crumbs" aria-label="Accueil"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <span>Outils</span></nav>
 
 # Outils
 
@@ -18,7 +17,7 @@ Perceuse et kit de crochetage · 2 objets. Cliquez sur une icône pour l'agrandi
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrer par nom…" aria-label="Filtrer par nom…"></div>
 
-<div class="item-grid" data-lang="fr">
+<div class="item-grid" data-text='{"close":"Fermer","prev":"Objet précédent","next":"Objet suivant","copy":"Copier le nom","copied":"Copié !","png":"Télécharger PNG","full":"Grand format","copyFor":"Copier l&#39;objet pour"}'>
 <div class="item-card" id="lockpick_set" data-name="lockpick_set" data-cat="tools" data-icon="{{ '/images/tools/lockpick_set.png' | relative_url }}"><button type="button" class="item-media" aria-label="lockpick_set"><img src="{{ '/images/tools/lockpick_set.png' | relative_url }}" alt="lockpick_set" loading="lazy" width="256" height="256"></button><code class="item-name" title="lockpick_set">lockpick_set</code><a class="btn btn-primary item-download" href="{{ '/images/tools/lockpick_set.png' | relative_url }}" download="lockpick_set.png">Télécharger PNG</a><span class="item-secondary"><button type="button" class="btn item-copy" data-copy="lockpick_set" data-done="Copié !">Copier le nom</button></span></div>
 <div class="item-card" id="power_drill" data-name="power_drill" data-cat="tools" data-icon="{{ '/images/tools/power_drill.png' | relative_url }}" data-full="{{ '/images/tools/sources/power_drill.png' | relative_url }}"><button type="button" class="item-media" aria-label="power_drill"><img src="{{ '/images/tools/power_drill.png' | relative_url }}" alt="power_drill" loading="lazy" width="256" height="256"></button><code class="item-name" title="power_drill">power_drill</code><a class="btn btn-primary item-download" href="{{ '/images/tools/power_drill.png' | relative_url }}" download="power_drill.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/tools/sources/power_drill.png' | relative_url }}" download="power_drill.png">Grand format</a><button type="button" class="btn item-copy" data-copy="power_drill" data-done="Copié !">Copier le nom</button></span></div>
 </div>

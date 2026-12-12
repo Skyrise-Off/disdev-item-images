@@ -76,15 +76,28 @@ $dd-shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 32px rgba(0, 0, 0, 0.35);
 .lightbox-snippets span { width: 100%; font-size: 0.75rem; color: $grey-lt-300; text-align: center; }
 @keyframes lightbox-fade { from { opacity: 0; } to { opacity: 1; } }
 
-// ---- Language switch, French breadcrumb, banner -----------------------------------------
-.lang-switch { align-self: center; margin-right: 1rem; padding: 0.2em 0.9em; border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 999px; font-size: 0.8rem; white-space: nowrap; }
-.lang-switch--inline { display: none; }
-.fr-crumbs { margin-bottom: 1rem; font-size: 0.8rem; color: $grey-lt-300; }
+// ---- Logo, language menu, breadcrumb, banner ----------------------------------------------
+.site-title { display: flex; align-items: center; gap: 10px; }
+.site-logo-img { flex: none; width: 32px; height: 32px; }
+.site-title-text { font-size: 1.05rem; font-weight: 600; line-height: 1.2; }
+.lang-menu { position: relative; align-self: center; margin-right: 1rem; }
+.lang-menu summary { display: flex; align-items: center; gap: 6px; min-height: 32px; padding: 0.2em 0.8em; border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 999px; color: $link-color; font-size: 0.8rem; white-space: nowrap; cursor: pointer; list-style: none; }
+.lang-menu summary::-webkit-details-marker { display: none; }
+.lang-menu summary::after { content: ""; width: 6px; height: 6px; margin-left: 2px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+.lang-menu summary:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+.lang-menu-list { position: absolute; right: 0; z-index: 20; min-width: 190px; max-height: min(420px, 70dvh); overflow: auto; overscroll-behavior: contain; margin: 6px 0 0; padding: 6px; border: 1px solid $dd-edge; border-radius: 12px; background: $dd-surface; box-shadow: $dd-shadow-hover; list-style: none; }
+.lang-menu-list li { margin: 0; padding: 0; }
+.lang-menu-list li::before { content: none; }
+.lang-menu-list a { display: block; padding: 6px 10px; border-radius: 6px; color: $body-text-color; font-size: 0.85rem; text-decoration: none; }
+.lang-menu-list a[aria-current] { background: rgba($link-color, 0.18); color: #fff; font-weight: 600; }
+@media (hover: hover) { .lang-menu-list a:hover { background: rgba(255, 255, 255, 0.06); color: #fff; } }
+.lang-menu--inline { display: none; }
+.crumbs { margin-bottom: 1rem; font-size: 0.8rem; color: $grey-lt-300; }
 .home-banner { display: block; width: 100%; height: auto; margin-bottom: 1rem; border-radius: 16px; }
 
 // ---- Small screens: two columns, visible language switch --------------------------------
 @media (max-width: 49.99rem) {
-  .lang-switch--inline { display: inline-block; float: right; margin: 0 0 0.5rem 0.5rem; }
+  .lang-menu--inline { display: block; float: right; margin: 0 0 0.5rem 0.5rem; }
   .dd-cards, .item-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .dd-card-title { font-size: 0.9rem; }
   .dd-card-text { font-size: 0.75rem; }

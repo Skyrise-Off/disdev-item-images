@@ -2,15 +2,14 @@
 title: "Munitions et police scientifique"
 permalink: /fr/ammo-forensics/
 lang: fr
-alt_url: /ammo-forensics/
+path_key: "ammo-forensics/"
 nav_exclude: true
 search_exclude: true
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/ammo-forensics/' | relative_url }}" hreflang="en" lang="en">English</a>
+{% include lang-menu.html inline=true %}
 
-
-<nav class="fr-crumbs" aria-label="Fil d'Ariane"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <span>Munitions et police scientifique</span></nav>
+<nav class="crumbs" aria-label="Accueil"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <span>Munitions et police scientifique</span></nav>
 
 # Munitions et police scientifique
 
@@ -18,7 +17,7 @@ Douilles par calibre et sachet de preuve · 10 objets. Cliquez sur une icône po
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrer par nom…" aria-label="Filtrer par nom…"></div>
 
-<div class="item-grid" data-lang="fr">
+<div class="item-grid" data-text='{"close":"Fermer","prev":"Objet précédent","next":"Objet suivant","copy":"Copier le nom","copied":"Copié !","png":"Télécharger PNG","full":"Grand format","copyFor":"Copier l&#39;objet pour"}'>
 <div class="item-card" id="bullet_casing" data-name="bullet_casing" data-cat="ammo-forensics" data-icon="{{ '/images/ammo-forensics/bullet_casing.png' | relative_url }}"><button type="button" class="item-media" aria-label="bullet_casing"><img src="{{ '/images/ammo-forensics/bullet_casing.png' | relative_url }}" alt="bullet_casing" loading="lazy" width="256" height="256"></button><code class="item-name" title="bullet_casing">bullet_casing</code><a class="btn btn-primary item-download" href="{{ '/images/ammo-forensics/bullet_casing.png' | relative_url }}" download="bullet_casing.png">Télécharger PNG</a><span class="item-secondary"><button type="button" class="btn item-copy" data-copy="bullet_casing" data-done="Copié !">Copier le nom</button></span></div>
 <div class="item-card" id="casing_45acp" data-name="casing_45acp" data-cat="ammo-forensics" data-icon="{{ '/images/ammo-forensics/casing_45acp.png' | relative_url }}" data-full="{{ '/images/ammo-forensics/sources/casing_45acp.png' | relative_url }}"><button type="button" class="item-media" aria-label="casing_45acp"><img src="{{ '/images/ammo-forensics/casing_45acp.png' | relative_url }}" alt="casing_45acp" loading="lazy" width="256" height="256"></button><code class="item-name" title="casing_45acp">casing_45acp</code><a class="btn btn-primary item-download" href="{{ '/images/ammo-forensics/casing_45acp.png' | relative_url }}" download="casing_45acp.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/ammo-forensics/sources/casing_45acp.png' | relative_url }}" download="casing_45acp.png">Grand format</a><button type="button" class="btn item-copy" data-copy="casing_45acp" data-done="Copié !">Copier le nom</button></span></div>
 <div class="item-card" id="casing_50ae" data-name="casing_50ae" data-cat="ammo-forensics" data-icon="{{ '/images/ammo-forensics/casing_50ae.png' | relative_url }}" data-full="{{ '/images/ammo-forensics/sources/casing_50ae.png' | relative_url }}"><button type="button" class="item-media" aria-label="casing_50ae"><img src="{{ '/images/ammo-forensics/casing_50ae.png' | relative_url }}" alt="casing_50ae" loading="lazy" width="256" height="256"></button><code class="item-name" title="casing_50ae">casing_50ae</code><a class="btn btn-primary item-download" href="{{ '/images/ammo-forensics/casing_50ae.png' | relative_url }}" download="casing_50ae.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/ammo-forensics/sources/casing_50ae.png' | relative_url }}" download="casing_50ae.png">Grand format</a><button type="button" class="btn item-copy" data-copy="casing_50ae" data-done="Copié !">Copier le nom</button></span></div>

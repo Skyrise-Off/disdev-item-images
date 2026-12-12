@@ -4,11 +4,10 @@ nav_order: 2
 parent: "Keys"
 permalink: /keys/motorcycle/
 lang: en
-alt_url: /fr/keys/motorcycle/
+path_key: "keys/motorcycle/"
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/fr/keys/motorcycle/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
-
+{% include lang-menu.html inline=true %}
 
 # Motorcycle keys
 
@@ -16,7 +15,7 @@ Motorcycle keys by brand · 8 items. Click an icon to see it large. **Download P
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filter by name…" aria-label="Filter by name…"></div>
 
-<div class="item-grid" data-lang="en">
+<div class="item-grid" data-text='{"close":"Close","prev":"Previous item","next":"Next item","copy":"Copy name","copied":"Copied!","png":"Download PNG","full":"Full size","copyFor":"Copy item for"}'>
 <div class="item-card" id="motorcycle_key_dinka" data-name="motorcycle_key_dinka" data-cat="keys" data-icon="{{ '/images/keys/motorcycle/motorcycle_key_dinka.png' | relative_url }}" data-full="{{ '/images/keys/motorcycle/sources/motorcycle_key_dinka.png' | relative_url }}"><button type="button" class="item-media" aria-label="motorcycle_key_dinka"><img src="{{ '/images/keys/motorcycle/motorcycle_key_dinka.png' | relative_url }}" alt="motorcycle_key_dinka" loading="lazy" width="256" height="256"></button><code class="item-name" title="motorcycle_key_dinka">motorcycle_key_dinka</code><a class="btn btn-primary item-download" href="{{ '/images/keys/motorcycle/motorcycle_key_dinka.png' | relative_url }}" download="motorcycle_key_dinka.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/motorcycle/sources/motorcycle_key_dinka.png' | relative_url }}" download="motorcycle_key_dinka.png">Full size</a><button type="button" class="btn item-copy" data-copy="motorcycle_key_dinka" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="motorcycle_key_lcc" data-name="motorcycle_key_lcc" data-cat="keys" data-icon="{{ '/images/keys/motorcycle/motorcycle_key_lcc.png' | relative_url }}" data-full="{{ '/images/keys/motorcycle/sources/motorcycle_key_lcc.png' | relative_url }}"><button type="button" class="item-media" aria-label="motorcycle_key_lcc"><img src="{{ '/images/keys/motorcycle/motorcycle_key_lcc.png' | relative_url }}" alt="motorcycle_key_lcc" loading="lazy" width="256" height="256"></button><code class="item-name" title="motorcycle_key_lcc">motorcycle_key_lcc</code><a class="btn btn-primary item-download" href="{{ '/images/keys/motorcycle/motorcycle_key_lcc.png' | relative_url }}" download="motorcycle_key_lcc.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/motorcycle/sources/motorcycle_key_lcc.png' | relative_url }}" download="motorcycle_key_lcc.png">Full size</a><button type="button" class="btn item-copy" data-copy="motorcycle_key_lcc" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="motorcycle_key_maibatsu" data-name="motorcycle_key_maibatsu" data-cat="keys" data-icon="{{ '/images/keys/motorcycle/motorcycle_key_maibatsu.png' | relative_url }}" data-full="{{ '/images/keys/motorcycle/sources/motorcycle_key_maibatsu.png' | relative_url }}"><button type="button" class="item-media" aria-label="motorcycle_key_maibatsu"><img src="{{ '/images/keys/motorcycle/motorcycle_key_maibatsu.png' | relative_url }}" alt="motorcycle_key_maibatsu" loading="lazy" width="256" height="256"></button><code class="item-name" title="motorcycle_key_maibatsu">motorcycle_key_maibatsu</code><a class="btn btn-primary item-download" href="{{ '/images/keys/motorcycle/motorcycle_key_maibatsu.png' | relative_url }}" download="motorcycle_key_maibatsu.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/motorcycle/sources/motorcycle_key_maibatsu.png' | relative_url }}" download="motorcycle_key_maibatsu.png">Full size</a><button type="button" class="btn item-copy" data-copy="motorcycle_key_maibatsu" data-done="Copied!">Copy name</button></span></div>

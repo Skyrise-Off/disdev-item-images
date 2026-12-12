@@ -2,7 +2,7 @@
 title: "Accueil"
 permalink: /fr/
 lang: fr
-alt_url: /
+path_key: ""
 nav_exclude: true
 search_exclude: true
 cards: 
@@ -40,8 +40,7 @@ cards:
     text: "Douilles par calibre et sachet de preuve · 10 objets"
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/' | relative_url }}" hreflang="en" lang="en">English</a>
-
+{% include lang-menu.html inline=true %}
 
 # DisDev Item Images
 {: .fs-9 }

@@ -4,11 +4,10 @@ nav_order: 1
 parent: "Keys"
 permalink: /keys/car/
 lang: en
-alt_url: /fr/keys/car/
+path_key: "keys/car/"
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/fr/keys/car/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
-
+{% include lang-menu.html inline=true %}
 
 # Car keys
 
@@ -16,7 +15,7 @@ One key per GTA car brand · 56 items. Click an icon to see it large. **Download
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filter by name…" aria-label="Filter by name…"></div>
 
-<div class="item-grid" data-lang="en">
+<div class="item-grid" data-text='{"close":"Close","prev":"Previous item","next":"Next item","copy":"Copy name","copied":"Copied!","png":"Download PNG","full":"Full size","copyFor":"Copy item for"}'>
 <div class="item-card" id="car_key_albany" data-name="car_key_albany" data-cat="keys" data-icon="{{ '/images/keys/car/car_key_albany.png' | relative_url }}" data-full="{{ '/images/keys/car/sources/car_key_albany.png' | relative_url }}"><button type="button" class="item-media" aria-label="car_key_albany"><img src="{{ '/images/keys/car/car_key_albany.png' | relative_url }}" alt="car_key_albany" loading="lazy" width="256" height="256"></button><code class="item-name" title="car_key_albany">car_key_albany</code><a class="btn btn-primary item-download" href="{{ '/images/keys/car/car_key_albany.png' | relative_url }}" download="car_key_albany.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/car/sources/car_key_albany.png' | relative_url }}" download="car_key_albany.png">Full size</a><button type="button" class="btn item-copy" data-copy="car_key_albany" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="car_key_annis" data-name="car_key_annis" data-cat="keys" data-icon="{{ '/images/keys/car/car_key_annis.png' | relative_url }}" data-full="{{ '/images/keys/car/sources/car_key_annis.png' | relative_url }}"><button type="button" class="item-media" aria-label="car_key_annis"><img src="{{ '/images/keys/car/car_key_annis.png' | relative_url }}" alt="car_key_annis" loading="lazy" width="256" height="256"></button><code class="item-name" title="car_key_annis">car_key_annis</code><a class="btn btn-primary item-download" href="{{ '/images/keys/car/car_key_annis.png' | relative_url }}" download="car_key_annis.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/car/sources/car_key_annis.png' | relative_url }}" download="car_key_annis.png">Full size</a><button type="button" class="btn item-copy" data-copy="car_key_annis" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="car_key_benefactor" data-name="car_key_benefactor" data-cat="keys" data-icon="{{ '/images/keys/car/car_key_benefactor.png' | relative_url }}" data-full="{{ '/images/keys/car/sources/car_key_benefactor.png' | relative_url }}"><button type="button" class="item-media" aria-label="car_key_benefactor"><img src="{{ '/images/keys/car/car_key_benefactor.png' | relative_url }}" alt="car_key_benefactor" loading="lazy" width="256" height="256"></button><code class="item-name" title="car_key_benefactor">car_key_benefactor</code><a class="btn btn-primary item-download" href="{{ '/images/keys/car/car_key_benefactor.png' | relative_url }}" download="car_key_benefactor.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/car/sources/car_key_benefactor.png' | relative_url }}" download="car_key_benefactor.png">Full size</a><button type="button" class="btn item-copy" data-copy="car_key_benefactor" data-done="Copied!">Copy name</button></span></div>

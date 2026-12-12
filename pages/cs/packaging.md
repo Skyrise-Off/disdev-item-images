@@ -1,0 +1,27 @@
+---
+title: "Obaly"
+permalink: /cs/packaging/
+lang: cs
+path_key: "packaging/"
+nav_exclude: true
+search_exclude: true
+---
+
+{% include lang-menu.html inline=true %}
+
+<nav class="crumbs" aria-label="Domů"><a href="{{ '/cs/' | relative_url }}">Domů</a> › <span>Obaly</span></nav>
+
+# Obaly
+
+Sáčky, strečová fólie, plachta a krabice · 5 předmětů. Klikněte na ikonu pro zvětšení. **Stáhnout PNG** dává ikonu inventáře 256 × 256, **Plná velikost** původní obrázek.
+
+<div class="item-filter"><input type="search" class="item-search" placeholder="Filtrovat podle názvu…" aria-label="Filtrovat podle názvu…"></div>
+
+<div class="item-grid" data-text='{"close":"Zavřít","prev":"Předchozí předmět","next":"Další předmět","copy":"Kopírovat název","copied":"Zkopírováno!","png":"Stáhnout PNG","full":"Plná velikost","copyFor":"Kopírovat předmět pro"}'>
+<div class="item-card" id="action_figure_box" data-name="action_figure_box" data-cat="packaging" data-icon="{{ '/images/packaging/action_figure_box.png' | relative_url }}"><button type="button" class="item-media" aria-label="action_figure_box"><img src="{{ '/images/packaging/action_figure_box.png' | relative_url }}" alt="action_figure_box" loading="lazy" width="256" height="256"></button><code class="item-name" title="action_figure_box">action_figure_box</code><a class="btn btn-primary item-download" href="{{ '/images/packaging/action_figure_box.png' | relative_url }}" download="action_figure_box.png">Stáhnout PNG</a><span class="item-secondary"><button type="button" class="btn item-copy" data-copy="action_figure_box" data-done="Zkopírováno!">Kopírovat název</button></span></div>
+<div class="item-card" id="empty_baggies" data-name="empty_baggies" data-cat="packaging" data-icon="{{ '/images/packaging/empty_baggies.png' | relative_url }}" data-full="{{ '/images/packaging/sources/empty_baggies.png' | relative_url }}"><button type="button" class="item-media" aria-label="empty_baggies"><img src="{{ '/images/packaging/empty_baggies.png' | relative_url }}" alt="empty_baggies" loading="lazy" width="256" height="256"></button><code class="item-name" title="empty_baggies">empty_baggies</code><a class="btn btn-primary item-download" href="{{ '/images/packaging/empty_baggies.png' | relative_url }}" download="empty_baggies.png">Stáhnout PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/packaging/sources/empty_baggies.png' | relative_url }}" download="empty_baggies.png">Plná velikost</a><button type="button" class="btn item-copy" data-copy="empty_baggies" data-done="Zkopírováno!">Kopírovat název</button></span></div>
+<div class="item-card" id="stretch_wrap_tape" data-name="stretch_wrap_tape" data-cat="packaging" data-icon="{{ '/images/packaging/stretch_wrap_tape.png' | relative_url }}" data-full="{{ '/images/packaging/sources/stretch_wrap_tape.png' | relative_url }}"><button type="button" class="item-media" aria-label="stretch_wrap_tape"><img src="{{ '/images/packaging/stretch_wrap_tape.png' | relative_url }}" alt="stretch_wrap_tape" loading="lazy" width="256" height="256"></button><code class="item-name" title="stretch_wrap_tape">stretch_wrap_tape</code><a class="btn btn-primary item-download" href="{{ '/images/packaging/stretch_wrap_tape.png' | relative_url }}" download="stretch_wrap_tape.png">Stáhnout PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/packaging/sources/stretch_wrap_tape.png' | relative_url }}" download="stretch_wrap_tape.png">Plná velikost</a><button type="button" class="btn item-copy" data-copy="stretch_wrap_tape" data-done="Zkopírováno!">Kopírovat název</button></span></div>
+<div class="item-card" id="tarp" data-name="tarp" data-cat="packaging" data-icon="{{ '/images/packaging/tarp.png' | relative_url }}" data-full="{{ '/images/packaging/sources/tarp.png' | relative_url }}"><button type="button" class="item-media" aria-label="tarp"><img src="{{ '/images/packaging/tarp.png' | relative_url }}" alt="tarp" loading="lazy" width="256" height="256"></button><code class="item-name" title="tarp">tarp</code><a class="btn btn-primary item-download" href="{{ '/images/packaging/tarp.png' | relative_url }}" download="tarp.png">Stáhnout PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/packaging/sources/tarp.png' | relative_url }}" download="tarp.png">Plná velikost</a><button type="button" class="btn item-copy" data-copy="tarp" data-done="Zkopírováno!">Kopírovat název</button></span></div>
+<div class="item-card" id="toy_box_empty" data-name="toy_box_empty" data-cat="packaging" data-icon="{{ '/images/packaging/toy_box_empty.png' | relative_url }}" data-full="{{ '/images/packaging/sources/toy_box_empty.png' | relative_url }}"><button type="button" class="item-media" aria-label="toy_box_empty"><img src="{{ '/images/packaging/toy_box_empty.png' | relative_url }}" alt="toy_box_empty" loading="lazy" width="256" height="256"></button><code class="item-name" title="toy_box_empty">toy_box_empty</code><a class="btn btn-primary item-download" href="{{ '/images/packaging/toy_box_empty.png' | relative_url }}" download="toy_box_empty.png">Stáhnout PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/packaging/sources/toy_box_empty.png' | relative_url }}" download="toy_box_empty.png">Plná velikost</a><button type="button" class="btn item-copy" data-copy="toy_box_empty" data-done="Zkopírováno!">Kopírovat název</button></span></div>
+</div>
+<p class="item-empty" hidden>Tomuto názvu neodpovídá žádný předmět.</p>

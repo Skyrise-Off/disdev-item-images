@@ -4,11 +4,10 @@ nav_order: 5
 parent: "Keys"
 permalink: /keys/generic/
 lang: en
-alt_url: /fr/keys/generic/
+path_key: "keys/generic/"
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/fr/keys/generic/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
-
+{% include lang-menu.html inline=true %}
 
 # Generic keys
 
@@ -16,7 +15,7 @@ Keys without a brand: remotes, flip keys, tags, door key · 24 items. Click an i
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filter by name…" aria-label="Filter by name…"></div>
 
-<div class="item-grid" data-lang="en">
+<div class="item-grid" data-text='{"close":"Close","prev":"Previous item","next":"Next item","copy":"Copy name","copied":"Copied!","png":"Download PNG","full":"Full size","copyFor":"Copy item for"}'>
 <div class="item-card" id="car_key_blue_rim" data-name="car_key_blue_rim" data-cat="keys" data-icon="{{ '/images/keys/generic/car_key_blue_rim.png' | relative_url }}" data-full="{{ '/images/keys/generic/sources/car_key_blue_rim.png' | relative_url }}"><button type="button" class="item-media" aria-label="car_key_blue_rim"><img src="{{ '/images/keys/generic/car_key_blue_rim.png' | relative_url }}" alt="car_key_blue_rim" loading="lazy" width="256" height="256"></button><code class="item-name" title="car_key_blue_rim">car_key_blue_rim</code><a class="btn btn-primary item-download" href="{{ '/images/keys/generic/car_key_blue_rim.png' | relative_url }}" download="car_key_blue_rim.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/generic/sources/car_key_blue_rim.png' | relative_url }}" download="car_key_blue_rim.png">Full size</a><button type="button" class="btn item-copy" data-copy="car_key_blue_rim" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="car_key_classic_red" data-name="car_key_classic_red" data-cat="keys" data-icon="{{ '/images/keys/generic/car_key_classic_red.png' | relative_url }}" data-full="{{ '/images/keys/generic/sources/car_key_classic_red.png' | relative_url }}"><button type="button" class="item-media" aria-label="car_key_classic_red"><img src="{{ '/images/keys/generic/car_key_classic_red.png' | relative_url }}" alt="car_key_classic_red" loading="lazy" width="256" height="256"></button><code class="item-name" title="car_key_classic_red">car_key_classic_red</code><a class="btn btn-primary item-download" href="{{ '/images/keys/generic/car_key_classic_red.png' | relative_url }}" download="car_key_classic_red.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/generic/sources/car_key_classic_red.png' | relative_url }}" download="car_key_classic_red.png">Full size</a><button type="button" class="btn item-copy" data-copy="car_key_classic_red" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="car_key_flip_black" data-name="car_key_flip_black" data-cat="keys" data-icon="{{ '/images/keys/generic/car_key_flip_black.png' | relative_url }}" data-full="{{ '/images/keys/generic/sources/car_key_flip_black.png' | relative_url }}"><button type="button" class="item-media" aria-label="car_key_flip_black"><img src="{{ '/images/keys/generic/car_key_flip_black.png' | relative_url }}" alt="car_key_flip_black" loading="lazy" width="256" height="256"></button><code class="item-name" title="car_key_flip_black">car_key_flip_black</code><a class="btn btn-primary item-download" href="{{ '/images/keys/generic/car_key_flip_black.png' | relative_url }}" download="car_key_flip_black.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/generic/sources/car_key_flip_black.png' | relative_url }}" download="car_key_flip_black.png">Full size</a><button type="button" class="btn item-copy" data-copy="car_key_flip_black" data-done="Copied!">Copy name</button></span></div>

@@ -73,6 +73,8 @@ The vehicle brand logos on some keys are fictional brands from Grand Theft Auto 
 - **Question:** open a ticket on our [Discord](https://discord.gg/DrSNm7w7tP).
 - **Missing icon or broken file:** [open an issue](https://github.com/Skyrise-Off/disdev-item-images/issues/new).
 
+The website is available in 14 languages. Translations are machine-assisted: corrections are welcome in an issue.
+
 If these icons are useful to you, a star helps others find them.
 
 ## Credits

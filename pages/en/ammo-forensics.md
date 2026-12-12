@@ -3,11 +3,10 @@ title: "Ammo and forensics"
 nav_order: 10
 permalink: /ammo-forensics/
 lang: en
-alt_url: /fr/ammo-forensics/
+path_key: "ammo-forensics/"
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/fr/ammo-forensics/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
-
+{% include lang-menu.html inline=true %}
 
 # Ammo and forensics
 
@@ -15,7 +14,7 @@ Bullet casings by calibre and evidence bag · 10 items. Click an icon to see it 
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filter by name…" aria-label="Filter by name…"></div>
 
-<div class="item-grid" data-lang="en">
+<div class="item-grid" data-text='{"close":"Close","prev":"Previous item","next":"Next item","copy":"Copy name","copied":"Copied!","png":"Download PNG","full":"Full size","copyFor":"Copy item for"}'>
 <div class="item-card" id="bullet_casing" data-name="bullet_casing" data-cat="ammo-forensics" data-icon="{{ '/images/ammo-forensics/bullet_casing.png' | relative_url }}"><button type="button" class="item-media" aria-label="bullet_casing"><img src="{{ '/images/ammo-forensics/bullet_casing.png' | relative_url }}" alt="bullet_casing" loading="lazy" width="256" height="256"></button><code class="item-name" title="bullet_casing">bullet_casing</code><a class="btn btn-primary item-download" href="{{ '/images/ammo-forensics/bullet_casing.png' | relative_url }}" download="bullet_casing.png">Download PNG</a><span class="item-secondary"><button type="button" class="btn item-copy" data-copy="bullet_casing" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="casing_45acp" data-name="casing_45acp" data-cat="ammo-forensics" data-icon="{{ '/images/ammo-forensics/casing_45acp.png' | relative_url }}" data-full="{{ '/images/ammo-forensics/sources/casing_45acp.png' | relative_url }}"><button type="button" class="item-media" aria-label="casing_45acp"><img src="{{ '/images/ammo-forensics/casing_45acp.png' | relative_url }}" alt="casing_45acp" loading="lazy" width="256" height="256"></button><code class="item-name" title="casing_45acp">casing_45acp</code><a class="btn btn-primary item-download" href="{{ '/images/ammo-forensics/casing_45acp.png' | relative_url }}" download="casing_45acp.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/ammo-forensics/sources/casing_45acp.png' | relative_url }}" download="casing_45acp.png">Full size</a><button type="button" class="btn item-copy" data-copy="casing_45acp" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="casing_50ae" data-name="casing_50ae" data-cat="ammo-forensics" data-icon="{{ '/images/ammo-forensics/casing_50ae.png' | relative_url }}" data-full="{{ '/images/ammo-forensics/sources/casing_50ae.png' | relative_url }}"><button type="button" class="item-media" aria-label="casing_50ae"><img src="{{ '/images/ammo-forensics/casing_50ae.png' | relative_url }}" alt="casing_50ae" loading="lazy" width="256" height="256"></button><code class="item-name" title="casing_50ae">casing_50ae</code><a class="btn btn-primary item-download" href="{{ '/images/ammo-forensics/casing_50ae.png' | relative_url }}" download="casing_50ae.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/ammo-forensics/sources/casing_50ae.png' | relative_url }}" download="casing_50ae.png">Full size</a><button type="button" class="btn item-copy" data-copy="casing_50ae" data-done="Copied!">Copy name</button></span></div>

@@ -1,0 +1,27 @@
+---
+title: "Para ve değerli eşyalar"
+permalink: /tr/valuables/
+lang: tr
+path_key: "valuables/"
+nav_exclude: true
+search_exclude: true
+---
+
+{% include lang-menu.html inline=true %}
+
+<nav class="crumbs" aria-label="Ana sayfa"><a href="{{ '/tr/' | relative_url }}">Ana sayfa</a> › <span>Para ve değerli eşyalar</span></nav>
+
+# Para ve değerli eşyalar
+
+Para çantası, elmas, mücevher ve saat · 5 eşya. Büyük görmek için bir ikona tıklayın. **PNG indir** 256 × 256 envanter ikonunu, **Tam boyut** orijinal resmi verir.
+
+<div class="item-filter"><input type="search" class="item-search" placeholder="Ada göre filtrele…" aria-label="Ada göre filtrele…"></div>
+
+<div class="item-grid" data-text='{"close":"Kapat","prev":"Önceki eşya","next":"Sonraki eşya","copy":"Adı kopyala","copied":"Kopyalandı!","png":"PNG indir","full":"Tam boyut","copyFor":"Eşyayı kopyala:"}'>
+<div class="item-card" id="cash_bag" data-name="cash_bag" data-cat="valuables" data-icon="{{ '/images/valuables/cash_bag.png' | relative_url }}" data-full="{{ '/images/valuables/sources/cash_bag.png' | relative_url }}"><button type="button" class="item-media" aria-label="cash_bag"><img src="{{ '/images/valuables/cash_bag.png' | relative_url }}" alt="cash_bag" loading="lazy" width="256" height="256"></button><code class="item-name" title="cash_bag">cash_bag</code><a class="btn btn-primary item-download" href="{{ '/images/valuables/cash_bag.png' | relative_url }}" download="cash_bag.png">PNG indir</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/valuables/sources/cash_bag.png' | relative_url }}" download="cash_bag.png">Tam boyut</a><button type="button" class="btn item-copy" data-copy="cash_bag" data-done="Kopyalandı!">Adı kopyala</button></span></div>
+<div class="item-card" id="diamond" data-name="diamond" data-cat="valuables" data-icon="{{ '/images/valuables/diamond.png' | relative_url }}" data-full="{{ '/images/valuables/sources/diamond.png' | relative_url }}"><button type="button" class="item-media" aria-label="diamond"><img src="{{ '/images/valuables/diamond.png' | relative_url }}" alt="diamond" loading="lazy" width="256" height="256"></button><code class="item-name" title="diamond">diamond</code><a class="btn btn-primary item-download" href="{{ '/images/valuables/diamond.png' | relative_url }}" download="diamond.png">PNG indir</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/valuables/sources/diamond.png' | relative_url }}" download="diamond.png">Tam boyut</a><button type="button" class="btn item-copy" data-copy="diamond" data-done="Kopyalandı!">Adı kopyala</button></span></div>
+<div class="item-card" id="diamond_ring" data-name="diamond_ring" data-cat="valuables" data-icon="{{ '/images/valuables/diamond_ring.png' | relative_url }}" data-full="{{ '/images/valuables/sources/diamond_ring.png' | relative_url }}"><button type="button" class="item-media" aria-label="diamond_ring"><img src="{{ '/images/valuables/diamond_ring.png' | relative_url }}" alt="diamond_ring" loading="lazy" width="256" height="256"></button><code class="item-name" title="diamond_ring">diamond_ring</code><a class="btn btn-primary item-download" href="{{ '/images/valuables/diamond_ring.png' | relative_url }}" download="diamond_ring.png">PNG indir</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/valuables/sources/diamond_ring.png' | relative_url }}" download="diamond_ring.png">Tam boyut</a><button type="button" class="btn item-copy" data-copy="diamond_ring" data-done="Kopyalandı!">Adı kopyala</button></span></div>
+<div class="item-card" id="pearl_necklace" data-name="pearl_necklace" data-cat="valuables" data-icon="{{ '/images/valuables/pearl_necklace.png' | relative_url }}" data-full="{{ '/images/valuables/sources/pearl_necklace.png' | relative_url }}"><button type="button" class="item-media" aria-label="pearl_necklace"><img src="{{ '/images/valuables/pearl_necklace.png' | relative_url }}" alt="pearl_necklace" loading="lazy" width="256" height="256"></button><code class="item-name" title="pearl_necklace">pearl_necklace</code><a class="btn btn-primary item-download" href="{{ '/images/valuables/pearl_necklace.png' | relative_url }}" download="pearl_necklace.png">PNG indir</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/valuables/sources/pearl_necklace.png' | relative_url }}" download="pearl_necklace.png">Tam boyut</a><button type="button" class="btn item-copy" data-copy="pearl_necklace" data-done="Kopyalandı!">Adı kopyala</button></span></div>
+<div class="item-card" id="watch_silver" data-name="watch_silver" data-cat="valuables" data-icon="{{ '/images/valuables/watch_silver.png' | relative_url }}" data-full="{{ '/images/valuables/sources/watch_silver.png' | relative_url }}"><button type="button" class="item-media" aria-label="watch_silver"><img src="{{ '/images/valuables/watch_silver.png' | relative_url }}" alt="watch_silver" loading="lazy" width="256" height="256"></button><code class="item-name" title="watch_silver">watch_silver</code><a class="btn btn-primary item-download" href="{{ '/images/valuables/watch_silver.png' | relative_url }}" download="watch_silver.png">PNG indir</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/valuables/sources/watch_silver.png' | relative_url }}" download="watch_silver.png">Tam boyut</a><button type="button" class="btn item-copy" data-copy="watch_silver" data-done="Kopyalandı!">Adı kopyala</button></span></div>
+</div>
+<p class="item-empty" hidden>Bu adla eşleşen eşya yok.</p>

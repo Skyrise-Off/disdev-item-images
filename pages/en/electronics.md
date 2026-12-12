@@ -3,11 +3,10 @@ title: "Electronics"
 nav_order: 7
 permalink: /electronics/
 lang: en
-alt_url: /fr/electronics/
+path_key: "electronics/"
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/fr/electronics/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
-
+{% include lang-menu.html inline=true %}
 
 # Electronics
 
@@ -15,7 +14,7 @@ Tablets and hacking devices · 10 items. Click an icon to see it large. **Downlo
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filter by name…" aria-label="Filter by name…"></div>
 
-<div class="item-grid" data-lang="en">
+<div class="item-grid" data-text='{"close":"Close","prev":"Previous item","next":"Next item","copy":"Copy name","copied":"Copied!","png":"Download PNG","full":"Full size","copyFor":"Copy item for"}'>
 <div class="item-card" id="hacking_device" data-name="hacking_device" data-cat="electronics" data-icon="{{ '/images/electronics/hacking_device.png' | relative_url }}"><button type="button" class="item-media" aria-label="hacking_device"><img src="{{ '/images/electronics/hacking_device.png' | relative_url }}" alt="hacking_device" loading="lazy" width="256" height="256"></button><code class="item-name" title="hacking_device">hacking_device</code><a class="btn btn-primary item-download" href="{{ '/images/electronics/hacking_device.png' | relative_url }}" download="hacking_device.png">Download PNG</a><span class="item-secondary"><button type="button" class="btn item-copy" data-copy="hacking_device" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="hacking_device_antenna" data-name="hacking_device_antenna" data-cat="electronics" data-icon="{{ '/images/electronics/hacking_device_antenna.png' | relative_url }}" data-full="{{ '/images/electronics/sources/hacking_device_antenna.png' | relative_url }}"><button type="button" class="item-media" aria-label="hacking_device_antenna"><img src="{{ '/images/electronics/hacking_device_antenna.png' | relative_url }}" alt="hacking_device_antenna" loading="lazy" width="256" height="256"></button><code class="item-name" title="hacking_device_antenna">hacking_device_antenna</code><a class="btn btn-primary item-download" href="{{ '/images/electronics/hacking_device_antenna.png' | relative_url }}" download="hacking_device_antenna.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/electronics/sources/hacking_device_antenna.png' | relative_url }}" download="hacking_device_antenna.png">Full size</a><button type="button" class="btn item-copy" data-copy="hacking_device_antenna" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="hacking_usb" data-name="hacking_usb" data-cat="electronics" data-icon="{{ '/images/electronics/hacking_usb.png' | relative_url }}" data-full="{{ '/images/electronics/sources/hacking_usb.png' | relative_url }}"><button type="button" class="item-media" aria-label="hacking_usb"><img src="{{ '/images/electronics/hacking_usb.png' | relative_url }}" alt="hacking_usb" loading="lazy" width="256" height="256"></button><code class="item-name" title="hacking_usb">hacking_usb</code><a class="btn btn-primary item-download" href="{{ '/images/electronics/hacking_usb.png' | relative_url }}" download="hacking_usb.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/electronics/sources/hacking_usb.png' | relative_url }}" download="hacking_usb.png">Full size</a><button type="button" class="btn item-copy" data-copy="hacking_usb" data-done="Copied!">Copy name</button></span></div>

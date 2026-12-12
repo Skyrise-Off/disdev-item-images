@@ -2,15 +2,14 @@
 title: "Tous les objets"
 permalink: /fr/all/
 lang: fr
-alt_url: /all/
+path_key: "all/"
 nav_exclude: true
 search_exclude: true
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/all/' | relative_url }}" hreflang="en" lang="en">English</a>
+{% include lang-menu.html inline=true %}
 
-
-<nav class="fr-crumbs" aria-label="Fil d'Ariane"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <span>Tous les objets</span></nav>
+<nav class="crumbs" aria-label="Accueil"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <span>Tous les objets</span></nav>
 
 # Tous les objets
 
@@ -18,7 +17,7 @@ Toutes les icônes sur une page. Tapez un nom ou choisissez une catégorie.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrer par nom…" aria-label="Filtrer par nom…"><div class="item-chips" role="group"><button type="button" class="item-chip" data-filter="" aria-pressed="true">Tout</button><button type="button" class="item-chip" data-filter="keys" aria-pressed="false">Clés</button><button type="button" class="item-chip" data-filter="drugs" aria-pressed="false">Drogues</button><button type="button" class="item-chip" data-filter="packaging" aria-pressed="false">Emballages</button><button type="button" class="item-chip" data-filter="tools" aria-pressed="false">Outils</button><button type="button" class="item-chip" data-filter="electronics" aria-pressed="false">Électronique</button><button type="button" class="item-chip" data-filter="valuables" aria-pressed="false">Argent et objets de valeur</button><button type="button" class="item-chip" data-filter="documents" aria-pressed="false">Documents et cartes</button><button type="button" class="item-chip" data-filter="ammo-forensics" aria-pressed="false">Munitions et police scientifique</button></div></div>
 
-<div class="item-grid" data-lang="fr">
+<div class="item-grid" data-text='{"close":"Fermer","prev":"Objet précédent","next":"Objet suivant","copy":"Copier le nom","copied":"Copié !","png":"Télécharger PNG","full":"Grand format","copyFor":"Copier l&#39;objet pour"}'>
 <div class="item-card" id="car_key_albany" data-name="car_key_albany" data-cat="keys" data-icon="{{ '/images/keys/car/car_key_albany.png' | relative_url }}" data-full="{{ '/images/keys/car/sources/car_key_albany.png' | relative_url }}"><button type="button" class="item-media" aria-label="car_key_albany"><img src="{{ '/images/keys/car/car_key_albany.png' | relative_url }}" alt="car_key_albany" loading="lazy" width="256" height="256"></button><code class="item-name" title="car_key_albany">car_key_albany</code><a class="btn btn-primary item-download" href="{{ '/images/keys/car/car_key_albany.png' | relative_url }}" download="car_key_albany.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/car/sources/car_key_albany.png' | relative_url }}" download="car_key_albany.png">Grand format</a><button type="button" class="btn item-copy" data-copy="car_key_albany" data-done="Copié !">Copier le nom</button></span></div>
 <div class="item-card" id="car_key_annis" data-name="car_key_annis" data-cat="keys" data-icon="{{ '/images/keys/car/car_key_annis.png' | relative_url }}" data-full="{{ '/images/keys/car/sources/car_key_annis.png' | relative_url }}"><button type="button" class="item-media" aria-label="car_key_annis"><img src="{{ '/images/keys/car/car_key_annis.png' | relative_url }}" alt="car_key_annis" loading="lazy" width="256" height="256"></button><code class="item-name" title="car_key_annis">car_key_annis</code><a class="btn btn-primary item-download" href="{{ '/images/keys/car/car_key_annis.png' | relative_url }}" download="car_key_annis.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/car/sources/car_key_annis.png' | relative_url }}" download="car_key_annis.png">Grand format</a><button type="button" class="btn item-copy" data-copy="car_key_annis" data-done="Copié !">Copier le nom</button></span></div>
 <div class="item-card" id="car_key_benefactor" data-name="car_key_benefactor" data-cat="keys" data-icon="{{ '/images/keys/car/car_key_benefactor.png' | relative_url }}" data-full="{{ '/images/keys/car/sources/car_key_benefactor.png' | relative_url }}"><button type="button" class="item-media" aria-label="car_key_benefactor"><img src="{{ '/images/keys/car/car_key_benefactor.png' | relative_url }}" alt="car_key_benefactor" loading="lazy" width="256" height="256"></button><code class="item-name" title="car_key_benefactor">car_key_benefactor</code><a class="btn btn-primary item-download" href="{{ '/images/keys/car/car_key_benefactor.png' | relative_url }}" download="car_key_benefactor.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/car/sources/car_key_benefactor.png' | relative_url }}" download="car_key_benefactor.png">Grand format</a><button type="button" class="btn item-copy" data-copy="car_key_benefactor" data-done="Copié !">Copier le nom</button></span></div>

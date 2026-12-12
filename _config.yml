@@ -14,8 +14,7 @@ search:
   heading_level: 2
   previews: 2
 heading_anchors: true
-back_to_top: true
-back_to_top_text: "Back to top"
+back_to_top: false
 aux_links:
   "GitHub": "https://github.com/Skyrise-Off/disdev-item-images"
   "Discord": "https://discord.gg/DrSNm7w7tP"

@@ -2,15 +2,14 @@
 title: "Matériel de labo"
 permalink: /fr/drugs/lab-supplies/
 lang: fr
-alt_url: /drugs/lab-supplies/
+path_key: "drugs/lab-supplies/"
 nav_exclude: true
 search_exclude: true
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/drugs/lab-supplies/' | relative_url }}" hreflang="en" lang="en">English</a>
+{% include lang-menu.html inline=true %}
 
-
-<nav class="fr-crumbs" aria-label="Fil d'Ariane"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <a href="{{ '/fr/drugs/' | relative_url }}">Drogues</a> › <span>Matériel de labo</span></nav>
+<nav class="crumbs" aria-label="Accueil"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <a href="{{ '/fr/drugs/' | relative_url }}">Drogues</a> › <span>Matériel de labo</span></nav>
 
 # Matériel de labo
 
@@ -18,7 +17,7 @@ Produits chimiques, barils, engrais et séchoir · 6 objets. Cliquez sur une ic�
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrer par nom…" aria-label="Filtrer par nom…"></div>
 
-<div class="item-grid" data-lang="fr">
+<div class="item-grid" data-text='{"close":"Fermer","prev":"Objet précédent","next":"Objet suivant","copy":"Copier le nom","copied":"Copié !","png":"Télécharger PNG","full":"Grand format","copyFor":"Copier l&#39;objet pour"}'>
 <div class="item-card" id="chemical_barrel" data-name="chemical_barrel" data-cat="drugs" data-icon="{{ '/images/drugs/lab-supplies/chemical_barrel.png' | relative_url }}" data-full="{{ '/images/drugs/lab-supplies/sources/chemical_barrel.png' | relative_url }}"><button type="button" class="item-media" aria-label="chemical_barrel"><img src="{{ '/images/drugs/lab-supplies/chemical_barrel.png' | relative_url }}" alt="chemical_barrel" loading="lazy" width="256" height="256"></button><code class="item-name" title="chemical_barrel">chemical_barrel</code><a class="btn btn-primary item-download" href="{{ '/images/drugs/lab-supplies/chemical_barrel.png' | relative_url }}" download="chemical_barrel.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/drugs/lab-supplies/sources/chemical_barrel.png' | relative_url }}" download="chemical_barrel.png">Grand format</a><button type="button" class="btn item-copy" data-copy="chemical_barrel" data-done="Copié !">Copier le nom</button></span></div>
 <div class="item-card" id="chemical_jug" data-name="chemical_jug" data-cat="drugs" data-icon="{{ '/images/drugs/lab-supplies/chemical_jug.png' | relative_url }}" data-full="{{ '/images/drugs/lab-supplies/sources/chemical_jug.png' | relative_url }}"><button type="button" class="item-media" aria-label="chemical_jug"><img src="{{ '/images/drugs/lab-supplies/chemical_jug.png' | relative_url }}" alt="chemical_jug" loading="lazy" width="256" height="256"></button><code class="item-name" title="chemical_jug">chemical_jug</code><a class="btn btn-primary item-download" href="{{ '/images/drugs/lab-supplies/chemical_jug.png' | relative_url }}" download="chemical_jug.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/drugs/lab-supplies/sources/chemical_jug.png' | relative_url }}" download="chemical_jug.png">Grand format</a><button type="button" class="btn item-copy" data-copy="chemical_jug" data-done="Copié !">Copier le nom</button></span></div>
 <div class="item-card" id="chemistry_case" data-name="chemistry_case" data-cat="drugs" data-icon="{{ '/images/drugs/lab-supplies/chemistry_case.png' | relative_url }}" data-full="{{ '/images/drugs/lab-supplies/sources/chemistry_case.png' | relative_url }}"><button type="button" class="item-media" aria-label="chemistry_case"><img src="{{ '/images/drugs/lab-supplies/chemistry_case.png' | relative_url }}" alt="chemistry_case" loading="lazy" width="256" height="256"></button><code class="item-name" title="chemistry_case">chemistry_case</code><a class="btn btn-primary item-download" href="{{ '/images/drugs/lab-supplies/chemistry_case.png' | relative_url }}" download="chemistry_case.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/drugs/lab-supplies/sources/chemistry_case.png' | relative_url }}" download="chemistry_case.png">Grand format</a><button type="button" class="btn item-copy" data-copy="chemistry_case" data-done="Copié !">Copier le nom</button></span></div>

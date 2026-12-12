@@ -2,15 +2,14 @@
 title: "Clés d'avion"
 permalink: /fr/keys/aircraft/
 lang: fr
-alt_url: /keys/aircraft/
+path_key: "keys/aircraft/"
 nav_exclude: true
 search_exclude: true
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/keys/aircraft/' | relative_url }}" hreflang="en" lang="en">English</a>
+{% include lang-menu.html inline=true %}
 
-
-<nav class="fr-crumbs" aria-label="Fil d'Ariane"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <a href="{{ '/fr/keys/' | relative_url }}">Clés</a> › <span>Clés d'avion</span></nav>
+<nav class="crumbs" aria-label="Accueil"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <a href="{{ '/fr/keys/' | relative_url }}">Clés</a> › <span>Clés d'avion</span></nav>
 
 # Clés d'avion
 
@@ -18,7 +17,7 @@ Clés d'avion et d'hélicoptère par marque · 5 objets. Cliquez sur une icône 
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrer par nom…" aria-label="Filtrer par nom…"></div>
 
-<div class="item-grid" data-lang="fr">
+<div class="item-grid" data-text='{"close":"Fermer","prev":"Objet précédent","next":"Objet suivant","copy":"Copier le nom","copied":"Copié !","png":"Télécharger PNG","full":"Grand format","copyFor":"Copier l&#39;objet pour"}'>
 <div class="item-card" id="aircraft_key_buckingham" data-name="aircraft_key_buckingham" data-cat="keys" data-icon="{{ '/images/keys/aircraft/aircraft_key_buckingham.png' | relative_url }}" data-full="{{ '/images/keys/aircraft/sources/aircraft_key_buckingham.png' | relative_url }}"><button type="button" class="item-media" aria-label="aircraft_key_buckingham"><img src="{{ '/images/keys/aircraft/aircraft_key_buckingham.png' | relative_url }}" alt="aircraft_key_buckingham" loading="lazy" width="256" height="256"></button><code class="item-name" title="aircraft_key_buckingham">aircraft_key_buckingham</code><a class="btn btn-primary item-download" href="{{ '/images/keys/aircraft/aircraft_key_buckingham.png' | relative_url }}" download="aircraft_key_buckingham.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/aircraft/sources/aircraft_key_buckingham.png' | relative_url }}" download="aircraft_key_buckingham.png">Grand format</a><button type="button" class="btn item-copy" data-copy="aircraft_key_buckingham" data-done="Copié !">Copier le nom</button></span></div>
 <div class="item-card" id="aircraft_key_eberhard" data-name="aircraft_key_eberhard" data-cat="keys" data-icon="{{ '/images/keys/aircraft/aircraft_key_eberhard.png' | relative_url }}" data-full="{{ '/images/keys/aircraft/sources/aircraft_key_eberhard.png' | relative_url }}"><button type="button" class="item-media" aria-label="aircraft_key_eberhard"><img src="{{ '/images/keys/aircraft/aircraft_key_eberhard.png' | relative_url }}" alt="aircraft_key_eberhard" loading="lazy" width="256" height="256"></button><code class="item-name" title="aircraft_key_eberhard">aircraft_key_eberhard</code><a class="btn btn-primary item-download" href="{{ '/images/keys/aircraft/aircraft_key_eberhard.png' | relative_url }}" download="aircraft_key_eberhard.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/aircraft/sources/aircraft_key_eberhard.png' | relative_url }}" download="aircraft_key_eberhard.png">Grand format</a><button type="button" class="btn item-copy" data-copy="aircraft_key_eberhard" data-done="Copié !">Copier le nom</button></span></div>
 <div class="item-card" id="aircraft_key_mammoth" data-name="aircraft_key_mammoth" data-cat="keys" data-icon="{{ '/images/keys/aircraft/aircraft_key_mammoth.png' | relative_url }}" data-full="{{ '/images/keys/aircraft/sources/aircraft_key_mammoth.png' | relative_url }}"><button type="button" class="item-media" aria-label="aircraft_key_mammoth"><img src="{{ '/images/keys/aircraft/aircraft_key_mammoth.png' | relative_url }}" alt="aircraft_key_mammoth" loading="lazy" width="256" height="256"></button><code class="item-name" title="aircraft_key_mammoth">aircraft_key_mammoth</code><a class="btn btn-primary item-download" href="{{ '/images/keys/aircraft/aircraft_key_mammoth.png' | relative_url }}" download="aircraft_key_mammoth.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/aircraft/sources/aircraft_key_mammoth.png' | relative_url }}" download="aircraft_key_mammoth.png">Grand format</a><button type="button" class="btn item-copy" data-copy="aircraft_key_mammoth" data-done="Copié !">Copier le nom</button></span></div>

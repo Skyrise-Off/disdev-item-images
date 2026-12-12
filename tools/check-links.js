@@ -15,6 +15,7 @@ const pages = [];
   }
 })(root);
 
+const langs = require('./i18n').map((l) => ({ prefix: l.code === 'en' ? '/' : `/${l.code}/` }));
 const permalinks = new Set();
 for (const p of pages) {
   const m = fs.readFileSync(p, 'utf8').match(/^permalink:\s*(\S+)/m);
@@ -33,7 +34,10 @@ for (const p of pages) {
   const s = fs.readFileSync(p, 'utf8');
   if (!/^title:/m.test(s)) fail(rel, 'no title');
   for (const [, t] of s.matchAll(/\{\{ '([^']+)' \| relative_url \}\}/g)) check(rel, t);
-  for (const [, t] of s.matchAll(/^\s*(?:url|image|alt_url):\s*(\S+)/gm)) check(rel, t);
+  for (const [, t] of s.matchAll(/^\s*(?:url|image):\s*(\S+)/gm)) check(rel, t);
+  // The language menu links to prefix + path_key in every language.
+  const key = (s.match(/^path_key: "(.*)"/m) || [])[1];
+  if (key !== undefined) for (const l of langs) check(rel, l.prefix + key);
 }
 const readme = fs.readFileSync(path.join(root, 'README.md'), 'utf8');
 for (const [, t] of readme.matchAll(/(?:\]\(|src=")([^)"\s#]+)/g)) {
@@ -42,7 +46,7 @@ for (const [, t] of readme.matchAll(/(?:\]\(|src=")([^)"\s#]+)/g)) {
   links++;
   if (!fs.existsSync(path.join(root, t))) fail('README.md', `missing ${t}`);
 }
-for (const inc of ['cards.html', 'header_custom.html', 'head_custom.html', 'footer_custom.html'])
+for (const inc of ['cards.html', 'header_custom.html', 'head_custom.html', 'footer_custom.html', 'lang-menu.html', 'title.html'])
   if (!fs.existsSync(path.join(root, '_includes', inc))) fail('_includes', `missing ${inc}`);
 console.log(`${pages.length} pages, ${links} links checked, ${errors} problem(s)`);
 process.exit(errors ? 1 : 0);

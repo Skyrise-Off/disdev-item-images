@@ -2,15 +2,14 @@
 title: "Cocaïne"
 permalink: /fr/drugs/cocaine/
 lang: fr
-alt_url: /drugs/cocaine/
+path_key: "drugs/cocaine/"
 nav_exclude: true
 search_exclude: true
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/drugs/cocaine/' | relative_url }}" hreflang="en" lang="en">English</a>
+{% include lang-menu.html inline=true %}
 
-
-<nav class="fr-crumbs" aria-label="Fil d'Ariane"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <a href="{{ '/fr/drugs/' | relative_url }}">Drogues</a> › <span>Cocaïne</span></nav>
+<nav class="crumbs" aria-label="Accueil"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <a href="{{ '/fr/drugs/' | relative_url }}">Drogues</a> › <span>Cocaïne</span></nav>
 
 # Cocaïne
 
@@ -18,7 +17,7 @@ Feuilles de coca, pâte, poudre et briques · 7 objets. Cliquez sur une icône p
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrer par nom…" aria-label="Filtrer par nom…"></div>
 
-<div class="item-grid" data-lang="fr">
+<div class="item-grid" data-text='{"close":"Fermer","prev":"Objet précédent","next":"Objet suivant","copy":"Copier le nom","copied":"Copié !","png":"Télécharger PNG","full":"Grand format","copyFor":"Copier l&#39;objet pour"}'>
 <div class="item-card" id="coca_leaf" data-name="coca_leaf" data-cat="drugs" data-icon="{{ '/images/drugs/cocaine/coca_leaf.png' | relative_url }}"><button type="button" class="item-media" aria-label="coca_leaf"><img src="{{ '/images/drugs/cocaine/coca_leaf.png' | relative_url }}" alt="coca_leaf" loading="lazy" width="256" height="256"></button><code class="item-name" title="coca_leaf">coca_leaf</code><a class="btn btn-primary item-download" href="{{ '/images/drugs/cocaine/coca_leaf.png' | relative_url }}" download="coca_leaf.png">Télécharger PNG</a><span class="item-secondary"><button type="button" class="btn item-copy" data-copy="coca_leaf" data-done="Copié !">Copier le nom</button></span></div>
 <div class="item-card" id="coca_paste" data-name="coca_paste" data-cat="drugs" data-icon="{{ '/images/drugs/cocaine/coca_paste.png' | relative_url }}" data-full="{{ '/images/drugs/cocaine/sources/coca_paste.png' | relative_url }}"><button type="button" class="item-media" aria-label="coca_paste"><img src="{{ '/images/drugs/cocaine/coca_paste.png' | relative_url }}" alt="coca_paste" loading="lazy" width="256" height="256"></button><code class="item-name" title="coca_paste">coca_paste</code><a class="btn btn-primary item-download" href="{{ '/images/drugs/cocaine/coca_paste.png' | relative_url }}" download="coca_paste.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/drugs/cocaine/sources/coca_paste.png' | relative_url }}" download="coca_paste.png">Grand format</a><button type="button" class="btn item-copy" data-copy="coca_paste" data-done="Copié !">Copier le nom</button></span></div>
 <div class="item-card" id="coca_seeds" data-name="coca_seeds" data-cat="drugs" data-icon="{{ '/images/drugs/cocaine/coca_seeds.png' | relative_url }}" data-full="{{ '/images/drugs/cocaine/sources/coca_seeds.png' | relative_url }}"><button type="button" class="item-media" aria-label="coca_seeds"><img src="{{ '/images/drugs/cocaine/coca_seeds.png' | relative_url }}" alt="coca_seeds" loading="lazy" width="256" height="256"></button><code class="item-name" title="coca_seeds">coca_seeds</code><a class="btn btn-primary item-download" href="{{ '/images/drugs/cocaine/coca_seeds.png' | relative_url }}" download="coca_seeds.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/drugs/cocaine/sources/coca_seeds.png' | relative_url }}" download="coca_seeds.png">Grand format</a><button type="button" class="btn item-copy" data-copy="coca_seeds" data-done="Copié !">Copier le nom</button></span></div>

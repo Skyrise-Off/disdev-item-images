@@ -3,7 +3,7 @@ title: "Home"
 nav_order: 1
 permalink: /
 lang: en
-alt_url: /fr/
+path_key: ""
 cards: 
   - title: "Keys"
     url: /keys/
@@ -39,8 +39,7 @@ cards:
     text: "Bullet casings by calibre and evidence bag · 10 items"
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/fr/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
-
+{% include lang-menu.html inline=true %}
 
 # DisDev Item Images
 {: .fs-9 }

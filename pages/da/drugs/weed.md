@@ -1,0 +1,27 @@
+---
+title: "Weed"
+permalink: /da/drugs/weed/
+lang: da
+path_key: "drugs/weed/"
+nav_exclude: true
+search_exclude: true
+---
+
+{% include lang-menu.html inline=true %}
+
+<nav class="crumbs" aria-label="Forside"><a href="{{ '/da/' | relative_url }}">Forside</a> › <a href="{{ '/da/drugs/' | relative_url }}">Stoffer</a> › <span>Weed</span></nav>
+
+# Weed
+
+Frø, toppe, blokke og poser · 5 genstande. Klik på et ikon for at se det stort. **Hent PNG** giver inventarikonet i 256 × 256, **Fuld størrelse** det originale billede.
+
+<div class="item-filter"><input type="search" class="item-search" placeholder="Filtrér efter navn…" aria-label="Filtrér efter navn…"></div>
+
+<div class="item-grid" data-text='{"close":"Luk","prev":"Forrige genstand","next":"Næste genstand","copy":"Kopiér navn","copied":"Kopieret!","png":"Hent PNG","full":"Fuld størrelse","copyFor":"Kopiér genstand til"}'>
+<div class="item-card" id="weed_baggy" data-name="weed_baggy" data-cat="drugs" data-icon="{{ '/images/drugs/weed/weed_baggy.png' | relative_url }}" data-full="{{ '/images/drugs/weed/sources/weed_baggy.png' | relative_url }}"><button type="button" class="item-media" aria-label="weed_baggy"><img src="{{ '/images/drugs/weed/weed_baggy.png' | relative_url }}" alt="weed_baggy" loading="lazy" width="256" height="256"></button><code class="item-name" title="weed_baggy">weed_baggy</code><a class="btn btn-primary item-download" href="{{ '/images/drugs/weed/weed_baggy.png' | relative_url }}" download="weed_baggy.png">Hent PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/drugs/weed/sources/weed_baggy.png' | relative_url }}" download="weed_baggy.png">Fuld størrelse</a><button type="button" class="btn item-copy" data-copy="weed_baggy" data-done="Kopieret!">Kopiér navn</button></span></div>
+<div class="item-card" id="weed_brick" data-name="weed_brick" data-cat="drugs" data-icon="{{ '/images/drugs/weed/weed_brick.png' | relative_url }}" data-full="{{ '/images/drugs/weed/sources/weed_brick.png' | relative_url }}"><button type="button" class="item-media" aria-label="weed_brick"><img src="{{ '/images/drugs/weed/weed_brick.png' | relative_url }}" alt="weed_brick" loading="lazy" width="256" height="256"></button><code class="item-name" title="weed_brick">weed_brick</code><a class="btn btn-primary item-download" href="{{ '/images/drugs/weed/weed_brick.png' | relative_url }}" download="weed_brick.png">Hent PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/drugs/weed/sources/weed_brick.png' | relative_url }}" download="weed_brick.png">Fuld størrelse</a><button type="button" class="btn item-copy" data-copy="weed_brick" data-done="Kopieret!">Kopiér navn</button></span></div>
+<div class="item-card" id="weed_bud" data-name="weed_bud" data-cat="drugs" data-icon="{{ '/images/drugs/weed/weed_bud.png' | relative_url }}" data-full="{{ '/images/drugs/weed/sources/weed_bud.png' | relative_url }}"><button type="button" class="item-media" aria-label="weed_bud"><img src="{{ '/images/drugs/weed/weed_bud.png' | relative_url }}" alt="weed_bud" loading="lazy" width="256" height="256"></button><code class="item-name" title="weed_bud">weed_bud</code><a class="btn btn-primary item-download" href="{{ '/images/drugs/weed/weed_bud.png' | relative_url }}" download="weed_bud.png">Hent PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/drugs/weed/sources/weed_bud.png' | relative_url }}" download="weed_bud.png">Fuld størrelse</a><button type="button" class="btn item-copy" data-copy="weed_bud" data-done="Kopieret!">Kopiér navn</button></span></div>
+<div class="item-card" id="weed_seeds" data-name="weed_seeds" data-cat="drugs" data-icon="{{ '/images/drugs/weed/weed_seeds.png' | relative_url }}" data-full="{{ '/images/drugs/weed/sources/weed_seeds.png' | relative_url }}"><button type="button" class="item-media" aria-label="weed_seeds"><img src="{{ '/images/drugs/weed/weed_seeds.png' | relative_url }}" alt="weed_seeds" loading="lazy" width="256" height="256"></button><code class="item-name" title="weed_seeds">weed_seeds</code><a class="btn btn-primary item-download" href="{{ '/images/drugs/weed/weed_seeds.png' | relative_url }}" download="weed_seeds.png">Hent PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/drugs/weed/sources/weed_seeds.png' | relative_url }}" download="weed_seeds.png">Fuld størrelse</a><button type="button" class="btn item-copy" data-copy="weed_seeds" data-done="Kopieret!">Kopiér navn</button></span></div>
+<div class="item-card" id="weed_trimmed" data-name="weed_trimmed" data-cat="drugs" data-icon="{{ '/images/drugs/weed/weed_trimmed.png' | relative_url }}" data-full="{{ '/images/drugs/weed/sources/weed_trimmed.png' | relative_url }}"><button type="button" class="item-media" aria-label="weed_trimmed"><img src="{{ '/images/drugs/weed/weed_trimmed.png' | relative_url }}" alt="weed_trimmed" loading="lazy" width="256" height="256"></button><code class="item-name" title="weed_trimmed">weed_trimmed</code><a class="btn btn-primary item-download" href="{{ '/images/drugs/weed/weed_trimmed.png' | relative_url }}" download="weed_trimmed.png">Hent PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/drugs/weed/sources/weed_trimmed.png' | relative_url }}" download="weed_trimmed.png">Fuld størrelse</a><button type="button" class="btn item-copy" data-copy="weed_trimmed" data-done="Kopieret!">Kopiér navn</button></span></div>
+</div>
+<p class="item-empty" hidden>Ingen genstand matcher dette navn.</p>

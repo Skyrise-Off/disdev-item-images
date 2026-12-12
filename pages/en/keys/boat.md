@@ -4,11 +4,10 @@ nav_order: 3
 parent: "Keys"
 permalink: /keys/boat/
 lang: en
-alt_url: /fr/keys/boat/
+path_key: "keys/boat/"
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/fr/keys/boat/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
-
+{% include lang-menu.html inline=true %}
 
 # Boat keys
 
@@ -16,7 +15,7 @@ Boat keys with floating key rings · 8 items. Click an icon to see it large. **D
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filter by name…" aria-label="Filter by name…"></div>
 
-<div class="item-grid" data-lang="en">
+<div class="item-grid" data-text='{"close":"Close","prev":"Previous item","next":"Next item","copy":"Copy name","copied":"Copied!","png":"Download PNG","full":"Full size","copyFor":"Copy item for"}'>
 <div class="item-card" id="boat_key_dinka" data-name="boat_key_dinka" data-cat="keys" data-icon="{{ '/images/keys/boat/boat_key_dinka.png' | relative_url }}" data-full="{{ '/images/keys/boat/sources/boat_key_dinka.png' | relative_url }}"><button type="button" class="item-media" aria-label="boat_key_dinka"><img src="{{ '/images/keys/boat/boat_key_dinka.png' | relative_url }}" alt="boat_key_dinka" loading="lazy" width="256" height="256"></button><code class="item-name" title="boat_key_dinka">boat_key_dinka</code><a class="btn btn-primary item-download" href="{{ '/images/keys/boat/boat_key_dinka.png' | relative_url }}" download="boat_key_dinka.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/boat/sources/boat_key_dinka.png' | relative_url }}" download="boat_key_dinka.png">Full size</a><button type="button" class="btn item-copy" data-copy="boat_key_dinka" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="boat_key_kraken" data-name="boat_key_kraken" data-cat="keys" data-icon="{{ '/images/keys/boat/boat_key_kraken.png' | relative_url }}" data-full="{{ '/images/keys/boat/sources/boat_key_kraken.png' | relative_url }}"><button type="button" class="item-media" aria-label="boat_key_kraken"><img src="{{ '/images/keys/boat/boat_key_kraken.png' | relative_url }}" alt="boat_key_kraken" loading="lazy" width="256" height="256"></button><code class="item-name" title="boat_key_kraken">boat_key_kraken</code><a class="btn btn-primary item-download" href="{{ '/images/keys/boat/boat_key_kraken.png' | relative_url }}" download="boat_key_kraken.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/boat/sources/boat_key_kraken.png' | relative_url }}" download="boat_key_kraken.png">Full size</a><button type="button" class="btn item-copy" data-copy="boat_key_kraken" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="boat_key_lampadati" data-name="boat_key_lampadati" data-cat="keys" data-icon="{{ '/images/keys/boat/boat_key_lampadati.png' | relative_url }}" data-full="{{ '/images/keys/boat/sources/boat_key_lampadati.png' | relative_url }}"><button type="button" class="item-media" aria-label="boat_key_lampadati"><img src="{{ '/images/keys/boat/boat_key_lampadati.png' | relative_url }}" alt="boat_key_lampadati" loading="lazy" width="256" height="256"></button><code class="item-name" title="boat_key_lampadati">boat_key_lampadati</code><a class="btn btn-primary item-download" href="{{ '/images/keys/boat/boat_key_lampadati.png' | relative_url }}" download="boat_key_lampadati.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/boat/sources/boat_key_lampadati.png' | relative_url }}" download="boat_key_lampadati.png">Full size</a><button type="button" class="btn item-copy" data-copy="boat_key_lampadati" data-done="Copied!">Copy name</button></span></div>

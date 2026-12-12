@@ -24,15 +24,14 @@ cards:
     text: "Clés sans marque : télécommandes, clés pliantes, porte-clés, clé de porte · 24 objets"
 permalink: /fr/keys/
 lang: fr
-alt_url: /keys/
+path_key: "keys/"
 nav_exclude: true
 search_exclude: true
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/keys/' | relative_url }}" hreflang="en" lang="en">English</a>
+{% include lang-menu.html inline=true %}
 
-
-<nav class="fr-crumbs" aria-label="Fil d'Ariane"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <span>Clés</span></nav>
+<nav class="crumbs" aria-label="Accueil"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <span>Clés</span></nav>
 
 # Clés
 

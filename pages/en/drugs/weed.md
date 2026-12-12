@@ -4,11 +4,10 @@ nav_order: 1
 parent: "Drugs"
 permalink: /drugs/weed/
 lang: en
-alt_url: /fr/drugs/weed/
+path_key: "drugs/weed/"
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/fr/drugs/weed/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
-
+{% include lang-menu.html inline=true %}
 
 # Weed
 
@@ -16,7 +15,7 @@ Seeds, buds, bricks and baggies · 5 items. Click an icon to see it large. **Dow
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filter by name…" aria-label="Filter by name…"></div>
 
-<div class="item-grid" data-lang="en">
+<div class="item-grid" data-text='{"close":"Close","prev":"Previous item","next":"Next item","copy":"Copy name","copied":"Copied!","png":"Download PNG","full":"Full size","copyFor":"Copy item for"}'>
 <div class="item-card" id="weed_baggy" data-name="weed_baggy" data-cat="drugs" data-icon="{{ '/images/drugs/weed/weed_baggy.png' | relative_url }}" data-full="{{ '/images/drugs/weed/sources/weed_baggy.png' | relative_url }}"><button type="button" class="item-media" aria-label="weed_baggy"><img src="{{ '/images/drugs/weed/weed_baggy.png' | relative_url }}" alt="weed_baggy" loading="lazy" width="256" height="256"></button><code class="item-name" title="weed_baggy">weed_baggy</code><a class="btn btn-primary item-download" href="{{ '/images/drugs/weed/weed_baggy.png' | relative_url }}" download="weed_baggy.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/drugs/weed/sources/weed_baggy.png' | relative_url }}" download="weed_baggy.png">Full size</a><button type="button" class="btn item-copy" data-copy="weed_baggy" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="weed_brick" data-name="weed_brick" data-cat="drugs" data-icon="{{ '/images/drugs/weed/weed_brick.png' | relative_url }}" data-full="{{ '/images/drugs/weed/sources/weed_brick.png' | relative_url }}"><button type="button" class="item-media" aria-label="weed_brick"><img src="{{ '/images/drugs/weed/weed_brick.png' | relative_url }}" alt="weed_brick" loading="lazy" width="256" height="256"></button><code class="item-name" title="weed_brick">weed_brick</code><a class="btn btn-primary item-download" href="{{ '/images/drugs/weed/weed_brick.png' | relative_url }}" download="weed_brick.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/drugs/weed/sources/weed_brick.png' | relative_url }}" download="weed_brick.png">Full size</a><button type="button" class="btn item-copy" data-copy="weed_brick" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="weed_bud" data-name="weed_bud" data-cat="drugs" data-icon="{{ '/images/drugs/weed/weed_bud.png' | relative_url }}" data-full="{{ '/images/drugs/weed/sources/weed_bud.png' | relative_url }}"><button type="button" class="item-media" aria-label="weed_bud"><img src="{{ '/images/drugs/weed/weed_bud.png' | relative_url }}" alt="weed_bud" loading="lazy" width="256" height="256"></button><code class="item-name" title="weed_bud">weed_bud</code><a class="btn btn-primary item-download" href="{{ '/images/drugs/weed/weed_bud.png' | relative_url }}" download="weed_bud.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/drugs/weed/sources/weed_bud.png' | relative_url }}" download="weed_bud.png">Full size</a><button type="button" class="btn item-copy" data-copy="weed_bud" data-done="Copied!">Copy name</button></span></div>

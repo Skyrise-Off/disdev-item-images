@@ -2,15 +2,14 @@
 title: "Clés de bateau"
 permalink: /fr/keys/boat/
 lang: fr
-alt_url: /keys/boat/
+path_key: "keys/boat/"
 nav_exclude: true
 search_exclude: true
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/keys/boat/' | relative_url }}" hreflang="en" lang="en">English</a>
+{% include lang-menu.html inline=true %}
 
-
-<nav class="fr-crumbs" aria-label="Fil d'Ariane"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <a href="{{ '/fr/keys/' | relative_url }}">Clés</a> › <span>Clés de bateau</span></nav>
+<nav class="crumbs" aria-label="Accueil"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <a href="{{ '/fr/keys/' | relative_url }}">Clés</a> › <span>Clés de bateau</span></nav>
 
 # Clés de bateau
 
@@ -18,7 +17,7 @@ Clés de bateau avec porte-clés flottant · 8 objets. Cliquez sur une icône po
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrer par nom…" aria-label="Filtrer par nom…"></div>
 
-<div class="item-grid" data-lang="fr">
+<div class="item-grid" data-text='{"close":"Fermer","prev":"Objet précédent","next":"Objet suivant","copy":"Copier le nom","copied":"Copié !","png":"Télécharger PNG","full":"Grand format","copyFor":"Copier l&#39;objet pour"}'>
 <div class="item-card" id="boat_key_dinka" data-name="boat_key_dinka" data-cat="keys" data-icon="{{ '/images/keys/boat/boat_key_dinka.png' | relative_url }}" data-full="{{ '/images/keys/boat/sources/boat_key_dinka.png' | relative_url }}"><button type="button" class="item-media" aria-label="boat_key_dinka"><img src="{{ '/images/keys/boat/boat_key_dinka.png' | relative_url }}" alt="boat_key_dinka" loading="lazy" width="256" height="256"></button><code class="item-name" title="boat_key_dinka">boat_key_dinka</code><a class="btn btn-primary item-download" href="{{ '/images/keys/boat/boat_key_dinka.png' | relative_url }}" download="boat_key_dinka.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/boat/sources/boat_key_dinka.png' | relative_url }}" download="boat_key_dinka.png">Grand format</a><button type="button" class="btn item-copy" data-copy="boat_key_dinka" data-done="Copié !">Copier le nom</button></span></div>
 <div class="item-card" id="boat_key_kraken" data-name="boat_key_kraken" data-cat="keys" data-icon="{{ '/images/keys/boat/boat_key_kraken.png' | relative_url }}" data-full="{{ '/images/keys/boat/sources/boat_key_kraken.png' | relative_url }}"><button type="button" class="item-media" aria-label="boat_key_kraken"><img src="{{ '/images/keys/boat/boat_key_kraken.png' | relative_url }}" alt="boat_key_kraken" loading="lazy" width="256" height="256"></button><code class="item-name" title="boat_key_kraken">boat_key_kraken</code><a class="btn btn-primary item-download" href="{{ '/images/keys/boat/boat_key_kraken.png' | relative_url }}" download="boat_key_kraken.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/boat/sources/boat_key_kraken.png' | relative_url }}" download="boat_key_kraken.png">Grand format</a><button type="button" class="btn item-copy" data-copy="boat_key_kraken" data-done="Copié !">Copier le nom</button></span></div>
 <div class="item-card" id="boat_key_lampadati" data-name="boat_key_lampadati" data-cat="keys" data-icon="{{ '/images/keys/boat/boat_key_lampadati.png' | relative_url }}" data-full="{{ '/images/keys/boat/sources/boat_key_lampadati.png' | relative_url }}"><button type="button" class="item-media" aria-label="boat_key_lampadati"><img src="{{ '/images/keys/boat/boat_key_lampadati.png' | relative_url }}" alt="boat_key_lampadati" loading="lazy" width="256" height="256"></button><code class="item-name" title="boat_key_lampadati">boat_key_lampadati</code><a class="btn btn-primary item-download" href="{{ '/images/keys/boat/boat_key_lampadati.png' | relative_url }}" download="boat_key_lampadati.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/boat/sources/boat_key_lampadati.png' | relative_url }}" download="boat_key_lampadati.png">Grand format</a><button type="button" class="btn item-copy" data-copy="boat_key_lampadati" data-done="Copié !">Copier le nom</button></span></div>

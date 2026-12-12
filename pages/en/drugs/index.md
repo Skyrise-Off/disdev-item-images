@@ -22,11 +22,10 @@ cards:
     text: "Chemicals, barrels, fertilizer and drying rack · 6 items"
 permalink: /drugs/
 lang: en
-alt_url: /fr/drugs/
+path_key: "drugs/"
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/fr/drugs/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
-
+{% include lang-menu.html inline=true %}
 
 # Drugs
 

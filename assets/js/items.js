@@ -1,12 +1,8 @@
 // Item pages: copy buttons, live filter, category chips and the lightbox.
 (() => {
-  const TEXT = {
-    en: { close: 'Close', prev: 'Previous item', next: 'Next item', copy: 'Copy name', copied: 'Copied!', png: 'Download PNG', full: 'Full size', copyFor: 'Copy item for' },
-    fr: { close: 'Fermer', prev: 'Objet précédent', next: 'Objet suivant', copy: 'Copier le nom', copied: 'Copié !', png: 'Télécharger PNG', full: 'Grand format', copyFor: "Copier l'objet pour" },
-  };
   const grid = document.querySelector('.item-grid');
   if (!grid) return;
-  const t = TEXT[grid.dataset.lang] || TEXT.en;
+  const t = JSON.parse(grid.dataset.text); // texts in the page language (tools/build.js)
   const cards = [...grid.querySelectorAll('.item-card')];
 
   // ---- Copy to clipboard -------------------------------------------------------------

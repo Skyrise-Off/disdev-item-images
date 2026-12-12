@@ -2,15 +2,14 @@
 title: "Clés de voiture"
 permalink: /fr/keys/car/
 lang: fr
-alt_url: /keys/car/
+path_key: "keys/car/"
 nav_exclude: true
 search_exclude: true
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/keys/car/' | relative_url }}" hreflang="en" lang="en">English</a>
+{% include lang-menu.html inline=true %}
 
-
-<nav class="fr-crumbs" aria-label="Fil d'Ariane"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <a href="{{ '/fr/keys/' | relative_url }}">Clés</a> › <span>Clés de voiture</span></nav>
+<nav class="crumbs" aria-label="Accueil"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <a href="{{ '/fr/keys/' | relative_url }}">Clés</a> › <span>Clés de voiture</span></nav>
 
 # Clés de voiture
 
@@ -18,7 +17,7 @@ Une clé par marque de voiture GTA · 56 objets. Cliquez sur une icône pour l'a
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrer par nom…" aria-label="Filtrer par nom…"></div>
 
-<div class="item-grid" data-lang="fr">
+<div class="item-grid" data-text='{"close":"Fermer","prev":"Objet précédent","next":"Objet suivant","copy":"Copier le nom","copied":"Copié !","png":"Télécharger PNG","full":"Grand format","copyFor":"Copier l&#39;objet pour"}'>
 <div class="item-card" id="car_key_albany" data-name="car_key_albany" data-cat="keys" data-icon="{{ '/images/keys/car/car_key_albany.png' | relative_url }}" data-full="{{ '/images/keys/car/sources/car_key_albany.png' | relative_url }}"><button type="button" class="item-media" aria-label="car_key_albany"><img src="{{ '/images/keys/car/car_key_albany.png' | relative_url }}" alt="car_key_albany" loading="lazy" width="256" height="256"></button><code class="item-name" title="car_key_albany">car_key_albany</code><a class="btn btn-primary item-download" href="{{ '/images/keys/car/car_key_albany.png' | relative_url }}" download="car_key_albany.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/car/sources/car_key_albany.png' | relative_url }}" download="car_key_albany.png">Grand format</a><button type="button" class="btn item-copy" data-copy="car_key_albany" data-done="Copié !">Copier le nom</button></span></div>
 <div class="item-card" id="car_key_annis" data-name="car_key_annis" data-cat="keys" data-icon="{{ '/images/keys/car/car_key_annis.png' | relative_url }}" data-full="{{ '/images/keys/car/sources/car_key_annis.png' | relative_url }}"><button type="button" class="item-media" aria-label="car_key_annis"><img src="{{ '/images/keys/car/car_key_annis.png' | relative_url }}" alt="car_key_annis" loading="lazy" width="256" height="256"></button><code class="item-name" title="car_key_annis">car_key_annis</code><a class="btn btn-primary item-download" href="{{ '/images/keys/car/car_key_annis.png' | relative_url }}" download="car_key_annis.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/car/sources/car_key_annis.png' | relative_url }}" download="car_key_annis.png">Grand format</a><button type="button" class="btn item-copy" data-copy="car_key_annis" data-done="Copié !">Copier le nom</button></span></div>
 <div class="item-card" id="car_key_benefactor" data-name="car_key_benefactor" data-cat="keys" data-icon="{{ '/images/keys/car/car_key_benefactor.png' | relative_url }}" data-full="{{ '/images/keys/car/sources/car_key_benefactor.png' | relative_url }}"><button type="button" class="item-media" aria-label="car_key_benefactor"><img src="{{ '/images/keys/car/car_key_benefactor.png' | relative_url }}" alt="car_key_benefactor" loading="lazy" width="256" height="256"></button><code class="item-name" title="car_key_benefactor">car_key_benefactor</code><a class="btn btn-primary item-download" href="{{ '/images/keys/car/car_key_benefactor.png' | relative_url }}" download="car_key_benefactor.png">Télécharger PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/keys/car/sources/car_key_benefactor.png' | relative_url }}" download="car_key_benefactor.png">Grand format</a><button type="button" class="btn item-copy" data-copy="car_key_benefactor" data-done="Copié !">Copier le nom</button></span></div>

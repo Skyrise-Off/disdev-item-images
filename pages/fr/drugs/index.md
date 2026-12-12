@@ -20,15 +20,14 @@ cards:
     text: "Produits chimiques, barils, engrais et séchoir · 6 objets"
 permalink: /fr/drugs/
 lang: fr
-alt_url: /drugs/
+path_key: "drugs/"
 nav_exclude: true
 search_exclude: true
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/drugs/' | relative_url }}" hreflang="en" lang="en">English</a>
+{% include lang-menu.html inline=true %}
 
-
-<nav class="fr-crumbs" aria-label="Fil d'Ariane"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <span>Drogues</span></nav>
+<nav class="crumbs" aria-label="Accueil"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <span>Drogues</span></nav>
 
 # Drogues
 

@@ -3,11 +3,10 @@ title: "Money and valuables"
 nav_order: 8
 permalink: /valuables/
 lang: en
-alt_url: /fr/valuables/
+path_key: "valuables/"
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/fr/valuables/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
-
+{% include lang-menu.html inline=true %}
 
 # Money and valuables
 
@@ -15,7 +14,7 @@ Cash bag, diamond, jewelry and watch · 5 items. Click an icon to see it large. 
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filter by name…" aria-label="Filter by name…"></div>
 
-<div class="item-grid" data-lang="en">
+<div class="item-grid" data-text='{"close":"Close","prev":"Previous item","next":"Next item","copy":"Copy name","copied":"Copied!","png":"Download PNG","full":"Full size","copyFor":"Copy item for"}'>
 <div class="item-card" id="cash_bag" data-name="cash_bag" data-cat="valuables" data-icon="{{ '/images/valuables/cash_bag.png' | relative_url }}" data-full="{{ '/images/valuables/sources/cash_bag.png' | relative_url }}"><button type="button" class="item-media" aria-label="cash_bag"><img src="{{ '/images/valuables/cash_bag.png' | relative_url }}" alt="cash_bag" loading="lazy" width="256" height="256"></button><code class="item-name" title="cash_bag">cash_bag</code><a class="btn btn-primary item-download" href="{{ '/images/valuables/cash_bag.png' | relative_url }}" download="cash_bag.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/valuables/sources/cash_bag.png' | relative_url }}" download="cash_bag.png">Full size</a><button type="button" class="btn item-copy" data-copy="cash_bag" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="diamond" data-name="diamond" data-cat="valuables" data-icon="{{ '/images/valuables/diamond.png' | relative_url }}" data-full="{{ '/images/valuables/sources/diamond.png' | relative_url }}"><button type="button" class="item-media" aria-label="diamond"><img src="{{ '/images/valuables/diamond.png' | relative_url }}" alt="diamond" loading="lazy" width="256" height="256"></button><code class="item-name" title="diamond">diamond</code><a class="btn btn-primary item-download" href="{{ '/images/valuables/diamond.png' | relative_url }}" download="diamond.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/valuables/sources/diamond.png' | relative_url }}" download="diamond.png">Full size</a><button type="button" class="btn item-copy" data-copy="diamond" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="diamond_ring" data-name="diamond_ring" data-cat="valuables" data-icon="{{ '/images/valuables/diamond_ring.png' | relative_url }}" data-full="{{ '/images/valuables/sources/diamond_ring.png' | relative_url }}"><button type="button" class="item-media" aria-label="diamond_ring"><img src="{{ '/images/valuables/diamond_ring.png' | relative_url }}" alt="diamond_ring" loading="lazy" width="256" height="256"></button><code class="item-name" title="diamond_ring">diamond_ring</code><a class="btn btn-primary item-download" href="{{ '/images/valuables/diamond_ring.png' | relative_url }}" download="diamond_ring.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/valuables/sources/diamond_ring.png' | relative_url }}" download="diamond_ring.png">Full size</a><button type="button" class="btn item-copy" data-copy="diamond_ring" data-done="Copied!">Copy name</button></span></div>

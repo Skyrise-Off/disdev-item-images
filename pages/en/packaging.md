@@ -3,11 +3,10 @@ title: "Packaging"
 nav_order: 5
 permalink: /packaging/
 lang: en
-alt_url: /fr/packaging/
+path_key: "packaging/"
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/fr/packaging/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
-
+{% include lang-menu.html inline=true %}
 
 # Packaging
 
@@ -15,7 +14,7 @@ Baggies, stretch wrap, tarp and boxes · 5 items. Click an icon to see it large.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filter by name…" aria-label="Filter by name…"></div>
 
-<div class="item-grid" data-lang="en">
+<div class="item-grid" data-text='{"close":"Close","prev":"Previous item","next":"Next item","copy":"Copy name","copied":"Copied!","png":"Download PNG","full":"Full size","copyFor":"Copy item for"}'>
 <div class="item-card" id="action_figure_box" data-name="action_figure_box" data-cat="packaging" data-icon="{{ '/images/packaging/action_figure_box.png' | relative_url }}"><button type="button" class="item-media" aria-label="action_figure_box"><img src="{{ '/images/packaging/action_figure_box.png' | relative_url }}" alt="action_figure_box" loading="lazy" width="256" height="256"></button><code class="item-name" title="action_figure_box">action_figure_box</code><a class="btn btn-primary item-download" href="{{ '/images/packaging/action_figure_box.png' | relative_url }}" download="action_figure_box.png">Download PNG</a><span class="item-secondary"><button type="button" class="btn item-copy" data-copy="action_figure_box" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="empty_baggies" data-name="empty_baggies" data-cat="packaging" data-icon="{{ '/images/packaging/empty_baggies.png' | relative_url }}" data-full="{{ '/images/packaging/sources/empty_baggies.png' | relative_url }}"><button type="button" class="item-media" aria-label="empty_baggies"><img src="{{ '/images/packaging/empty_baggies.png' | relative_url }}" alt="empty_baggies" loading="lazy" width="256" height="256"></button><code class="item-name" title="empty_baggies">empty_baggies</code><a class="btn btn-primary item-download" href="{{ '/images/packaging/empty_baggies.png' | relative_url }}" download="empty_baggies.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/packaging/sources/empty_baggies.png' | relative_url }}" download="empty_baggies.png">Full size</a><button type="button" class="btn item-copy" data-copy="empty_baggies" data-done="Copied!">Copy name</button></span></div>
 <div class="item-card" id="stretch_wrap_tape" data-name="stretch_wrap_tape" data-cat="packaging" data-icon="{{ '/images/packaging/stretch_wrap_tape.png' | relative_url }}" data-full="{{ '/images/packaging/sources/stretch_wrap_tape.png' | relative_url }}"><button type="button" class="item-media" aria-label="stretch_wrap_tape"><img src="{{ '/images/packaging/stretch_wrap_tape.png' | relative_url }}" alt="stretch_wrap_tape" loading="lazy" width="256" height="256"></button><code class="item-name" title="stretch_wrap_tape">stretch_wrap_tape</code><a class="btn btn-primary item-download" href="{{ '/images/packaging/stretch_wrap_tape.png' | relative_url }}" download="stretch_wrap_tape.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/packaging/sources/stretch_wrap_tape.png' | relative_url }}" download="stretch_wrap_tape.png">Full size</a><button type="button" class="btn item-copy" data-copy="stretch_wrap_tape" data-done="Copied!">Copy name</button></span></div>

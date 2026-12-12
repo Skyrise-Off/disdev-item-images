@@ -1,0 +1,27 @@
+---
+title: "Verpackung"
+permalink: /de/packaging/
+lang: de
+path_key: "packaging/"
+nav_exclude: true
+search_exclude: true
+---
+
+{% include lang-menu.html inline=true %}
+
+<nav class="crumbs" aria-label="Start"><a href="{{ '/de/' | relative_url }}">Start</a> › <span>Verpackung</span></nav>
+
+# Verpackung
+
+Tütchen, Stretchfolie, Plane und Kartons · 5 Items. Klicke auf ein Icon, um es groß zu sehen. **PNG herunterladen** liefert das Inventar-Icon 256 × 256, **Originalgröße** das Originalbild.
+
+<div class="item-filter"><input type="search" class="item-search" placeholder="Nach Namen filtern…" aria-label="Nach Namen filtern…"></div>
+
+<div class="item-grid" data-text='{"close":"Schließen","prev":"Vorheriges Item","next":"Nächstes Item","copy":"Namen kopieren","copied":"Kopiert!","png":"PNG herunterladen","full":"Originalgröße","copyFor":"Item kopieren für"}'>
+<div class="item-card" id="action_figure_box" data-name="action_figure_box" data-cat="packaging" data-icon="{{ '/images/packaging/action_figure_box.png' | relative_url }}"><button type="button" class="item-media" aria-label="action_figure_box"><img src="{{ '/images/packaging/action_figure_box.png' | relative_url }}" alt="action_figure_box" loading="lazy" width="256" height="256"></button><code class="item-name" title="action_figure_box">action_figure_box</code><a class="btn btn-primary item-download" href="{{ '/images/packaging/action_figure_box.png' | relative_url }}" download="action_figure_box.png">PNG herunterladen</a><span class="item-secondary"><button type="button" class="btn item-copy" data-copy="action_figure_box" data-done="Kopiert!">Namen kopieren</button></span></div>
+<div class="item-card" id="empty_baggies" data-name="empty_baggies" data-cat="packaging" data-icon="{{ '/images/packaging/empty_baggies.png' | relative_url }}" data-full="{{ '/images/packaging/sources/empty_baggies.png' | relative_url }}"><button type="button" class="item-media" aria-label="empty_baggies"><img src="{{ '/images/packaging/empty_baggies.png' | relative_url }}" alt="empty_baggies" loading="lazy" width="256" height="256"></button><code class="item-name" title="empty_baggies">empty_baggies</code><a class="btn btn-primary item-download" href="{{ '/images/packaging/empty_baggies.png' | relative_url }}" download="empty_baggies.png">PNG herunterladen</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/packaging/sources/empty_baggies.png' | relative_url }}" download="empty_baggies.png">Originalgröße</a><button type="button" class="btn item-copy" data-copy="empty_baggies" data-done="Kopiert!">Namen kopieren</button></span></div>
+<div class="item-card" id="stretch_wrap_tape" data-name="stretch_wrap_tape" data-cat="packaging" data-icon="{{ '/images/packaging/stretch_wrap_tape.png' | relative_url }}" data-full="{{ '/images/packaging/sources/stretch_wrap_tape.png' | relative_url }}"><button type="button" class="item-media" aria-label="stretch_wrap_tape"><img src="{{ '/images/packaging/stretch_wrap_tape.png' | relative_url }}" alt="stretch_wrap_tape" loading="lazy" width="256" height="256"></button><code class="item-name" title="stretch_wrap_tape">stretch_wrap_tape</code><a class="btn btn-primary item-download" href="{{ '/images/packaging/stretch_wrap_tape.png' | relative_url }}" download="stretch_wrap_tape.png">PNG herunterladen</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/packaging/sources/stretch_wrap_tape.png' | relative_url }}" download="stretch_wrap_tape.png">Originalgröße</a><button type="button" class="btn item-copy" data-copy="stretch_wrap_tape" data-done="Kopiert!">Namen kopieren</button></span></div>
+<div class="item-card" id="tarp" data-name="tarp" data-cat="packaging" data-icon="{{ '/images/packaging/tarp.png' | relative_url }}" data-full="{{ '/images/packaging/sources/tarp.png' | relative_url }}"><button type="button" class="item-media" aria-label="tarp"><img src="{{ '/images/packaging/tarp.png' | relative_url }}" alt="tarp" loading="lazy" width="256" height="256"></button><code class="item-name" title="tarp">tarp</code><a class="btn btn-primary item-download" href="{{ '/images/packaging/tarp.png' | relative_url }}" download="tarp.png">PNG herunterladen</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/packaging/sources/tarp.png' | relative_url }}" download="tarp.png">Originalgröße</a><button type="button" class="btn item-copy" data-copy="tarp" data-done="Kopiert!">Namen kopieren</button></span></div>
+<div class="item-card" id="toy_box_empty" data-name="toy_box_empty" data-cat="packaging" data-icon="{{ '/images/packaging/toy_box_empty.png' | relative_url }}" data-full="{{ '/images/packaging/sources/toy_box_empty.png' | relative_url }}"><button type="button" class="item-media" aria-label="toy_box_empty"><img src="{{ '/images/packaging/toy_box_empty.png' | relative_url }}" alt="toy_box_empty" loading="lazy" width="256" height="256"></button><code class="item-name" title="toy_box_empty">toy_box_empty</code><a class="btn btn-primary item-download" href="{{ '/images/packaging/toy_box_empty.png' | relative_url }}" download="toy_box_empty.png">PNG herunterladen</a><span class="item-secondary"><a class="btn item-full" href="{{ '/images/packaging/sources/toy_box_empty.png' | relative_url }}" download="toy_box_empty.png">Originalgröße</a><button type="button" class="btn item-copy" data-copy="toy_box_empty" data-done="Kopiert!">Namen kopieren</button></span></div>
+</div>
+<p class="item-empty" hidden>Kein Item passt zu diesem Namen.</p>

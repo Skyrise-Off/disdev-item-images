@@ -26,11 +26,10 @@ cards:
     text: "Keys without a brand: remotes, flip keys, tags, door key · 24 items"
 permalink: /keys/
 lang: en
-alt_url: /fr/keys/
+path_key: "keys/"
 ---
 
-<a class="lang-switch lang-switch--inline" href="{{ '/fr/keys/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
-
+{% include lang-menu.html inline=true %}
 
 # Keys
 
