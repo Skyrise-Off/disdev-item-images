@@ -74,9 +74,9 @@
       <div class="lightbox-info">
         <code id="lightbox-name" class="lightbox-name"></code>
         <div class="lightbox-actions">
-          <button type="button" class="btn lightbox-copy">${t.copy}</button>
           <a class="btn btn-primary lightbox-png" download>${t.png}</a>
           <a class="btn lightbox-full" download>${t.full}</a>
+          <button type="button" class="btn lightbox-copy">${t.copy}</button>
         </div>
         <div class="lightbox-snippets"><span>${t.copyFor}</span>
           ${Object.keys(SNIPPETS).map((k) => `<button type="button" class="btn lightbox-snippet" data-kind="${k}">${k}</button>`).join('')}
@@ -92,8 +92,14 @@
   function show(card) {
     current = card;
     const { name, icon, full } = card.dataset;
-    img.src = full || icon;
+    // Show the 256 px icon at once, then swap in the full-size picture once it has loaded.
+    img.src = icon;
     img.alt = name;
+    if (full) {
+      const big = new Image();
+      big.onload = () => { if (current === card) img.src = full; };
+      big.src = full;
+    }
     $('.lightbox-name').textContent = name;
     $('.lightbox-png').href = icon;
     $('.lightbox-full').hidden = !full;

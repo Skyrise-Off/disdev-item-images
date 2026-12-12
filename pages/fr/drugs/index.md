@@ -5,19 +5,19 @@ cards:
   - title: "Weed"
     url: /fr/drugs/weed/
     image: /images/drugs/weed/weed_baggy.png
-    text: "Graines, têtes, briques et sachets · 0 objets"
+    text: "Graines, têtes, briques et sachets · 5 objets"
   - title: "Cocaïne"
     url: /fr/drugs/cocaine/
     image: /images/drugs/cocaine/coca_leaf.png
-    text: "Feuilles de coca, pâte, poudre et briques · 0 objets"
+    text: "Feuilles de coca, pâte, poudre et briques · 7 objets"
   - title: "Meth"
     url: /fr/drugs/meth/
     image: /images/drugs/meth/meth_baggy.png
-    text: "Cristaux, cachets et précurseur · 0 objets"
+    text: "Cristaux, cachets et précurseur · 4 objets"
   - title: "Matériel de labo"
     url: /fr/drugs/lab-supplies/
     image: /images/drugs/lab-supplies/chemical_barrel.png
-    text: "Produits chimiques, barils, engrais et séchoir · 0 objets"
+    text: "Produits chimiques, barils, engrais et séchoir · 6 objets"
 permalink: /fr/drugs/
 lang: fr
 alt_url: /drugs/

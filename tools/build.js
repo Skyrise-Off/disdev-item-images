@@ -76,7 +76,7 @@ const pngs = (dir) => {
   return fs.existsSync(full) ? fs.readdirSync(full).filter((f) => f.endsWith('.png')).sort() : [];
 };
 const leaves = () => CATEGORIES.flatMap((c) => (c.children ? c.children.map((k) => [c, k]) : [[null, c]]));
-const count = (cat) => (cat.children ? cat.children.reduce((n, k) => n + pngs(dirOf(k, cat)).length, 0) : pngs(cat.slug).length);
+const count = (cat, parent) => (cat.children ? cat.children.reduce((n, k) => n + pngs(dirOf(k, cat)).length, 0) : pngs(dirOf(cat, parent)).length);
 const total = () => leaves().reduce((n, [p, c]) => n + pngs(dirOf(c, p)).length, 0);
 function iconOf(cat, parent) {
   if (cat.children) return `${cat.slug}/${cat.icon}.png`;
@@ -95,7 +95,7 @@ function cardsYaml(lang, items, parent) {
       `  - title: ${yaml(c[lang])}`,
       `    url: ${url(lang, ...(parent ? [parent.slug] : []), c.slug)}`,
       illustration ? `    image: /${illustration}\n    fit: art` : `    image: /images/${iconOf(c, parent)}`,
-      `    text: ${yaml(`${text(lang, c)} · ${count(c)} ${T[lang].items}`)}`,
+      `    text: ${yaml(`${text(lang, c)} · ${count(c, parent)} ${T[lang].items}`)}`,
     ].join('\n');
   }).join('\n');
 }

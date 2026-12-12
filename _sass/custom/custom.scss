@@ -33,7 +33,7 @@ $dd-shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 32px rgba(0, 0, 0, 0.35);
 .item-media:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
 .main-content code.item-name, .item-name { display: block; overflow: hidden; margin: 2px 4px 0; padding: 0; border: 0; background: none; color: #fff; font-size: 0.8rem; line-height: 1.4; text-align: center; text-overflow: ellipsis; white-space: nowrap; }
 .item-card .btn { margin: 0; min-height: 32px; padding: 0.3em 0.6em; font-size: 0.75rem; line-height: 1.4; text-align: center; box-shadow: none; }
-.item-download { display: block; margin-top: auto !important; }
+.item-download { display: flex; align-items: center; justify-content: center; margin-top: auto !important; }
 .item-secondary { display: grid; grid-template-columns: repeat(auto-fit, minmax(76px, 1fr)); gap: 6px; }
 .item-secondary .btn { display: flex; align-items: center; justify-content: center; border: 1px solid $dd-edge; background: transparent; color: $grey-lt-100; white-space: nowrap; }
 @media (hover: hover) {
@@ -70,7 +70,7 @@ $dd-shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 32px rgba(0, 0, 0, 0.35);
 .lightbox-info { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 14px 8px 10px; }
 .main-content .lightbox-name, .lightbox-name { padding: 0; border: 0; background: none; color: #fff; font-size: 1rem; overflow-wrap: anywhere; text-align: center; }
 .lightbox-actions, .lightbox-snippets { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; }
-.lightbox-actions .btn, .lightbox-snippets .btn { margin: 0; min-height: 34px; font-size: 0.8rem; box-shadow: none; }
+.lightbox-actions .btn, .lightbox-snippets .btn { display: inline-flex; align-items: center; justify-content: center; margin: 0; min-height: 36px; padding: 0 0.9em; line-height: 1; font-size: 0.8rem; box-shadow: none; }
 .lightbox-actions .btn:not(.btn-primary), .lightbox-snippets .btn { border: 1px solid $dd-edge; background: transparent; color: $grey-lt-100; }
 .lightbox-snippets { padding-top: 12px; border-top: 1px solid $dd-edge; width: 100%; }
 .lightbox-snippets span { width: 100%; font-size: 0.75rem; color: $grey-lt-300; text-align: center; }
@@ -88,7 +88,8 @@ $dd-shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 32px rgba(0, 0, 0, 0.35);
   .dd-cards, .item-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .dd-card-title { font-size: 0.9rem; }
   .dd-card-text { font-size: 0.75rem; }
-  .item-secondary { grid-template-columns: 1fr; }
+  .item-secondary { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+  .item-secondary .btn { padding: 0.3em 0.2em; font-size: 0.7rem; white-space: normal; line-height: 1.2; }
 }
 
 @media (prefers-reduced-motion: reduce) {
