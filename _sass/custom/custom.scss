@@ -35,6 +35,8 @@ $dd-shadow-hover: if($dd-light, (0 2px 4px rgba(0, 0, 0, 0.08), 0 12px 28px rgba
 .item-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(190px, 100%), 1fr)); gap: 16px; margin: 1rem 0 1.5rem; }
 .item-card { display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 8px; border: 1px solid $dd-edge; border-radius: 16px; background: $dd-surface; box-shadow: $dd-shadow; scroll-margin-top: 4rem; transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease; }
 .item-card[hidden] { display: none; }
+// Off-screen cards are not laid out or painted until they come near the screen (big grids stay fast).
+.item-grid .item-card { content-visibility: auto; contain-intrinsic-size: auto 340px; }
 .item-card:target { border-color: $link-color; box-shadow: 0 0 0 2px $link-color; }
 .item-media { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 1; padding: 0; border: 0; border-radius: 8px; background: $dd-media; cursor: zoom-in; -webkit-tap-highlight-color: transparent; }
 .item-media img { width: 80%; height: 80%; object-fit: contain; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35)); transition: transform 0.15s ease; }
