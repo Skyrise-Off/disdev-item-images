@@ -97,7 +97,7 @@ $dd-shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 32px rgba(0, 0, 0, 0.35);
 
 // ---- Small screens: two columns, visible language switch --------------------------------
 @media (max-width: 49.99rem) {
-  .lang-menu--inline { display: block; float: right; margin: 0 0 0.5rem 0.5rem; }
+  .lang-menu--inline { display: block; width: fit-content; margin: 0 0 0.75rem auto; z-index: 5; }
   .dd-cards, .item-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .dd-card-title { font-size: 0.9rem; }
   .dd-card-text { font-size: 0.75rem; }

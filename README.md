@@ -57,6 +57,19 @@
 | [**Money and valuables**](https://skyrise-off.github.io/disdev-item-images/valuables/) | 5 | <img src="images/valuables/cash_bag.png" width="56" alt="cash_bag"> <img src="images/valuables/diamond.png" width="56" alt="diamond"> <img src="images/valuables/diamond_ring.png" width="56" alt="diamond_ring"> <img src="images/valuables/pearl_necklace.png" width="56" alt="pearl_necklace"> <img src="images/valuables/watch_silver.png" width="56" alt="watch_silver"> |
 | [**Ammo and forensics**](https://skyrise-off.github.io/disdev-item-images/ammo-forensics/) | 10 | <img src="images/ammo-forensics/bullet_casing.png" width="56" alt="bullet_casing"> <img src="images/ammo-forensics/casing_45acp.png" width="56" alt="casing_45acp"> <img src="images/ammo-forensics/casing_50ae.png" width="56" alt="casing_50ae"> <img src="images/ammo-forensics/casing_50bmg.png" width="56" alt="casing_50bmg"> <img src="images/ammo-forensics/casing_556.png" width="56" alt="casing_556"> |
 
+## Repository layout
+
+```text
+images/<category>/<item>.png           256 x 256 icons, file name = item name
+images/<category>/sources/<item>.png   full-size pictures
+languages/<code>/                      website pages, one folder per language (generated)
+tools/build.js                         builds the website pages and this README from images/
+tools/i18n.js                          website texts in every language
+tools/check-links.js                   checks every link and image path
+```
+
+Adding an icon: drop it in `images/<category>/`, then run `node tools/build.js` and `node tools/check-links.js`.
+
 ## License
 
 The images are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Use, edit and share them, in free or paid servers and scripts, as long as you credit DisDev:
