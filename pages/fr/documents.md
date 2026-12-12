@@ -14,11 +14,11 @@ search_exclude: true
 
 # Documents et cartes
 
-Licence et cartes d'identité · 1 objets. Cliquez sur une icône pour l'agrandir. **PNG 256** : l'icône pour l'inventaire. **Grand format** : l'image d'origine.
+Licence et cartes d'identité · 1 objets. Cliquez sur une icône pour l'agrandir. **Télécharger PNG** : l'icône 256 × 256 pour l'inventaire. **Grand format** : l'image d'origine.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrer par nom…" aria-label="Filtrer par nom…"></div>
 
 <div class="item-grid" data-lang="fr">
-<div class="item-card" id="license_card" data-name="license_card" data-cat="documents" data-icon="{{ '/images/documents/license_card.png' | relative_url }}"><button type="button" class="item-media" aria-label="license_card"><img src="{{ '/images/documents/license_card.png' | relative_url }}" alt="license_card" loading="lazy" width="256" height="256"></button><code class="item-name">license_card</code><span class="item-actions"><a class="btn btn-primary" href="{{ '/images/documents/license_card.png' | relative_url }}" download>PNG 256</a><button type="button" class="btn item-copy" data-copy="license_card" data-done="Copié !">Copier le nom</button></span></div>
+<div class="item-card" id="license_card" data-name="license_card" data-cat="documents" data-icon="{{ '/images/documents/license_card.png' | relative_url }}"><button type="button" class="item-media" aria-label="license_card"><img src="{{ '/images/documents/license_card.png' | relative_url }}" alt="license_card" loading="lazy" width="256" height="256"></button><code class="item-name" title="license_card">license_card</code><a class="btn btn-primary item-download" href="{{ '/images/documents/license_card.png' | relative_url }}" download="license_card.png">Télécharger PNG</a><span class="item-secondary"><button type="button" class="btn item-copy" data-copy="license_card" data-done="Copié !">Copier le nom</button></span></div>
 </div>
 <p class="item-empty" hidden>Aucun objet ne correspond à ce nom.</p>

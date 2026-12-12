@@ -43,22 +43,22 @@ const CATEGORIES = [
 
 const T = {
   en: {
-    home: 'Home', all: 'All items', download: 'PNG 256', full: 'Full size', copy: 'Copy name', copied: 'Copied!', items: 'items',
+    home: 'Home', all: 'All items', download: 'Download PNG', full: 'Full size', copy: 'Copy name', copied: 'Copied!', items: 'items',
     search: 'Filter by name…', allChip: 'All', noResult: 'No item matches this name.',
     tagline: 'Free item icons for FiveM inventories',
     intro: 'icons for **ox_inventory**, **qb-inventory** and any FiveM inventory. 256 × 256 PNG, transparent background, file name = item name. Free under CC BY 4.0.',
     how: 'Pick a category or [browse all items]({{ \'/all/\' | relative_url }}). Click an icon to see it large, download it, or copy its item definition for ox_inventory, QBCore or ESX.',
-    leafIntro: 'Click an icon to see it large. **PNG 256** is the inventory icon, **Full size** the original picture.',
+    leafIntro: 'Click an icon to see it large. **Download PNG** gives the 256 × 256 inventory icon, **Full size** the original picture.',
     allIntro: 'Every icon on one page. Type a name or pick a category.',
     switchTo: 'Français',
   },
   fr: {
-    home: 'Accueil', all: 'Tous les objets', download: 'PNG 256', full: 'Grand format', copy: 'Copier le nom', copied: 'Copié !', items: 'objets',
+    home: 'Accueil', all: 'Tous les objets', download: 'Télécharger PNG', full: 'Grand format', copy: 'Copier le nom', copied: 'Copié !', items: 'objets',
     search: 'Filtrer par nom…', allChip: 'Tout', noResult: 'Aucun objet ne correspond à ce nom.',
     tagline: "Icônes d'objets gratuites pour les inventaires FiveM",
     intro: "icônes pour **ox_inventory**, **qb-inventory** et tout inventaire FiveM. PNG 256 × 256, fond transparent, nom du fichier = nom de l'objet. Gratuites sous licence CC BY 4.0.",
     how: "Choisissez une catégorie ou [parcourez tous les objets]({{ '/fr/all/' | relative_url }}). Cliquez sur une icône pour l'agrandir, la télécharger ou copier sa définition pour ox_inventory, QBCore ou ESX.",
-    leafIntro: "Cliquez sur une icône pour l'agrandir. **PNG 256** : l'icône pour l'inventaire. **Grand format** : l'image d'origine.",
+    leafIntro: "Cliquez sur une icône pour l'agrandir. **Télécharger PNG** : l'icône 256 × 256 pour l'inventaire. **Grand format** : l'image d'origine.",
     allIntro: 'Toutes les icônes sur une page. Tapez un nom ou choisissez une catégorie.',
     switchTo: 'English',
   },
@@ -113,9 +113,10 @@ function itemCard(lang, dir, file, catLabel) {
   const full = fs.existsSync(path.join(root, sourcePath)) ? rel('/' + sourcePath) : '';
   return `<div class="item-card" id="${name}" data-name="${name}" data-cat="${catLabel}" data-icon="${icon}"${full ? ` data-full="${full}"` : ''}>` +
     `<button type="button" class="item-media" aria-label="${name}"><img src="${icon}" alt="${name}" loading="lazy" width="256" height="256"></button>` +
-    `<code class="item-name">${name}</code><span class="item-actions">` +
-    `<a class="btn btn-primary" href="${icon}" download>${t.download}</a>` +
-    (full ? `<a class="btn" href="${full}" download>${t.full}</a>` : '') +
+    `<code class="item-name" title="${name}">${name}</code>` +
+    `<a class="btn btn-primary item-download" href="${icon}" download="${file}">${t.download}</a>` +
+    `<span class="item-secondary">` +
+    (full ? `<a class="btn item-full" href="${full}" download="${file}">${t.full}</a>` : '') +
     `<button type="button" class="btn item-copy" data-copy="${name}" data-done="${t.copied}">${t.copy}</button></span></div>`;
 }
 
@@ -244,7 +245,7 @@ ${n} item icons, free for every FiveM server. They work with **ox_inventory**, *
 
 ## Quick start
 
-1. Find your icon on the [website](${SITE}) and click **PNG 256**, or take it from the [\`images/\`](images) folder.
+1. Find your icon on the [website](${SITE}) and click **Download PNG**, or take it from the [\`images/\`](images) folder.
 2. Copy it into your inventory's image folder:
    - **ox_inventory**: \`ox_inventory/web/images/\`
    - **qb-inventory**: \`qb-inventory/html/images/\`

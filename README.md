@@ -28,7 +28,7 @@
 
 ## Quick start
 
-1. Find your icon on the [website](https://skyrise-off.github.io/disdev-item-images/) and click **PNG 256**, or take it from the [`images/`](images) folder.
+1. Find your icon on the [website](https://skyrise-off.github.io/disdev-item-images/) and click **Download PNG**, or take it from the [`images/`](images) folder.
 2. Copy it into your inventory's image folder:
    - **ox_inventory**: `ox_inventory/web/images/`
    - **qb-inventory**: `qb-inventory/html/images/`

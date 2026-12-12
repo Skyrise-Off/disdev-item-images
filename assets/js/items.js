@@ -1,8 +1,8 @@
 // Item pages: copy buttons, live filter, category chips and the lightbox.
 (() => {
   const TEXT = {
-    en: { close: 'Close', prev: 'Previous item', next: 'Next item', copy: 'Copy name', copied: 'Copied!', png: 'PNG 256', full: 'Full size', copyFor: 'Copy item for' },
-    fr: { close: 'Fermer', prev: 'Objet précédent', next: 'Objet suivant', copy: 'Copier le nom', copied: 'Copié !', png: 'PNG 256', full: 'Grand format', copyFor: "Copier l'objet pour" },
+    en: { close: 'Close', prev: 'Previous item', next: 'Next item', copy: 'Copy name', copied: 'Copied!', png: 'Download PNG', full: 'Full size', copyFor: 'Copy item for' },
+    fr: { close: 'Fermer', prev: 'Objet précédent', next: 'Objet suivant', copy: 'Copier le nom', copied: 'Copié !', png: 'Télécharger PNG', full: 'Grand format', copyFor: "Copier l'objet pour" },
   };
   const grid = document.querySelector('.item-grid');
   if (!grid) return;
