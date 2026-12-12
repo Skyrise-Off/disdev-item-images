@@ -30,10 +30,6 @@ cards:
     url: /it/valuables/
     image: /images/valuables/diamond.png
     text: "Borsa di contanti, diamante, gioielli e orologio · 5 oggetti"
-  - title: "Documenti e tessere"
-    url: /it/documents/
-    image: /images/documents/license_card.png
-    text: "Licenza e carte d’identità · 1 oggetti"
   - title: "Munizioni e scientifica"
     url: /it/ammo-forensics/
     image: /images/ammo-forensics/casing_9mm.png
@@ -48,7 +44,7 @@ cards:
 Icone di oggetti gratuite per gli inventari FiveM.
 {: .fs-6 .fw-300 }
 
-**156** icone per **ox_inventory**, **qb-inventory** e qualsiasi inventario FiveM. PNG 256 × 256, sfondo trasparente, nome del file = nome dell’oggetto. Gratis con licenza CC BY 4.0.
+**155** icone per **ox_inventory**, **qb-inventory** e qualsiasi inventario FiveM. PNG 256 × 256, sfondo trasparente, nome del file = nome dell’oggetto. Gratis con licenza CC BY 4.0.
 
 Scegli una categoria o [sfoglia tutti gli oggetti]({{ '/it/all/' | relative_url }}). Clicca su un’icona per vederla in grande, scaricarla o copiare la definizione dell’oggetto per ox_inventory, QBCore o ESX.
 

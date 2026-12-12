@@ -30,10 +30,6 @@ cards:
     url: /da/valuables/
     image: /images/valuables/diamond.png
     text: "Pengetaske, diamant, smykker og ur · 5 genstande"
-  - title: "Dokumenter og kort"
-    url: /da/documents/
-    image: /images/documents/license_card.png
-    text: "Licens og id-kort · 1 genstande"
   - title: "Ammunition og kriminalteknik"
     url: /da/ammo-forensics/
     image: /images/ammo-forensics/casing_9mm.png
@@ -48,7 +44,7 @@ cards:
 Gratis genstandsikoner til FiveM-inventarer.
 {: .fs-6 .fw-300 }
 
-**156** ikoner til **ox_inventory**, **qb-inventory** og alle FiveM-inventarer. PNG 256 × 256, gennemsigtig baggrund, filnavn = genstandens navn. Gratis under CC BY 4.0.
+**155** ikoner til **ox_inventory**, **qb-inventory** og alle FiveM-inventarer. PNG 256 × 256, gennemsigtig baggrund, filnavn = genstandens navn. Gratis under CC BY 4.0.
 
 Vælg en kategori eller [se alle genstande]({{ '/da/all/' | relative_url }}). Klik på et ikon for at se det stort, hente det eller kopiere genstandens definition til ox_inventory, QBCore eller ESX.
 

@@ -30,10 +30,6 @@ cards:
     url: /pl/valuables/
     image: /images/valuables/diamond.png
     text: "Torba na gotówkę, diament, biżuteria i zegarek · 5 przedmiotów"
-  - title: "Dokumenty i karty"
-    url: /pl/documents/
-    image: /images/documents/license_card.png
-    text: "Licencja i dowody tożsamości · 1 przedmiotów"
   - title: "Amunicja i kryminalistyka"
     url: /pl/ammo-forensics/
     image: /images/ammo-forensics/casing_9mm.png
@@ -48,7 +44,7 @@ cards:
 Darmowe ikony przedmiotów do ekwipunków FiveM.
 {: .fs-6 .fw-300 }
 
-**156** ikon do **ox_inventory**, **qb-inventory** i każdego ekwipunku FiveM. PNG 256 × 256, przezroczyste tło, nazwa pliku = nazwa przedmiotu. Za darmo na licencji CC BY 4.0.
+**155** ikon do **ox_inventory**, **qb-inventory** i każdego ekwipunku FiveM. PNG 256 × 256, przezroczyste tło, nazwa pliku = nazwa przedmiotu. Za darmo na licencji CC BY 4.0.
 
 Wybierz kategorię lub [przeglądaj wszystkie przedmioty]({{ '/pl/all/' | relative_url }}). Kliknij ikonę, aby ją powiększyć, pobrać lub skopiować definicję przedmiotu dla ox_inventory, QBCore lub ESX.
 

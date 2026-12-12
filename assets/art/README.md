@@ -11,7 +11,6 @@ Put the illustrations here, then run `node tools/build.js` and `node tools/check
 | `categories/tools.png` | 1280 x 800 (16:10) | Category card |
 | `categories/electronics.png` | 1280 x 800 (16:10) | Category card |
 | `categories/valuables.png` | 1280 x 800 (16:10) | Category card |
-| `categories/documents.png` | 1280 x 800 (16:10) | Category card |
 | `categories/ammo-forensics.png` | 1280 x 800 (16:10) | Category card |
 
 A missing file is not an error: the card shows an item icon of its category instead.

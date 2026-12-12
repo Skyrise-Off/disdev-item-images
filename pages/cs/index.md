@@ -30,10 +30,6 @@ cards:
     url: /cs/valuables/
     image: /images/valuables/diamond.png
     text: "Taška s penězi, diamant, šperky a hodinky · 5 předmětů"
-  - title: "Dokumenty a karty"
-    url: /cs/documents/
-    image: /images/documents/license_card.png
-    text: "Licence a průkazy totožnosti · 1 předmětů"
   - title: "Střelivo a kriminalistika"
     url: /cs/ammo-forensics/
     image: /images/ammo-forensics/casing_9mm.png
@@ -48,7 +44,7 @@ cards:
 Ikony předmětů zdarma pro inventáře FiveM.
 {: .fs-6 .fw-300 }
 
-**156** ikon pro **ox_inventory**, **qb-inventory** a jakýkoli inventář FiveM. PNG 256 × 256, průhledné pozadí, název souboru = název předmětu. Zdarma pod licencí CC BY 4.0.
+**155** ikon pro **ox_inventory**, **qb-inventory** a jakýkoli inventář FiveM. PNG 256 × 256, průhledné pozadí, název souboru = název předmětu. Zdarma pod licencí CC BY 4.0.
 
 Vyberte kategorii nebo [projděte všechny předměty]({{ '/cs/all/' | relative_url }}). Klikněte na ikonu pro zvětšení, stažení nebo zkopírování definice předmětu pro ox_inventory, QBCore či ESX.
 

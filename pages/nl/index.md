@@ -30,10 +30,6 @@ cards:
     url: /nl/valuables/
     image: /images/valuables/diamond.png
     text: "Geldtas, diamant, sieraden en horloge · 5 items"
-  - title: "Documenten en kaarten"
-    url: /nl/documents/
-    image: /images/documents/license_card.png
-    text: "Vergunning en identiteitskaarten · 1 items"
   - title: "Munitie en forensisch"
     url: /nl/ammo-forensics/
     image: /images/ammo-forensics/casing_9mm.png
@@ -48,7 +44,7 @@ cards:
 Gratis item-iconen voor FiveM-inventarissen.
 {: .fs-6 .fw-300 }
 
-**156** iconen voor **ox_inventory**, **qb-inventory** en elke FiveM-inventaris. PNG 256 × 256, transparante achtergrond, bestandsnaam = itemnaam. Gratis onder CC BY 4.0.
+**155** iconen voor **ox_inventory**, **qb-inventory** en elke FiveM-inventaris. PNG 256 × 256, transparante achtergrond, bestandsnaam = itemnaam. Gratis onder CC BY 4.0.
 
 Kies een categorie of [bekijk alle items]({{ '/nl/all/' | relative_url }}). Klik op een icoon om het groot te zien, te downloaden of de itemdefinitie voor ox_inventory, QBCore of ESX te kopiëren.
 

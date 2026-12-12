@@ -30,10 +30,6 @@ cards:
     url: /tr/valuables/
     image: /images/valuables/diamond.png
     text: "Para çantası, elmas, mücevher ve saat · 5 eşya"
-  - title: "Belgeler ve kartlar"
-    url: /tr/documents/
-    image: /images/documents/license_card.png
-    text: "Ruhsat ve kimlik kartları · 1 eşya"
   - title: "Mühimmat ve adli"
     url: /tr/ammo-forensics/
     image: /images/ammo-forensics/casing_9mm.png
@@ -48,7 +44,7 @@ cards:
 FiveM envanterleri için ücretsiz eşya ikonları.
 {: .fs-6 .fw-300 }
 
-**ox_inventory**, **qb-inventory** ve tüm FiveM envanterleri için **156** ikon. PNG 256 × 256, şeffaf arka plan, dosya adı = eşya adı. CC BY 4.0 lisansıyla ücretsiz.
+**ox_inventory**, **qb-inventory** ve tüm FiveM envanterleri için **155** ikon. PNG 256 × 256, şeffaf arka plan, dosya adı = eşya adı. CC BY 4.0 lisansıyla ücretsiz.
 
 Bir kategori seçin veya [tüm eşyalara göz atın]({{ '/tr/all/' | relative_url }}). Büyük görmek, indirmek ya da ox_inventory, QBCore veya ESX için eşya tanımını kopyalamak için bir ikona tıklayın.
 

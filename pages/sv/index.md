@@ -30,10 +30,6 @@ cards:
     url: /sv/valuables/
     image: /images/valuables/diamond.png
     text: "Pengaväska, diamant, smycken och klocka · 5 föremål"
-  - title: "Dokument och kort"
-    url: /sv/documents/
-    image: /images/documents/license_card.png
-    text: "Licens och id-kort · 1 föremål"
   - title: "Ammunition och kriminalteknik"
     url: /sv/ammo-forensics/
     image: /images/ammo-forensics/casing_9mm.png
@@ -48,7 +44,7 @@ cards:
 Gratis föremålsikoner för FiveM-inventarier.
 {: .fs-6 .fw-300 }
 
-**156** ikoner för **ox_inventory**, **qb-inventory** och alla FiveM-inventarier. PNG 256 × 256, transparent bakgrund, filnamn = föremålets namn. Gratis under CC BY 4.0.
+**155** ikoner för **ox_inventory**, **qb-inventory** och alla FiveM-inventarier. PNG 256 × 256, transparent bakgrund, filnamn = föremålets namn. Gratis under CC BY 4.0.
 
 Välj en kategori eller [bläddra bland alla föremål]({{ '/sv/all/' | relative_url }}). Klicka på en ikon för att se den stor, ladda ner den eller kopiera föremålsdefinitionen för ox_inventory, QBCore eller ESX.
 

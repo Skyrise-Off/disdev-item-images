@@ -30,10 +30,6 @@ cards:
     url: /hu/valuables/
     image: /images/valuables/diamond.png
     text: "Pénzes táska, gyémánt, ékszerek és óra · 5 tárgy"
-  - title: "Dokumentumok és kártyák"
-    url: /hu/documents/
-    image: /images/documents/license_card.png
-    text: "Engedély és személyi igazolványok · 1 tárgy"
   - title: "Lőszer és bűnügyi labor"
     url: /hu/ammo-forensics/
     image: /images/ammo-forensics/casing_9mm.png
@@ -48,7 +44,7 @@ cards:
 Ingyenes tárgyikonok FiveM-inventárokhoz.
 {: .fs-6 .fw-300 }
 
-**156** ikon az **ox_inventory**, a **qb-inventory** és bármely FiveM-inventár számára. PNG 256 × 256, átlátszó háttér, fájlnév = tárgynév. Ingyenes, CC BY 4.0 licenc alatt.
+**155** ikon az **ox_inventory**, a **qb-inventory** és bármely FiveM-inventár számára. PNG 256 × 256, átlátszó háttér, fájlnév = tárgynév. Ingyenes, CC BY 4.0 licenc alatt.
 
 Válassz kategóriát, vagy [nézd meg az összes tárgyat]({{ '/hu/all/' | relative_url }}). Kattints egy ikonra a nagyításhoz, letöltéshez vagy a tárgydefiníció másolásához (ox_inventory, QBCore, ESX).
 

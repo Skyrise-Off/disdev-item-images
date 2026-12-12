@@ -30,10 +30,6 @@ cards:
     url: /ro/valuables/
     image: /images/valuables/diamond.png
     text: "Geantă de bani, diamant, bijuterii și ceas · 5 obiecte"
-  - title: "Documente și carduri"
-    url: /ro/documents/
-    image: /images/documents/license_card.png
-    text: "Licență și cărți de identitate · 1 obiecte"
   - title: "Muniție și criminalistică"
     url: /ro/ammo-forensics/
     image: /images/ammo-forensics/casing_9mm.png
@@ -48,7 +44,7 @@ cards:
 Iconițe gratuite de obiecte pentru inventarele FiveM.
 {: .fs-6 .fw-300 }
 
-**156** iconițe pentru **ox_inventory**, **qb-inventory** și orice inventar FiveM. PNG 256 × 256, fundal transparent, numele fișierului = numele obiectului. Gratuite sub licența CC BY 4.0.
+**155** iconițe pentru **ox_inventory**, **qb-inventory** și orice inventar FiveM. PNG 256 × 256, fundal transparent, numele fișierului = numele obiectului. Gratuite sub licența CC BY 4.0.
 
 Alege o categorie sau [vezi toate obiectele]({{ '/ro/all/' | relative_url }}). Apasă pe o iconiță pentru a o vedea mare, a o descărca sau a copia definiția obiectului pentru ox_inventory, QBCore sau ESX.
 

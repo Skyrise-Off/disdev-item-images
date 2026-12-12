@@ -4,7 +4,7 @@
 
 # DisDev Item Images
 
-[![Icons](https://img.shields.io/badge/icons-156-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/all/)
+[![Icons](https://img.shields.io/badge/icons-155-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/all/)
 [![License](https://img.shields.io/badge/license-CC%20BY%204.0-7C3AED?style=for-the-badge)](LICENSE)
 [![Website](https://img.shields.io/badge/website-browse-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/)
 [![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
@@ -17,12 +17,12 @@
 
 ## What it is
 
-156 item icons, free for every FiveM server. They work with **ox_inventory**, **qb-inventory** and any inventory that shows PNG pictures.
+155 item icons, free for every FiveM server. They work with **ox_inventory**, **qb-inventory** and any inventory that shows PNG pictures.
 
 - **Ready for the inventory.** 256 × 256 PNG, transparent background, one file per item.
 - **Familiar names.** `weed_baggy.png`, `coke_brick.png`, `power_drill.png`, `car_key_pegassi.png`: the file name is the item name.
 - **Full size included.** Most icons come with their original picture in a `sources/` folder, to crop or edit.
-- **Sorted by what they are.** Keys, drugs, packaging, tools, electronics, valuables, documents, ammo and forensics.
+- **Sorted by what they are.** Keys, drugs, packaging, tools, electronics, valuables, ammo and forensics.
 - **A website to find them fast.** Live filter, categories, large preview, one-click download, and item definitions ready to paste for ox_inventory, QBCore and ESX: [skyrise-off.github.io/disdev-item-images/](https://skyrise-off.github.io/disdev-item-images/)
 - **Free for paid servers too.** CC BY 4.0: credit DisDev and you are done.
 
@@ -55,7 +55,6 @@
 | [**Tools**](https://skyrise-off.github.io/disdev-item-images/tools/) | 2 | <img src="images/tools/lockpick_set.png" width="56" alt="lockpick_set"> <img src="images/tools/power_drill.png" width="56" alt="power_drill"> |
 | [**Electronics**](https://skyrise-off.github.io/disdev-item-images/electronics/) | 10 | <img src="images/electronics/hacking_device.png" width="56" alt="hacking_device"> <img src="images/electronics/hacking_device_antenna.png" width="56" alt="hacking_device_antenna"> <img src="images/electronics/hacking_usb.png" width="56" alt="hacking_usb"> <img src="images/electronics/tablet_black.png" width="56" alt="tablet_black"> <img src="images/electronics/tablet_blue.png" width="56" alt="tablet_blue"> |
 | [**Money and valuables**](https://skyrise-off.github.io/disdev-item-images/valuables/) | 5 | <img src="images/valuables/cash_bag.png" width="56" alt="cash_bag"> <img src="images/valuables/diamond.png" width="56" alt="diamond"> <img src="images/valuables/diamond_ring.png" width="56" alt="diamond_ring"> <img src="images/valuables/pearl_necklace.png" width="56" alt="pearl_necklace"> <img src="images/valuables/watch_silver.png" width="56" alt="watch_silver"> |
-| [**Documents and cards**](https://skyrise-off.github.io/disdev-item-images/documents/) | 1 | <img src="images/documents/license_card.png" width="56" alt="license_card"> |
 | [**Ammo and forensics**](https://skyrise-off.github.io/disdev-item-images/ammo-forensics/) | 10 | <img src="images/ammo-forensics/bullet_casing.png" width="56" alt="bullet_casing"> <img src="images/ammo-forensics/casing_45acp.png" width="56" alt="casing_45acp"> <img src="images/ammo-forensics/casing_50ae.png" width="56" alt="casing_50ae"> <img src="images/ammo-forensics/casing_50bmg.png" width="56" alt="casing_50bmg"> <img src="images/ammo-forensics/casing_556.png" width="56" alt="casing_556"> |
 
 ## License

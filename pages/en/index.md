@@ -29,10 +29,6 @@ cards:
     url: /valuables/
     image: /images/valuables/diamond.png
     text: "Cash bag, diamond, jewelry and watch · 5 items"
-  - title: "Documents and cards"
-    url: /documents/
-    image: /images/documents/license_card.png
-    text: "Licence and ID cards · 1 items"
   - title: "Ammo and forensics"
     url: /ammo-forensics/
     image: /images/ammo-forensics/casing_9mm.png
@@ -47,7 +43,7 @@ cards:
 Free item icons for FiveM inventories.
 {: .fs-6 .fw-300 }
 
-**156** icons for **ox_inventory**, **qb-inventory** and any FiveM inventory. 256 × 256 PNG, transparent background, file name = item name. Free under CC BY 4.0.
+**155** icons for **ox_inventory**, **qb-inventory** and any FiveM inventory. 256 × 256 PNG, transparent background, file name = item name. Free under CC BY 4.0.
 
 Pick a category or [browse all items]({{ '/all/' | relative_url }}). Click an icon to see it large, download it, or copy its item definition for ox_inventory, QBCore or ESX.
 
