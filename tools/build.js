@@ -9,64 +9,57 @@ const REPO = 'https://github.com/Skyrise-Off/disdev-item-images';
 const SITE = 'https://skyrise-off.github.io/disdev-item-images/';
 const DISCORD = 'https://discord.gg/DrSNm7w7tP';
 
-// Category tree. dir = folder under images/; icon = card picture (an item of the category).
+// Category tree. The slug is the folder under images/ and the page address.
+// icon = item shown on the category card until an illustration is added in assets/art/categories/<slug>.png.
 const CATEGORIES = [
   {
-    slug: 'vehicle-keys', en: 'Vehicle keys', fr: 'Clés de véhicule',
-    textEn: 'One key per GTA brand, plus generic families', textFr: 'Une clé par marque GTA, et des familles génériques',
-    icon: 'vehicules/cles/voitures/vehicle_key_pegassi.png',
+    slug: 'keys', en: 'Keys', fr: 'Clés', icon: 'car/car_key_pegassi',
+    textEn: 'Car, motorcycle, boat and aircraft keys', textFr: "Clés de voiture, moto, bateau et avion",
     children: [
-      { slug: 'cars', dir: 'vehicules/cles/voitures', en: 'Cars', fr: 'Voitures', textEn: 'Car keys by brand', textFr: 'Clés de voiture par marque' },
-      { slug: 'motorcycles', dir: 'vehicules/cles/motos', en: 'Motorcycles', fr: 'Motos', textEn: 'Motorcycle keys by brand', textFr: 'Clés de moto par marque' },
-      { slug: 'boats', dir: 'vehicules/cles/bateaux', en: 'Boats', fr: 'Bateaux', textEn: 'Boat keys with floats', textFr: 'Clés de bateau avec flotteur' },
-      { slug: 'aviation', dir: 'vehicules/cles/aviation', en: 'Aviation', fr: 'Aviation', textEn: 'Plane and helicopter keys', textFr: "Clés d'avion et d'hélicoptère" },
-      { slug: 'families', dir: 'vehicules/cles/familles', en: 'Families', fr: 'Familles', textEn: 'Generic keys: classic, luxury, muscle…', textFr: 'Clés génériques : classique, luxe, muscle…' },
+      { slug: 'car', en: 'Car keys', fr: 'Clés de voiture', textEn: 'One key per GTA car brand', textFr: 'Une clé par marque de voiture GTA' },
+      { slug: 'motorcycle', en: 'Motorcycle keys', fr: 'Clés de moto', textEn: 'Motorcycle keys by brand', textFr: 'Clés de moto par marque' },
+      { slug: 'boat', en: 'Boat keys', fr: 'Clés de bateau', textEn: 'Boat keys with floating key rings', textFr: 'Clés de bateau avec porte-clés flottant' },
+      { slug: 'aircraft', en: 'Aircraft keys', fr: "Clés d'avion", textEn: 'Plane and helicopter keys by brand', textFr: "Clés d'avion et d'hélicoptère par marque" },
+      { slug: 'generic', en: 'Generic keys', fr: 'Clés génériques', textEn: 'Keys without a brand: remotes, flip keys, tags, door key', textFr: 'Clés sans marque : télécommandes, clés pliantes, porte-clés, clé de porte' },
     ],
   },
   {
-    slug: 'drugs', en: 'Drugs', fr: 'Drogues',
-    textEn: 'Weed, cocaine and meth, from seed to bag', textFr: 'Weed, cocaïne et meth, de la graine au sachet',
-    icon: 'drogues/weed/ddg_weed_bag.png',
+    slug: 'drugs', en: 'Drugs', fr: 'Drogues', icon: 'weed/weed_baggy',
+    textEn: 'Weed, cocaine and meth, from the seed to the baggy', textFr: 'Weed, cocaïne et meth, de la graine au sachet',
     children: [
-      { slug: 'weed', dir: 'drogues/weed', en: 'Weed', fr: 'Weed', textEn: 'Seeds, buds, bales and bags', textFr: 'Graines, têtes, ballots et sachets' },
-      { slug: 'cocaine', dir: 'drogues/coke', en: 'Cocaine', fr: 'Cocaïne', textEn: 'Leaves, paste, powder and bricks', textFr: 'Feuilles, pâte, poudre et briques' },
-      { slug: 'meth', dir: 'drogues/meth', en: 'Meth', fr: 'Meth', textEn: 'Precursors, crystals and pills', textFr: 'Précurseurs, cristaux et cachets' },
+      { slug: 'weed', en: 'Weed', fr: 'Weed', textEn: 'Seeds, buds, bricks and baggies', textFr: 'Graines, têtes, briques et sachets' },
+      { slug: 'cocaine', en: 'Cocaine', fr: 'Cocaïne', textEn: 'Coca leaves, paste, powder and bricks', textFr: 'Feuilles de coca, pâte, poudre et briques' },
+      { slug: 'meth', en: 'Meth', fr: 'Meth', textEn: 'Crystals, pills and precursor', textFr: 'Cristaux, cachets et précurseur' },
+      { slug: 'lab-supplies', en: 'Lab supplies', fr: 'Matériel de labo', textEn: 'Chemicals, barrels, fertilizer and drying rack', textFr: 'Produits chimiques, barils, engrais et séchoir' },
     ],
   },
-  { slug: 'gang-tools', dir: 'outils-gangs', en: 'Gang tools', fr: 'Outils de gang', textEn: 'Lab supplies, packing and keys', textFr: 'Fournitures de labo, emballage et clés', icon: 'outils-gangs/ddg_hack_key.png' },
-  { slug: 'heists', dir: 'braquages', en: 'Heists', fr: 'Braquages', textEn: 'Jewels, drills and hacking devices', textFr: 'Bijoux, perceuses et appareils de piratage', icon: 'braquages/disdev_jewel_diamond.png' },
-  { slug: 'ballistics', dir: 'balistique', en: 'Ballistics', fr: 'Balistique', textEn: 'Bullet casings by calibre and evidence bag', textFr: 'Douilles par calibre et sachet de preuve', icon: 'balistique/disdev_casing_9mm.png' },
-  { slug: 'business-government', dir: 'entreprises-gouvernement', en: 'Business and government', fr: 'Entreprises et gouvernement', textEn: 'Cash bag and licence', textFr: 'Sac de billets et licence', icon: 'entreprises-gouvernement/disdev_gov_licence.png' },
-  { slug: 'tablets', dir: 'tablettes', en: 'Tablets', fr: 'Tablettes', textEn: 'Tablets in six colours, police tablet', textFr: 'Tablettes en six couleurs, tablette police', icon: 'tablettes/disdev_tablet_lemon.png' },
-  {
-    slug: 'archives', en: 'Archives', fr: 'Archives',
-    textEn: 'Earlier versions, full size', textFr: 'Anciennes versions, en grand format',
-    icon: 'archives/cles-sans-logo/vehicle_key_albany.png',
-    children: [
-      { slug: 'keys-without-logo', dir: 'archives/cles-sans-logo', en: 'Keys without logo', fr: 'Clés sans logo', textEn: 'The first vehicle keys', textFr: 'Les premières clés de véhicule', archive: true },
-      { slug: 'first-versions', dir: 'archives/premieres-versions', en: 'First versions', fr: 'Premières versions', textEn: 'Items redrawn later', textFr: 'Objets redessinés depuis', archive: true },
-    ],
-  },
+  { slug: 'packaging', en: 'Packaging', fr: 'Emballages', icon: 'empty_baggies', textEn: 'Baggies, stretch wrap, tarp and boxes', textFr: 'Sachets, film étirable, bâche et boîtes' },
+  { slug: 'tools', en: 'Tools', fr: 'Outils', icon: 'power_drill', textEn: 'Power drill and lockpick set', textFr: 'Perceuse et kit de crochetage' },
+  { slug: 'electronics', en: 'Electronics', fr: 'Électronique', icon: 'tablet_yellow', textEn: 'Tablets and hacking devices', textFr: 'Tablettes et appareils de piratage' },
+  { slug: 'valuables', en: 'Money and valuables', fr: 'Argent et objets de valeur', icon: 'diamond', textEn: 'Cash bag, diamond, jewelry and watch', textFr: 'Sac de billets, diamant, bijoux et montre' },
+  { slug: 'documents', en: 'Documents and cards', fr: 'Documents et cartes', icon: 'license_card', textEn: 'Licence and ID cards', textFr: "Licence et cartes d'identité" },
+  { slug: 'ammo-forensics', en: 'Ammo and forensics', fr: 'Munitions et police scientifique', icon: 'casing_9mm', textEn: 'Bullet casings by calibre and evidence bag', textFr: 'Douilles par calibre et sachet de preuve' },
 ];
 
 const T = {
   en: {
-    home: 'Home', download: 'PNG 256', full: 'Full size', copy: 'Copy name', copied: 'Copied!', items: 'items', file: 'Download',
+    home: 'Home', all: 'All items', download: 'PNG 256', full: 'Full size', copy: 'Copy name', copied: 'Copied!', items: 'items',
+    search: 'Filter by name…', allChip: 'All', noResult: 'No item matches this name.',
     tagline: 'Free item icons for FiveM inventories',
-    intro: 'icons for **ox_inventory**, **qb-inventory** and any FiveM inventory. 256 × 256 PNG, transparent background, named after their item. Free under CC BY 4.0.',
-    how: 'Click a category, then download an icon. Copy it into `ox_inventory/web/images/` (or `qb-inventory/html/images/`) and give it the name of your item.',
-    leafIntro: 'Click **PNG 256** for the inventory icon, **Full size** for the original picture. The file name is the item name.',
-    archiveIntro: 'Earlier versions, kept for history. Full size only.',
+    intro: 'icons for **ox_inventory**, **qb-inventory** and any FiveM inventory. 256 × 256 PNG, transparent background, file name = item name. Free under CC BY 4.0.',
+    how: 'Pick a category or [browse all items]({{ \'/all/\' | relative_url }}). Click an icon to see it large, download it, or copy its item definition for ox_inventory, QBCore or ESX.',
+    leafIntro: 'Click an icon to see it large. **PNG 256** is the inventory icon, **Full size** the original picture.',
+    allIntro: 'Every icon on one page. Type a name or pick a category.',
     switchTo: 'Français',
-    footer: `Images by <a href="${DISCORD}">DisDev</a>, CC BY 4.0. Generated with AI (ChatGPT) and edited by DisDev. GTA brand logos belong to Rockstar Games. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.`,
   },
   fr: {
-    home: 'Accueil', download: 'PNG 256', full: 'Grand format', copy: 'Copier le nom', copied: 'Copié !', items: 'objets', file: 'Télécharger',
+    home: 'Accueil', all: 'Tous les objets', download: 'PNG 256', full: 'Grand format', copy: 'Copier le nom', copied: 'Copié !', items: 'objets',
+    search: 'Filtrer par nom…', allChip: 'Tout', noResult: 'Aucun objet ne correspond à ce nom.',
     tagline: "Icônes d'objets gratuites pour les inventaires FiveM",
-    intro: "icônes pour **ox_inventory**, **qb-inventory** et tout inventaire FiveM. PNG 256 × 256, fond transparent, au nom de l'objet. Gratuites sous licence CC BY 4.0.",
-    how: "Choisissez une catégorie, puis téléchargez une icône. Copiez-la dans `ox_inventory/web/images/` (ou `qb-inventory/html/images/`) avec le nom de votre objet.",
-    leafIntro: "**PNG 256** : l'icône pour l'inventaire. **Grand format** : l'image d'origine. Le nom du fichier est le nom de l'objet.",
-    archiveIntro: "Anciennes versions, gardées pour l'historique. Grand format uniquement.",
+    intro: "icônes pour **ox_inventory**, **qb-inventory** et tout inventaire FiveM. PNG 256 × 256, fond transparent, nom du fichier = nom de l'objet. Gratuites sous licence CC BY 4.0.",
+    how: "Choisissez une catégorie ou [parcourez tous les objets]({{ '/fr/all/' | relative_url }}). Cliquez sur une icône pour l'agrandir, la télécharger ou copier sa définition pour ox_inventory, QBCore ou ESX.",
+    leafIntro: "Cliquez sur une icône pour l'agrandir. **PNG 256** : l'icône pour l'inventaire. **Grand format** : l'image d'origine.",
+    allIntro: 'Toutes les icônes sur une page. Tapez un nom ou choisissez une catégorie.',
     switchTo: 'English',
   },
 };
@@ -75,152 +68,164 @@ const T = {
 // banner.png: 1920 x 640 (3:1). categories/<slug>.png: 1280 x 800 (16:10), one per top category.
 const ART = 'assets/art';
 const art = (rel) => (fs.existsSync(path.join(root, ART, rel)) ? `${ART}/${rel}` : null);
-const categoryArt = (cat) => art(`categories/${cat.slug}.png`);
 
+// Folder helpers. A category's dir is its slug, a child's dir is parent/child.
+const dirOf = (cat, parent) => (parent ? `${parent.slug}/${cat.slug}` : cat.slug);
 const pngs = (dir) => {
   const full = path.join(root, 'images', dir);
   return fs.existsSync(full) ? fs.readdirSync(full).filter((f) => f.endsWith('.png')).sort() : [];
 };
-const count = (cat) => (cat.children ? cat.children.reduce((n, c) => n + count(c), 0) : pngs(cat.dir).length);
-const iconOf = (cat) => cat.icon && cat.icon.includes('/') ? cat.icon : `${cat.dir}/${pngs(cat.dir)[0]}`;
+const leaves = () => CATEGORIES.flatMap((c) => (c.children ? c.children.map((k) => [c, k]) : [[null, c]]));
+const count = (cat) => (cat.children ? cat.children.reduce((n, k) => n + pngs(dirOf(k, cat)).length, 0) : pngs(cat.slug).length);
+const total = () => leaves().reduce((n, [p, c]) => n + pngs(dirOf(c, p)).length, 0);
+function iconOf(cat, parent) {
+  if (cat.children) return `${cat.slug}/${cat.icon}.png`;
+  const dir = dirOf(cat, parent);
+  return `${dir}/${cat.icon ? cat.icon + '.png' : pngs(dir)[0]}`;
+}
 const url = (lang, ...slugs) => (lang === 'fr' ? '/fr/' : '/') + slugs.map((s) => s + '/').join('');
 const yaml = (s) => JSON.stringify(s);
+const rel = (p) => `{{ '${p}' | relative_url }}`;
+const text = (lang, c) => c[lang === 'fr' ? 'textFr' : 'textEn'];
 
-function cardsYaml(lang, items, parentSlugs) {
-  return items.map((c) => [
-    `  - title: ${yaml(c[lang])}`,
-    `    url: ${url(lang, ...parentSlugs, c.slug)}`,
-    categoryArt(c) ? `    image: /${categoryArt(c)}\n    fit: art` : `    image: /images/${iconOf(c)}`,
-    `    text: ${yaml(`${c[lang === 'fr' ? 'textFr' : 'textEn']} · ${count(c)} ${T[lang].items}`)}`,
-  ].join('\n')).join('\n');
+function cardsYaml(lang, items, parent) {
+  return items.map((c) => {
+    const illustration = !parent && art(`categories/${c.slug}.png`);
+    return [
+      `  - title: ${yaml(c[lang])}`,
+      `    url: ${url(lang, ...(parent ? [parent.slug] : []), c.slug)}`,
+      illustration ? `    image: /${illustration}\n    fit: art` : `    image: /images/${iconOf(c, parent)}`,
+      `    text: ${yaml(`${text(lang, c)} · ${count(c)} ${T[lang].items}`)}`,
+    ].join('\n');
+  }).join('\n');
 }
 
 function frontMatter(fields) {
   return '---\n' + Object.entries(fields).filter(([, v]) => v !== undefined && v !== null).map(([k, v]) => `${k}: ${v}`).join('\n') + '\n---\n';
 }
 
-function itemGrid(lang, cat) {
+// One item card. The picture opens the lightbox (assets/js/items.js).
+function itemCard(lang, dir, file, catLabel) {
   const t = T[lang];
-  const cards = pngs(cat.dir).map((file) => {
-    const name = file.slice(0, -4);
-    const icon = `{{ '/images/${cat.dir}/${file}' | relative_url }}`;
-    const source = `images/${cat.dir}/sources/${file}`;
-    const links = cat.archive
-      ? `<a class="btn btn-primary" href="${icon}" download>${t.file}</a>`
-      : `<a class="btn btn-primary" href="${icon}" download>${t.download}</a>` +
-        (fs.existsSync(path.join(root, source)) ? `<a class="btn" href="{{ '/${source}' | relative_url }}" download>${t.full}</a>` : '');
-    return `<div class="item-card" id="${name}"><span class="item-media"><img src="${icon}" alt="${name}" loading="lazy" width="256" height="256"></span>` +
-      `<code class="item-name">${name}</code><span class="item-actions">${links}<button type="button" class="btn item-copy" data-copy="${name}" data-done="${t.copied}">${t.copy}</button></span></div>`;
-  });
-  return `<div class="item-grid">\n${cards.join('\n')}\n</div>\n`;
+  const name = file.slice(0, -4);
+  const icon = rel(`/images/${dir}/${file}`);
+  const sourcePath = `images/${dir}/sources/${file}`;
+  const full = fs.existsSync(path.join(root, sourcePath)) ? rel('/' + sourcePath) : '';
+  return `<div class="item-card" id="${name}" data-name="${name}" data-cat="${catLabel}" data-icon="${icon}"${full ? ` data-full="${full}"` : ''}>` +
+    `<button type="button" class="item-media" aria-label="${name}"><img src="${icon}" alt="${name}" loading="lazy" width="256" height="256"></button>` +
+    `<code class="item-name">${name}</code><span class="item-actions">` +
+    `<a class="btn btn-primary" href="${icon}" download>${t.download}</a>` +
+    (full ? `<a class="btn" href="${full}" download>${t.full}</a>` : '') +
+    `<button type="button" class="btn item-copy" data-copy="${name}" data-done="${t.copied}">${t.copy}</button></span></div>`;
+}
+
+function filterBar(lang, chips) {
+  const t = T[lang];
+  const chipHtml = chips ? `<div class="item-chips" role="group">${[[t.allChip, '']].concat(chips).map(([label, value], i) =>
+    `<button type="button" class="item-chip" data-filter="${value}" aria-pressed="${i === 0}">${label}</button>`).join('')}</div>` : '';
+  return `<div class="item-filter"><input type="search" class="item-search" placeholder="${t.search}" aria-label="${t.search}">${chipHtml}</div>`;
+}
+
+function grid(lang, cards) {
+  return `<div class="item-grid" data-lang="${lang}">\n${cards.join('\n')}\n</div>\n<p class="item-empty" hidden>${T[lang].noResult}</p>\n`;
 }
 
 function breadcrumb(lang, trail) {
   // Manual breadcrumb for French pages (the sidebar shows the English tree).
   if (lang !== 'fr') return '';
-  const link = (href, text) => `<a href="{{ '${href}' | relative_url }}">${text}</a>`;
+  const link = (href, label) => `<a href="${rel(href)}">${label}</a>`;
   const parts = [link('/fr/', T.fr.home)];
   trail.forEach((c, i) => parts.push(i === trail.length - 1 ? `<span>${c.fr}</span>` : link(url('fr', ...trail.slice(0, i + 1).map((x) => x.slug)), c.fr)));
   return `<nav class="fr-crumbs" aria-label="Fil d'Ariane">${parts.join(' › ')}</nav>\n\n`;
 }
 
 const generated = [];
-function langSwitch(lang, altUrl) {
+function write(file, lang, altUrl, content) {
   const other = lang === 'fr' ? 'en' : 'fr';
-  return `<a class="lang-switch lang-switch--inline" href="{{ '${altUrl}' | relative_url }}" hreflang="${other}" lang="${other}">${T[lang].switchTo}</a>\n\n`;
-}
-
-function write(rel, content) {
-  const lang = rel.split('/')[1];
-  const alt = (content.match(/^alt_url: (\S+)/m) || [])[1];
-  if (alt) content = content.replace(/^(---\n[\s\S]*?\n---\n)/, (fm) => fm + '\n' + langSwitch(lang, alt));
-  const file = path.join(root, rel);
-  fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, content);
-  generated.push(rel);
+  const sw = `<a class="lang-switch lang-switch--inline" href="${rel(altUrl)}" hreflang="${other}" lang="${other}">${T[lang].switchTo}</a>\n\n`;
+  content = content.replace(/^(---\n[\s\S]*?\n---\n)/, (fm) => fm + '\n' + sw);
+  const full = path.join(root, file);
+  fs.mkdirSync(path.dirname(full), { recursive: true });
+  fs.writeFileSync(full, content);
+  generated.push(file);
 }
 
 function pages(lang) {
   const t = T[lang];
   const other = lang === 'en' ? 'fr' : 'en';
   const fr = lang === 'fr';
-  const total = CATEGORIES.filter((c) => c.slug !== 'archives').reduce((n, c) => n + count(c), 0);
-  const common = (trail) => ({
-    lang,
-    alt_url: url(other, ...trail.map((c) => c.slug)),
-    nav_exclude: fr ? 'true' : undefined,
-    search_exclude: fr ? 'true' : undefined,
-  });
+  const common = (slugs) => ({ lang, alt_url: url(other, ...slugs), nav_exclude: fr ? 'true' : undefined, search_exclude: fr ? 'true' : undefined });
+  const banner = art('banner.png');
 
-  write(`pages/${lang}/index.md`, frontMatter({
-    title: fr ? yaml('Accueil') : yaml('Home'),
-    nav_order: fr ? undefined : 1,
-    permalink: url(lang),
-    ...common([]),
-    cards: '\n' + cardsYaml(lang, CATEGORIES, []),
-  }) + `${art('banner.png') ? `\n![DisDev Item Images]({{ '/${art('banner.png')}' | relative_url }}){: .home-banner }\n` : ''}
+  write(`pages/${lang}/index.md`, lang, url(other), frontMatter({
+    title: yaml(fr ? 'Accueil' : 'Home'), nav_order: fr ? undefined : 1, permalink: url(lang), ...common([]),
+    cards: '\n' + cardsYaml(lang, CATEGORIES, null),
+  }) + `${banner ? `\n![DisDev Item Images](${rel('/' + banner)}){: .home-banner }\n` : ''}
 # DisDev Item Images
 {: .fs-9 }
 
 ${t.tagline}.
 {: .fs-6 .fw-300 }
 
-**${total}** ${t.intro}
+**${total()}** ${t.intro}
 
 ${t.how}
+
+[${t.all}](${rel(url(lang, 'all'))}){: .btn .btn-primary .mb-4 }
 
 {% include cards.html items=page.cards %}
 `);
 
+  // All items: live filter and category chips.
+  const allCards = leaves().flatMap(([p, c]) => pngs(dirOf(c, p)).map((f) => itemCard(lang, dirOf(c, p), f, (p || c).slug)));
+  write(`pages/${lang}/all.md`, lang, url(other, 'all'), frontMatter({
+    title: yaml(t.all), nav_order: fr ? undefined : 2, permalink: url(lang, 'all'), ...common(['all']),
+  }) + `\n${breadcrumb(lang, [{ fr: t.all, slug: 'all' }])}# ${t.all}\n\n${t.allIntro}\n\n${filterBar(lang, CATEGORIES.map((c) => [c[lang], c.slug]))}\n\n${grid(lang, allCards)}`);
+
   CATEGORIES.forEach((cat, i) => {
-    const textKey = fr ? 'textFr' : 'textEn';
-    const head = (c, trail, extra) => frontMatter({
-      title: yaml(c[lang]),
-      ...extra,
-      permalink: url(lang, ...trail.map((x) => x.slug)),
-      ...common(trail),
-    });
+    const head = (c, slugs, extra) => frontMatter({ title: yaml(c[lang]), ...extra, permalink: url(lang, ...slugs), ...common(slugs) });
+    const leafPage = (c, parent, slugs, file, extra) => {
+      const dir = dirOf(c, parent);
+      const cards = pngs(dir).map((f) => itemCard(lang, dir, f, (parent || c).slug));
+      write(file, lang, url(other, ...slugs), head(c, slugs, extra) +
+        `\n${breadcrumb(lang, parent ? [parent, c] : [c])}# ${c[lang]}\n\n${text(lang, c)} · ${cards.length} ${t.items}. ${t.leafIntro}\n\n${filterBar(lang)}\n\n${grid(lang, cards)}`);
+    };
     if (cat.children) {
-      write(`pages/${lang}/${cat.slug}/index.md`, head(cat, [cat], {
-        nav_order: fr ? undefined : i + 2, has_children: fr ? undefined : 'true', has_toc: 'false',
-        cards: '\n' + cardsYaml(lang, cat.children, [cat.slug]),
-      }) + `\n${breadcrumb(lang, [cat])}# ${cat[lang]}\n\n${cat[textKey]}.\n\n{% include cards.html items=page.cards %}\n`);
-      cat.children.forEach((child, j) => {
-        write(`pages/${lang}/${cat.slug}/${child.slug}.md`, head(child, [cat, child], {
-          nav_order: fr ? undefined : j + 1, parent: fr ? undefined : yaml(cat.en),
-        }) + `\n${breadcrumb(lang, [cat, child])}# ${child[lang]}\n\n${child[textKey]} · ${count(child)} ${t.items}. ${child.archive ? t.archiveIntro : t.leafIntro}\n\n${itemGrid(lang, child)}`);
-      });
+      write(`pages/${lang}/${cat.slug}/index.md`, lang, url(other, cat.slug), head(cat, [cat.slug], {
+        nav_order: fr ? undefined : i + 3, has_children: fr ? undefined : 'true', has_toc: 'false',
+        cards: '\n' + cardsYaml(lang, cat.children, cat),
+      }) + `\n${breadcrumb(lang, [cat])}# ${cat[lang]}\n\n${text(lang, cat)}.\n\n{% include cards.html items=page.cards %}\n`);
+      cat.children.forEach((child, j) => leafPage(child, cat, [cat.slug, child.slug], `pages/${lang}/${cat.slug}/${child.slug}.md`,
+        { nav_order: fr ? undefined : j + 1, parent: fr ? undefined : yaml(cat.en) }));
     } else {
-      write(`pages/${lang}/${cat.slug}.md`, head(cat, [cat], { nav_order: fr ? undefined : i + 2 }) +
-        `\n${breadcrumb(lang, [cat])}# ${cat[lang]}\n\n${cat[textKey]} · ${count(cat)} ${t.items}. ${t.leafIntro}\n\n${itemGrid(lang, cat)}`);
+      leafPage(cat, null, [cat.slug], `pages/${lang}/${cat.slug}.md`, { nav_order: fr ? undefined : i + 3 });
     }
   });
 }
 
 function readme() {
-  const total = CATEGORIES.filter((c) => c.slug !== 'archives').reduce((n, c) => n + count(c), 0);
-  const leaves = [];
-  CATEGORIES.forEach((c) => (c.children ? c.children.forEach((k) => leaves.push([c, k])) : leaves.push([null, c])));
-  const rows = leaves.filter(([p]) => !p || p.slug !== 'archives').map(([p, c]) => {
-    const name = p ? `${p.en}: ${c.en}` : c.en;
-    const preview = pngs(c.dir).slice(0, 4).map((f) => `<img src="images/${c.dir}/${f}" width="56" alt="${f.slice(0, -4)}">`).join(' ');
-    return `| [**${name}**](${SITE}${(p ? p.slug + '/' : '') + c.slug}/) | ${pngs(c.dir).length} | ${preview} | [\`images/${c.dir}/\`](images/${c.dir}) |`;
+  const n = total();
+  const rows = leaves().map(([p, c]) => {
+    const dir = dirOf(c, p);
+    const preview = pngs(dir).slice(0, 5).map((f) => `<img src="images/${dir}/${f}" width="56" alt="${f.slice(0, -4)}">`).join(' ');
+    return `| [**${p ? `${p.en}: ${c.en}` : c.en}**](${SITE}${dir}/) | ${pngs(dir).length} | ${preview} |`;
   });
-  const hero = ['vehicules/cles/voitures/vehicle_key_pegassi.png', 'drogues/weed/ddg_weed_bag.png', 'braquages/disdev_jewel_diamond.png', 'outils-gangs/ddg_hack_key.png', 'tablettes/disdev_tablet_lemon.png', 'balistique/disdev_casing_9mm.png', 'drogues/coke/ddg_coke_brick.png', 'braquages/disdev_jewel_watch.png']
-    .map((f) => `<img src="images/${f}" width="84" alt="${path.basename(f, '.png')}">`).join('');
-  const top = art('banner.png') ? `<img src="${art('banner.png')}" alt="DisDev Item Images: free item icons for FiveM inventories" width="100%">` : hero;
+  const hero = ['keys/car/car_key_pegassi', 'drugs/weed/weed_baggy', 'valuables/diamond', 'electronics/hacking_usb', 'electronics/tablet_yellow', 'ammo-forensics/casing_9mm', 'drugs/cocaine/coke_brick', 'valuables/watch_silver']
+    .map((f) => `<img src="images/${f}.png" width="84" alt="${path.basename(f)}">`).join('');
+  const banner = art('banner.png');
+  const top = banner ? `<img src="${banner}" alt="DisDev Item Images: free item icons for FiveM inventories" width="100%">` : hero;
   return `<div align="center">
 
 ${top}
 
 # DisDev Item Images
 
-[![Icons](https://img.shields.io/badge/icons-${total}-7C3AED?style=for-the-badge)](${SITE})
+[![Icons](https://img.shields.io/badge/icons-${n}-7C3AED?style=for-the-badge)](${SITE}all/)
 [![License](https://img.shields.io/badge/license-CC%20BY%204.0-7C3AED?style=for-the-badge)](LICENSE)
 [![Website](https://img.shields.io/badge/website-browse-7C3AED?style=for-the-badge)](${SITE})
 [![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](${DISCORD})
 
-**Free item icons for FiveM inventories. Pick, download, drop in.**
+**Free item icons for FiveM inventories. Find, download, drop in.**
 
 [Browse the icons](${SITE}) · [Quick start](#quick-start) · [Gallery](#gallery) · [License](#license) · [Discord](${DISCORD})
 
@@ -228,13 +233,13 @@ ${top}
 
 ## What it is
 
-${total} item icons made for the DisDev scripts, free for every FiveM server. They work with **ox_inventory**, **qb-inventory** and any inventory that shows PNG pictures.
+${n} item icons, free for every FiveM server. They work with **ox_inventory**, **qb-inventory** and any inventory that shows PNG pictures.
 
 - **Ready for the inventory.** 256 × 256 PNG, transparent background, one file per item.
-- **Named after the item.** \`ddg_weed_bag.png\` is the picture of the item \`ddg_weed_bag\`.
+- **Familiar names.** \`weed_baggy.png\`, \`coke_brick.png\`, \`power_drill.png\`, \`car_key_pegassi.png\`: the file name is the item name.
 - **Full size included.** Most icons come with their original picture in a \`sources/\` folder, to crop or edit.
-- **Sorted by category.** Vehicle keys for every GTA brand, drugs, heists, tools, ballistics, tablets.
-- **One website to browse them.** Categories, search, one-click download: [${SITE.replace('https://', '')}](${SITE})
+- **Sorted by what they are.** Keys, drugs, packaging, tools, electronics, valuables, documents, ammo and forensics.
+- **A website to find them fast.** Live filter, categories, large preview, one-click download, and item definitions ready to paste for ox_inventory, QBCore and ESX: [${SITE.replace('https://', '')}](${SITE})
 - **Free for paid servers too.** CC BY 4.0: credit DisDev and you are done.
 
 ## Quick start
@@ -251,11 +256,9 @@ ${total} item icons made for the DisDev scripts, free for every FiveM server. Th
 
 ## Gallery
 
-| Category | Icons | Preview | Folder |
-|---|:-:|---|---|
+| Category | Icons | Preview |
+|---|:-:|---|
 ${rows.join('\n')}
-
-Earlier versions are kept in [\`images/archives/\`](images/archives).
 
 ## License
 
@@ -265,7 +268,7 @@ The images are licensed under [Creative Commons Attribution 4.0 International (C
 Item images by DisDev (${DISCORD}), CC BY 4.0
 \`\`\`
 
-The vehicle brand logos on the keys are fictional brands from Grand Theft Auto V. They belong to Rockstar Games and are not covered by the CC BY 4.0 license.
+The vehicle brand logos on some keys are fictional brands from Grand Theft Auto V. They belong to Rockstar Games and are not covered by the CC BY 4.0 license.
 
 ## Help
 
@@ -289,4 +292,4 @@ fs.rmSync(path.join(root, 'pages'), { recursive: true, force: true });
 pages('en');
 pages('fr');
 fs.writeFileSync(path.join(root, 'README.md'), readme());
-console.log(`${generated.length} pages and README.md written`);
+console.log(`${generated.length} pages and README.md written, ${total()} icons`);

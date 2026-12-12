@@ -4,16 +4,20 @@ has_toc: false
 cards: 
   - title: "Weed"
     url: /fr/drugs/weed/
-    image: /images/drogues/weed/ddg_fertilizer.png
-    text: "Graines, têtes, ballots et sachets · 6 objets"
+    image: /images/drugs/weed/weed_baggy.png
+    text: "Graines, têtes, briques et sachets · 0 objets"
   - title: "Cocaïne"
     url: /fr/drugs/cocaine/
-    image: /images/drogues/coke/ddg_coca_leaf.png
-    text: "Feuilles, pâte, poudre et briques · 8 objets"
+    image: /images/drugs/cocaine/coca_leaf.png
+    text: "Feuilles de coca, pâte, poudre et briques · 0 objets"
   - title: "Meth"
     url: /fr/drugs/meth/
-    image: /images/drogues/meth/ddg_meth_bag.png
-    text: "Précurseurs, cristaux et cachets · 5 objets"
+    image: /images/drugs/meth/meth_baggy.png
+    text: "Cristaux, cachets et précurseur · 0 objets"
+  - title: "Matériel de labo"
+    url: /fr/drugs/lab-supplies/
+    image: /images/drugs/lab-supplies/chemical_barrel.png
+    text: "Produits chimiques, barils, engrais et séchoir · 0 objets"
 permalink: /fr/drugs/
 lang: fr
 alt_url: /drugs/

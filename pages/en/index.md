@@ -5,38 +5,38 @@ permalink: /
 lang: en
 alt_url: /fr/
 cards: 
-  - title: "Vehicle keys"
-    url: /vehicle-keys/
-    image: /images/vehicules/cles/voitures/vehicle_key_pegassi.png
-    text: "One key per GTA brand, plus generic families · 85 items"
+  - title: "Keys"
+    url: /keys/
+    image: /images/keys/car/car_key_pegassi.png
+    text: "Car, motorcycle, boat and aircraft keys · 101 items"
   - title: "Drugs"
     url: /drugs/
-    image: /images/drogues/weed/ddg_weed_bag.png
-    text: "Weed, cocaine and meth, from seed to bag · 19 items"
-  - title: "Gang tools"
-    url: /gang-tools/
-    image: /images/outils-gangs/ddg_hack_key.png
-    text: "Lab supplies, packing and keys · 10 items"
-  - title: "Heists"
-    url: /heists/
-    image: /images/braquages/disdev_jewel_diamond.png
-    text: "Jewels, drills and hacking devices · 7 items"
-  - title: "Ballistics"
-    url: /ballistics/
-    image: /images/balistique/disdev_casing_9mm.png
+    image: /images/drugs/weed/weed_baggy.png
+    text: "Weed, cocaine and meth, from the seed to the baggy · 22 items"
+  - title: "Packaging"
+    url: /packaging/
+    image: /images/packaging/empty_baggies.png
+    text: "Baggies, stretch wrap, tarp and boxes · 5 items"
+  - title: "Tools"
+    url: /tools/
+    image: /images/tools/power_drill.png
+    text: "Power drill and lockpick set · 2 items"
+  - title: "Electronics"
+    url: /electronics/
+    image: /images/electronics/tablet_yellow.png
+    text: "Tablets and hacking devices · 10 items"
+  - title: "Money and valuables"
+    url: /valuables/
+    image: /images/valuables/diamond.png
+    text: "Cash bag, diamond, jewelry and watch · 5 items"
+  - title: "Documents and cards"
+    url: /documents/
+    image: /images/documents/license_card.png
+    text: "Licence and ID cards · 1 items"
+  - title: "Ammo and forensics"
+    url: /ammo-forensics/
+    image: /images/ammo-forensics/casing_9mm.png
     text: "Bullet casings by calibre and evidence bag · 10 items"
-  - title: "Business and government"
-    url: /business-government/
-    image: /images/entreprises-gouvernement/disdev_gov_licence.png
-    text: "Cash bag and licence · 2 items"
-  - title: "Tablets"
-    url: /tablets/
-    image: /images/tablettes/disdev_tablet_lemon.png
-    text: "Tablets in six colours, police tablet · 7 items"
-  - title: "Archives"
-    url: /archives/
-    image: /images/archives/cles-sans-logo/vehicle_key_albany.png
-    text: "Earlier versions, full size · 19 items"
 ---
 
 <a class="lang-switch lang-switch--inline" href="{{ '/fr/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
@@ -48,8 +48,10 @@ cards:
 Free item icons for FiveM inventories.
 {: .fs-6 .fw-300 }
 
-**140** icons for **ox_inventory**, **qb-inventory** and any FiveM inventory. 256 × 256 PNG, transparent background, named after their item. Free under CC BY 4.0.
+**156** icons for **ox_inventory**, **qb-inventory** and any FiveM inventory. 256 × 256 PNG, transparent background, file name = item name. Free under CC BY 4.0.
 
-Click a category, then download an icon. Copy it into `ox_inventory/web/images/` (or `qb-inventory/html/images/`) and give it the name of your item.
+Pick a category or [browse all items]({{ '/all/' | relative_url }}). Click an icon to see it large, download it, or copy its item definition for ox_inventory, QBCore or ESX.
+
+[All items]({{ '/all/' | relative_url }}){: .btn .btn-primary .mb-4 }
 
 {% include cards.html items=page.cards %}

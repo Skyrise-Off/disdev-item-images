@@ -1,21 +1,25 @@
 ---
 title: "Drugs"
-nav_order: 3
+nav_order: 4
 has_children: true
 has_toc: false
 cards: 
   - title: "Weed"
     url: /drugs/weed/
-    image: /images/drogues/weed/ddg_fertilizer.png
-    text: "Seeds, buds, bales and bags · 6 items"
+    image: /images/drugs/weed/weed_baggy.png
+    text: "Seeds, buds, bricks and baggies · 0 items"
   - title: "Cocaine"
     url: /drugs/cocaine/
-    image: /images/drogues/coke/ddg_coca_leaf.png
-    text: "Leaves, paste, powder and bricks · 8 items"
+    image: /images/drugs/cocaine/coca_leaf.png
+    text: "Coca leaves, paste, powder and bricks · 0 items"
   - title: "Meth"
     url: /drugs/meth/
-    image: /images/drogues/meth/ddg_meth_bag.png
-    text: "Precursors, crystals and pills · 5 items"
+    image: /images/drugs/meth/meth_baggy.png
+    text: "Crystals, pills and precursor · 0 items"
+  - title: "Lab supplies"
+    url: /drugs/lab-supplies/
+    image: /images/drugs/lab-supplies/chemical_barrel.png
+    text: "Chemicals, barrels, fertilizer and drying rack · 0 items"
 permalink: /drugs/
 lang: en
 alt_url: /fr/drugs/
@@ -26,6 +30,6 @@ alt_url: /fr/drugs/
 
 # Drugs
 
-Weed, cocaine and meth, from seed to bag.
+Weed, cocaine and meth, from the seed to the baggy.
 
 {% include cards.html items=page.cards %}

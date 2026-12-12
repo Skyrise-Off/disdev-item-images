@@ -1,0 +1,25 @@
+---
+title: "Outils"
+permalink: /fr/tools/
+lang: fr
+alt_url: /tools/
+nav_exclude: true
+search_exclude: true
+---
+
+<a class="lang-switch lang-switch--inline" href="{{ '/tools/' | relative_url }}" hreflang="en" lang="en">English</a>
+
+
+<nav class="fr-crumbs" aria-label="Fil d'Ariane"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <span>Outils</span></nav>
+
+# Outils
+
+Perceuse et kit de crochetage · 2 objets. Cliquez sur une icône pour l'agrandir. **PNG 256** : l'icône pour l'inventaire. **Grand format** : l'image d'origine.
+
+<div class="item-filter"><input type="search" class="item-search" placeholder="Filtrer par nom…" aria-label="Filtrer par nom…"></div>
+
+<div class="item-grid" data-lang="fr">
+<div class="item-card" id="lockpick_set" data-name="lockpick_set" data-cat="tools" data-icon="{{ '/images/tools/lockpick_set.png' | relative_url }}"><button type="button" class="item-media" aria-label="lockpick_set"><img src="{{ '/images/tools/lockpick_set.png' | relative_url }}" alt="lockpick_set" loading="lazy" width="256" height="256"></button><code class="item-name">lockpick_set</code><span class="item-actions"><a class="btn btn-primary" href="{{ '/images/tools/lockpick_set.png' | relative_url }}" download>PNG 256</a><button type="button" class="btn item-copy" data-copy="lockpick_set" data-done="Copié !">Copier le nom</button></span></div>
+<div class="item-card" id="power_drill" data-name="power_drill" data-cat="tools" data-icon="{{ '/images/tools/power_drill.png' | relative_url }}" data-full="{{ '/images/tools/sources/power_drill.png' | relative_url }}"><button type="button" class="item-media" aria-label="power_drill"><img src="{{ '/images/tools/power_drill.png' | relative_url }}" alt="power_drill" loading="lazy" width="256" height="256"></button><code class="item-name">power_drill</code><span class="item-actions"><a class="btn btn-primary" href="{{ '/images/tools/power_drill.png' | relative_url }}" download>PNG 256</a><a class="btn" href="{{ '/images/tools/sources/power_drill.png' | relative_url }}" download>Grand format</a><button type="button" class="btn item-copy" data-copy="power_drill" data-done="Copié !">Copier le nom</button></span></div>
+</div>
+<p class="item-empty" hidden>Aucun objet ne correspond à ce nom.</p>

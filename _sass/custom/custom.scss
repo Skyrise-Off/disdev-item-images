@@ -13,7 +13,7 @@
 .item-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(176px, 1fr)); gap: 14px; margin: 1.5rem 0; }
 .item-card { display: flex; flex-direction: column; gap: 8px; padding: 10px; border: 1px solid $border-color; border-radius: 12px; background: $sidebar-color; scroll-margin-top: 4rem; }
 .item-card:target { border-color: $link-color; box-shadow: 0 0 0 2px $link-color; }
-.item-media { display: flex; align-items: center; justify-content: center; aspect-ratio: 1; border-radius: 8px; background: radial-gradient(circle at 50% 40%, #3a3f55, #1b1e2b 75%); }
+.item-media { width: 100%; padding: 0; border: 0; cursor: zoom-in; display: flex; align-items: center; justify-content: center; aspect-ratio: 1; border-radius: 8px; background: radial-gradient(circle at 50% 40%, #3a3f55, #1b1e2b 75%); }
 .item-media img { width: 86%; height: 86%; object-fit: contain; }
 .main-content code.item-name { align-self: center; max-width: 100%; overflow-wrap: anywhere; font-size: 0.75rem; text-align: center; }
 .item-actions { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
@@ -38,3 +38,34 @@
 // Artwork (assets/art/): category illustrations fill the card, banner on the home page
 .dd-card-media--art img { width: 100%; height: 100%; object-fit: cover; }
 .home-banner { display: block; width: 100%; height: auto; margin-bottom: 1rem; border-radius: 12px; }
+
+.item-media:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+.item-card[hidden] { display: none; }
+
+// Live filter and category chips
+.item-filter { display: flex; flex-direction: column; gap: 10px; margin: 1rem 0; }
+.item-search { width: 100%; max-width: 420px; padding: 0.5em 0.8em; border: 1px solid $border-color; border-radius: 8px; background: $sidebar-color; color: $body-text-color; font-size: 0.95rem; }
+.item-search:focus { outline: 2px solid $link-color; outline-offset: 1px; }
+.item-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.item-chip { padding: 0.25em 0.9em; border: 1px solid $border-color; border-radius: 999px; background: transparent; color: $body-text-color; font-size: 0.8rem; cursor: pointer; }
+.item-chip[aria-pressed="true"] { border-color: $link-color; background: $link-color; color: #fff; }
+.item-empty { color: $grey-lt-300; }
+
+// Lightbox: centered, darkened backdrop, fade only, the page behind does not move
+.lightbox { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(5, 6, 10, 0.78); animation: lightbox-fade 0.12s ease-out; }
+.lightbox[hidden] { display: none; }
+.lightbox-dialog { position: relative; display: flex; flex-direction: column; width: min(720px, 100%); max-height: calc(100vh - 32px); overflow: auto; border: 1px solid $border-color; border-radius: 14px; background: $body-background-color; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); }
+.lightbox-close { position: absolute; top: 8px; right: 8px; z-index: 1; width: 36px; height: 36px; border: 0; border-radius: 50%; background: rgba(0, 0, 0, 0.45); color: #fff; font-size: 1rem; cursor: pointer; }
+.lightbox-stage { position: relative; display: flex; align-items: center; justify-content: center; aspect-ratio: 1; max-height: 62vh; background: #8a8f99; }
+.lightbox-img { width: 88%; height: 88%; object-fit: contain; }
+.lightbox-nav { position: absolute; top: 50%; width: 40px; height: 56px; margin-top: -28px; border: 0; border-radius: 8px; background: rgba(0, 0, 0, 0.4); color: #fff; font-size: 2rem; line-height: 1; cursor: pointer; }
+.lightbox-prev { left: 8px; }
+.lightbox-next { right: 8px; }
+.lightbox-close:focus-visible, .lightbox-nav:focus-visible { outline: 2px solid #fff; }
+.lightbox-info { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 14px 16px 18px; }
+.main-content .lightbox-name, .lightbox-name { font-size: 0.95rem; }
+.lightbox-actions, .lightbox-snippets { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; align-items: center; }
+.lightbox-actions .btn, .lightbox-snippets .btn { margin: 0; font-size: 0.8rem; }
+.lightbox-snippets span { font-size: 0.8rem; color: $grey-lt-300; }
+@keyframes lightbox-fade { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .lightbox { animation: none; } }
