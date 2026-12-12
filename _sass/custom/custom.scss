@@ -169,3 +169,16 @@ $dd-shadow-hover: if($dd-light, (0 2px 4px rgba(0, 0, 0, 0.08), 0 12px 28px rgba
   .item-card:hover .item-media img { transform: none; }
   .lightbox, .to-top { animation: none; }
 }
+
+// ---- Icon, brand, badge and button links: never underlined; colour or opacity on hover, ring on focus ----
+// Underlines stay only on links inside running text.
+.head-link, .foot-links a, .repo-stats a, .crumbs a, .dd-card, .btn, .lang-menu-list a, .item-download, .item-full,
+.head-link:hover, .foot-links a:hover, .repo-stats a:hover, .crumbs a:hover, .dd-card:hover, .btn:hover, .lang-menu-list a:hover {
+  text-decoration: none;
+  background-image: none;
+}
+.foot-links a:focus-visible, .crumbs a:focus-visible, .lang-menu-list a:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; border-radius: 4px; }
+@media (hover: hover) {
+  .foot-links a:hover, .crumbs a:hover { opacity: 0.8; }
+  .repo-stats a:hover { opacity: 0.85; }
+}
