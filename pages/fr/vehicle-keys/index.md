@@ -29,6 +29,9 @@ nav_exclude: true
 search_exclude: true
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/vehicle-keys/' | relative_url }}" hreflang="en" lang="en">English</a>
+
+
 <nav class="fr-crumbs" aria-label="Fil d'Ariane"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <span>Clés de véhicule</span></nav>
 
 # Clés de véhicule

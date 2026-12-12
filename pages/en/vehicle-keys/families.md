@@ -7,6 +7,9 @@ lang: en
 alt_url: /fr/vehicle-keys/families/
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/fr/vehicle-keys/families/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
+
+
 # Families
 
 Generic keys: classic, luxury, muscle… · 8 items. Click **PNG 256** for the inventory icon, **Full size** for the original picture. The file name is the item name.

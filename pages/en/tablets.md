@@ -6,6 +6,9 @@ lang: en
 alt_url: /fr/tablets/
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/fr/tablets/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
+
+
 # Tablets
 
 Tablets in six colours, police tablet · 7 items. Click **PNG 256** for the inventory icon, **Full size** for the original picture. The file name is the item name.

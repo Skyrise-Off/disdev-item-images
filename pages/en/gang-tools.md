@@ -6,6 +6,9 @@ lang: en
 alt_url: /fr/gang-tools/
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/fr/gang-tools/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
+
+
 # Gang tools
 
 Lab supplies, packing and keys · 10 items. Click **PNG 256** for the inventory icon, **Full size** for the original picture. The file name is the item name.

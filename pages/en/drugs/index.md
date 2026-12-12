@@ -21,6 +21,9 @@ lang: en
 alt_url: /fr/drugs/
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/fr/drugs/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
+
+
 # Drugs
 
 Weed, cocaine and meth, from seed to bag.

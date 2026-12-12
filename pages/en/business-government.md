@@ -6,6 +6,9 @@ lang: en
 alt_url: /fr/business-government/
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/fr/business-government/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
+
+
 # Business and government
 
 Cash bag and licence · 2 items. Click **PNG 256** for the inventory icon, **Full size** for the original picture. The file name is the item name.

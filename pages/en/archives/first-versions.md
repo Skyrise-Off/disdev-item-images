@@ -7,6 +7,9 @@ lang: en
 alt_url: /fr/archives/first-versions/
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/fr/archives/first-versions/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
+
+
 # First versions
 
 Items redrawn later · 2 items. Earlier versions, kept for history. Full size only.

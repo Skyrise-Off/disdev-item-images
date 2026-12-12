@@ -7,6 +7,9 @@ nav_exclude: true
 search_exclude: true
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/archives/keys-without-logo/' | relative_url }}" hreflang="en" lang="en">English</a>
+
+
 <nav class="fr-crumbs" aria-label="Fil d'Ariane"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <a href="{{ '/fr/archives/' | relative_url }}">Archives</a> › <span>Clés sans logo</span></nav>
 
 # Clés sans logo

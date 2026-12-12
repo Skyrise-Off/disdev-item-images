@@ -6,6 +6,9 @@ lang: en
 alt_url: /fr/ballistics/
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/fr/ballistics/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
+
+
 # Ballistics
 
 Bullet casings by calibre and evidence bag · 10 items. Click **PNG 256** for the inventory icon, **Full size** for the original picture. The file name is the item name.

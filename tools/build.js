@@ -119,7 +119,15 @@ function breadcrumb(lang, trail) {
 }
 
 const generated = [];
+function langSwitch(lang, altUrl) {
+  const other = lang === 'fr' ? 'en' : 'fr';
+  return `<a class="lang-switch lang-switch--inline" href="{{ '${altUrl}' | relative_url }}" hreflang="${other}" lang="${other}">${T[lang].switchTo}</a>\n\n`;
+}
+
 function write(rel, content) {
+  const lang = rel.split('/')[1];
+  const alt = (content.match(/^alt_url: (\S+)/m) || [])[1];
+  if (alt) content = content.replace(/^(---\n[\s\S]*?\n---\n)/, (fm) => fm + '\n' + langSwitch(lang, alt));
   const file = path.join(root, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, content);

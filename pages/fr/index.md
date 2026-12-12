@@ -40,6 +40,9 @@ cards:
     text: "Anciennes versions, en grand format · 19 objets"
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/' | relative_url }}" hreflang="en" lang="en">English</a>
+
+
 # DisDev Item Images
 {: .fs-9 }
 

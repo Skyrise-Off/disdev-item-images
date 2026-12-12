@@ -7,6 +7,9 @@ lang: en
 alt_url: /fr/archives/keys-without-logo/
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/fr/archives/keys-without-logo/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
+
+
 # Keys without logo
 
 The first vehicle keys · 17 items. Earlier versions, kept for history. Full size only.

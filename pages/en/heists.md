@@ -6,6 +6,9 @@ lang: en
 alt_url: /fr/heists/
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/fr/heists/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
+
+
 # Heists
 
 Jewels, drills and hacking devices · 7 items. Click **PNG 256** for the inventory icon, **Full size** for the original picture. The file name is the item name.

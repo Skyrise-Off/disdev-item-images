@@ -39,6 +39,9 @@ cards:
     text: "Earlier versions, full size · 19 items"
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/fr/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
+
+
 # DisDev Item Images
 {: .fs-9 }
 

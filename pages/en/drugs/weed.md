@@ -7,6 +7,9 @@ lang: en
 alt_url: /fr/drugs/weed/
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/fr/drugs/weed/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
+
+
 # Weed
 
 Seeds, buds, bales and bags · 6 items. Click **PNG 256** for the inventory icon, **Full size** for the original picture. The file name is the item name.

@@ -7,6 +7,9 @@ lang: en
 alt_url: /fr/vehicle-keys/motorcycles/
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/fr/vehicle-keys/motorcycles/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
+
+
 # Motorcycles
 
 Motorcycle keys by brand · 8 items. Click **PNG 256** for the inventory icon, **Full size** for the original picture. The file name is the item name.

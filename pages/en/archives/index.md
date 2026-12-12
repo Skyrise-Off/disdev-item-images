@@ -17,6 +17,9 @@ lang: en
 alt_url: /fr/archives/
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/fr/archives/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
+
+
 # Archives
 
 Earlier versions, full size.

@@ -7,6 +7,9 @@ lang: en
 alt_url: /fr/vehicle-keys/aviation/
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/fr/vehicle-keys/aviation/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
+
+
 # Aviation
 
 Plane and helicopter keys · 5 items. Click **PNG 256** for the inventory icon, **Full size** for the original picture. The file name is the item name.

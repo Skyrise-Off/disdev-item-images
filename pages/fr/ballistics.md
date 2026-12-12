@@ -7,6 +7,9 @@ nav_exclude: true
 search_exclude: true
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/ballistics/' | relative_url }}" hreflang="en" lang="en">English</a>
+
+
 <nav class="fr-crumbs" aria-label="Fil d'Ariane"><a href="{{ '/fr/' | relative_url }}">Accueil</a> › <span>Balistique</span></nav>
 
 # Balistique

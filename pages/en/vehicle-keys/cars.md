@@ -7,6 +7,9 @@ lang: en
 alt_url: /fr/vehicle-keys/cars/
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/fr/vehicle-keys/cars/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
+
+
 # Cars
 
 Car keys by brand · 56 items. Click **PNG 256** for the inventory icon, **Full size** for the original picture. The file name is the item name.

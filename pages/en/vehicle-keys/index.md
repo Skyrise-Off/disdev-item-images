@@ -29,6 +29,9 @@ lang: en
 alt_url: /fr/vehicle-keys/
 ---
 
+<a class="lang-switch lang-switch--inline" href="{{ '/fr/vehicle-keys/' | relative_url }}" hreflang="fr" lang="fr">Français</a>
+
+
 # Vehicle keys
 
 One key per GTA brand, plus generic families.

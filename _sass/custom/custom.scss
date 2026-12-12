@@ -24,3 +24,13 @@
 .fr-crumbs { margin-bottom: 1rem; font-size: 0.8rem; color: $grey-lt-300; }
 
 @media (prefers-reduced-motion: reduce) { .dd-card { transition: none; } .dd-card:hover { transform: none; } }
+
+// Small screens: two columns, and a visible language switch (the header is folded into the menu)
+.lang-switch--inline { display: none; }
+@media (max-width: 49.99rem) {
+  .lang-switch--inline { display: inline-block; float: right; margin: 0 0 0.5rem 0.5rem; }
+  .dd-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .dd-card-title { font-size: 0.9rem; }
+  .item-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .item-card { padding: 8px; }
+}
