@@ -1,4 +1,5 @@
-// Every page: theme switch, category icons in the sidebar and breadcrumbs, floating "back to top" button.
+// Every page: theme switch, category icons in the sidebar and breadcrumbs, floating "back to top" button,
+// and prefetch of the next page when a link is hovered or touched.
 (() => {
   const root = document.documentElement;
   const sprite = document.querySelector('script[src*="/assets/js/site.js"]').src.replace(/js\/site\.js.*$/, 'icons/sprite.svg');
@@ -38,4 +39,23 @@
     update();
     top.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduce.matches ? 'auto' : 'smooth' }));
   }
+
+  // ---- Prefetch: the page behind a link starts loading on hover (65 ms) or touch, so the click feels instant ----
+  const prefetched = new Set();
+  const prefetch = (link) => {
+    if (!link || link.origin !== location.origin || link.target || link.hasAttribute('download') || link.pathname === location.pathname) return;
+    if (prefetched.has(link.href) || (navigator.connection && navigator.connection.saveData)) return;
+    prefetched.add(link.href);
+    const hint = document.createElement('link');
+    hint.rel = 'prefetch';
+    hint.href = link.href;
+    document.head.appendChild(hint);
+  };
+  let timer = null;
+  document.addEventListener('pointerover', (e) => {
+    const link = e.target.closest('a[href]');
+    clearTimeout(timer);
+    if (link) timer = setTimeout(() => prefetch(link), 65);
+  }, { passive: true });
+  document.addEventListener('touchstart', (e) => prefetch(e.target.closest('a[href]')), { passive: true });
 })();

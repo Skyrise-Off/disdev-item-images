@@ -174,7 +174,8 @@
     return counts;
   }
   const number = new Intl.NumberFormat(document.documentElement.lang || 'en');
-  downloadCounts().then((counts) => {
+  const whenIdle = window.requestIdleCallback || ((fn) => setTimeout(fn, 1500));
+  whenIdle(() => downloadCounts().then((counts) => {
     if (!counts) return;
     grid.querySelectorAll('.item-count').forEach((el) => {
       // Icon and full-size picture together.
@@ -185,5 +186,5 @@
       el.title = `${number.format(n)} ${t.downloads}`;
       el.hidden = false;
     });
-  }).catch(() => {});
+  }).catch(() => {}), { timeout: 4000 });
 })();
