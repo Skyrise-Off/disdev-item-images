@@ -25,7 +25,7 @@ function languagePages(lang) {
   const page = (file, fields, body) => { write(lang, file, frontMatter(fields) + body); pages++; };
 
   page('index.md', { title: yaml(t.home), nav_order: en ? 1 : undefined, permalink: url(lang), ...common([]), cards: '\n' + cardsYaml(lang, CATEGORIES, null) },
-    `${banner ? `\n![DisDev Item Images](${rel('/' + banner)}){: .home-banner }\n` : ''}
+    `${banner ? `\n<img class="home-banner" src="${rel('/' + banner)}" alt="" width="1920" height="640" fetchpriority="high">\n` : ''}
 # DisDev Item Images
 {: .fs-9 }
 

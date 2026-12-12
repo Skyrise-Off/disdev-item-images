@@ -8,41 +8,50 @@ cards:
   - title: "Keys"
     icon: keys
     url: /keys/
-    image: /images/keys/car/car_key_pegassi.png
+    image: /assets/art/categories/keys.webp
+    fit: art
     text: "Car, motorcycle, boat and aircraft keys · 101 items"
   - title: "Drugs"
     icon: drugs
     url: /drugs/
-    image: /images/drugs/weed/weed_baggy.png
+    image: /assets/art/categories/drugs.webp
+    fit: art
     text: "Weed, cocaine and meth, from the seed to the baggy · 22 items"
   - title: "Packaging"
     icon: packaging
     url: /packaging/
-    image: /images/packaging/empty_baggies.png
+    image: /assets/art/categories/packaging.webp
+    fit: art
     text: "Baggies, stretch wrap, tarp and boxes · 5 items"
   - title: "Tools"
     icon: tools
     url: /tools/
-    image: /images/tools/power_drill.png
+    image: /assets/art/categories/tools.webp
+    fit: art
     text: "Power drill and lockpick set · 2 items"
   - title: "Electronics"
     icon: electronics
     url: /electronics/
-    image: /images/electronics/tablet_yellow.png
+    image: /assets/art/categories/electronics.webp
+    fit: art
     text: "Tablets and hacking devices · 10 items"
   - title: "Money and valuables"
     icon: valuables
     url: /valuables/
-    image: /images/valuables/diamond.png
+    image: /assets/art/categories/valuables.webp
+    fit: art
     text: "Cash bag, diamond, jewelry and watch · 5 items"
   - title: "Ammo and forensics"
     icon: ammo-forensics
     url: /ammo-forensics/
-    image: /images/ammo-forensics/casing_9mm.png
+    image: /assets/art/categories/ammo-forensics.webp
+    fit: art
     text: "Bullet casings by calibre and evidence bag · 10 items"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+<img class="home-banner" src="{{ '/assets/art/banner.webp' | relative_url }}" alt="" width="1920" height="640" fetchpriority="high">
 
 # DisDev Item Images
 {: .fs-9 }

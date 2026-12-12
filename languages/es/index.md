@@ -9,41 +9,50 @@ cards:
   - title: "Llaves"
     icon: keys
     url: /es/keys/
-    image: /images/keys/car/car_key_pegassi.png
+    image: /assets/art/categories/keys.webp
+    fit: art
     text: "Llaves de coche, moto, barco y avión · 101 objetos"
   - title: "Drogas"
     icon: drugs
     url: /es/drugs/
-    image: /images/drugs/weed/weed_baggy.png
+    image: /assets/art/categories/drugs.webp
+    fit: art
     text: "Weed, cocaína y meth, de la semilla a la bolsita · 22 objetos"
   - title: "Embalaje"
     icon: packaging
     url: /es/packaging/
-    image: /images/packaging/empty_baggies.png
+    image: /assets/art/categories/packaging.webp
+    fit: art
     text: "Bolsitas, film estirable, lona y cajas · 5 objetos"
   - title: "Herramientas"
     icon: tools
     url: /es/tools/
-    image: /images/tools/power_drill.png
+    image: /assets/art/categories/tools.webp
+    fit: art
     text: "Taladro y juego de ganzúas · 2 objetos"
   - title: "Electrónica"
     icon: electronics
     url: /es/electronics/
-    image: /images/electronics/tablet_yellow.png
+    image: /assets/art/categories/electronics.webp
+    fit: art
     text: "Tablets y dispositivos de hackeo · 10 objetos"
   - title: "Dinero y objetos de valor"
     icon: valuables
     url: /es/valuables/
-    image: /images/valuables/diamond.png
+    image: /assets/art/categories/valuables.webp
+    fit: art
     text: "Bolsa de dinero, diamante, joyas y reloj · 5 objetos"
   - title: "Munición y forense"
     icon: ammo-forensics
     url: /es/ammo-forensics/
-    image: /images/ammo-forensics/casing_9mm.png
+    image: /assets/art/categories/ammo-forensics.webp
+    fit: art
     text: "Casquillos por calibre y bolsa de pruebas · 10 objetos"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+<img class="home-banner" src="{{ '/assets/art/banner.webp' | relative_url }}" alt="" width="1920" height="640" fetchpriority="high">
 
 # DisDev Item Images
 {: .fs-9 }

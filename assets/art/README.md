@@ -1,16 +1,11 @@
-# Artwork slots
+# Artwork
 
-Put the illustrations here, then run `node tools/build.js` and `node tools/check-links.js`.
+Illustrations generated with AI (ChatGPT) for DisDev, in the style of GTA V artwork. WebP, 150 KB at most each.
+After adding or replacing one, run `node tools/build.js`.
 
 | File | Size | Used for |
 |---|---|---|
-| `banner.png` | 1920 x 640 (3:1) | Top of the README and of the website home |
-| `categories/keys.png` | 1280 x 800 (16:10) | Category card |
-| `categories/drugs.png` | 1280 x 800 (16:10) | Category card |
-| `categories/packaging.png` | 1280 x 800 (16:10) | Category card |
-| `categories/tools.png` | 1280 x 800 (16:10) | Category card |
-| `categories/electronics.png` | 1280 x 800 (16:10) | Category card |
-| `categories/valuables.png` | 1280 x 800 (16:10) | Category card |
-| `categories/ammo-forensics.png` | 1280 x 800 (16:10) | Category card |
+| `banner.webp` | 1920 x 640 (3:1) | Top of the README and of the website home |
+| `categories/<slug>.webp` | 1280 x 720 (16:9) | Category card on the home page (keys, drugs, packaging, tools, electronics, valuables, ammo-forensics) |
 
-A missing file is not an error: the card shows an item icon of its category instead.
+A missing file is not an error: the card shows an item icon of its category instead. PNG also works.

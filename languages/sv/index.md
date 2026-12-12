@@ -9,41 +9,50 @@ cards:
   - title: "Nycklar"
     icon: keys
     url: /sv/keys/
-    image: /images/keys/car/car_key_pegassi.png
+    image: /assets/art/categories/keys.webp
+    fit: art
     text: "Nycklar till bil, motorcykel, båt och flygplan · 101 föremål"
   - title: "Droger"
     icon: drugs
     url: /sv/drugs/
-    image: /images/drugs/weed/weed_baggy.png
+    image: /assets/art/categories/drugs.webp
+    fit: art
     text: "Weed, kokain och meth, från frö till påse · 22 föremål"
   - title: "Förpackning"
     icon: packaging
     url: /sv/packaging/
-    image: /images/packaging/empty_baggies.png
+    image: /assets/art/categories/packaging.webp
+    fit: art
     text: "Påsar, sträckfilm, presenning och lådor · 5 föremål"
   - title: "Verktyg"
     icon: tools
     url: /sv/tools/
-    image: /images/tools/power_drill.png
+    image: /assets/art/categories/tools.webp
+    fit: art
     text: "Borrmaskin och dyrkset · 2 föremål"
   - title: "Elektronik"
     icon: electronics
     url: /sv/electronics/
-    image: /images/electronics/tablet_yellow.png
+    image: /assets/art/categories/electronics.webp
+    fit: art
     text: "Surfplattor och hackningsenheter · 10 föremål"
   - title: "Pengar och värdesaker"
     icon: valuables
     url: /sv/valuables/
-    image: /images/valuables/diamond.png
+    image: /assets/art/categories/valuables.webp
+    fit: art
     text: "Pengaväska, diamant, smycken och klocka · 5 föremål"
   - title: "Ammunition och kriminalteknik"
     icon: ammo-forensics
     url: /sv/ammo-forensics/
-    image: /images/ammo-forensics/casing_9mm.png
+    image: /assets/art/categories/ammo-forensics.webp
+    fit: art
     text: "Hylsor per kaliber och bevispåse · 10 föremål"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+<img class="home-banner" src="{{ '/assets/art/banner.webp' | relative_url }}" alt="" width="1920" height="640" fetchpriority="high">
 
 # DisDev Item Images
 {: .fs-9 }

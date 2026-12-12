@@ -9,41 +9,50 @@ cards:
   - title: "Klíče"
     icon: keys
     url: /cs/keys/
-    image: /images/keys/car/car_key_pegassi.png
+    image: /assets/art/categories/keys.webp
+    fit: art
     text: "Klíče od aut, motorek, lodí a letadel · 101 předmětů"
   - title: "Drogy"
     icon: drugs
     url: /cs/drugs/
-    image: /images/drugs/weed/weed_baggy.png
+    image: /assets/art/categories/drugs.webp
+    fit: art
     text: "Weed, kokain a meth, od semínka po sáček · 22 předmětů"
   - title: "Obaly"
     icon: packaging
     url: /cs/packaging/
-    image: /images/packaging/empty_baggies.png
+    image: /assets/art/categories/packaging.webp
+    fit: art
     text: "Sáčky, strečová fólie, plachta a krabice · 5 předmětů"
   - title: "Nářadí"
     icon: tools
     url: /cs/tools/
-    image: /images/tools/power_drill.png
+    image: /assets/art/categories/tools.webp
+    fit: art
     text: "Aku vrtačka a sada paklíčů · 2 předmětů"
   - title: "Elektronika"
     icon: electronics
     url: /cs/electronics/
-    image: /images/electronics/tablet_yellow.png
+    image: /assets/art/categories/electronics.webp
+    fit: art
     text: "Tablety a hackerská zařízení · 10 předmětů"
   - title: "Peníze a cennosti"
     icon: valuables
     url: /cs/valuables/
-    image: /images/valuables/diamond.png
+    image: /assets/art/categories/valuables.webp
+    fit: art
     text: "Taška s penězi, diamant, šperky a hodinky · 5 předmětů"
   - title: "Střelivo a kriminalistika"
     icon: ammo-forensics
     url: /cs/ammo-forensics/
-    image: /images/ammo-forensics/casing_9mm.png
+    image: /assets/art/categories/ammo-forensics.webp
+    fit: art
     text: "Nábojnice podle ráže a sáček na důkazy · 10 předmětů"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+<img class="home-banner" src="{{ '/assets/art/banner.webp' | relative_url }}" alt="" width="1920" height="640" fetchpriority="high">
 
 # DisDev Item Images
 {: .fs-9 }

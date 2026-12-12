@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/keys/car/car_key_pegassi.png" width="84" alt="car_key_pegassi"><img src="images/drugs/weed/weed_baggy.png" width="84" alt="weed_baggy"><img src="images/valuables/diamond.png" width="84" alt="diamond"><img src="images/electronics/hacking_usb.png" width="84" alt="hacking_usb"><img src="images/electronics/tablet_yellow.png" width="84" alt="tablet_yellow"><img src="images/ammo-forensics/casing_9mm.png" width="84" alt="casing_9mm"><img src="images/drugs/cocaine/coke_brick.png" width="84" alt="coke_brick"><img src="images/valuables/watch_silver.png" width="84" alt="watch_silver">
+<img src="assets/art/banner.webp" alt="DisDev Item Images: free item icons for FiveM inventories" width="100%">
 
 # DisDev Item Images
 
@@ -112,7 +112,7 @@ If these icons are useful to you, a star helps others find them. You can also su
 
 ## Credits
 
-- Images © 2026 [DisDev](https://discord.gg/DrSNm7w7tP), CC BY 4.0. Generated with AI (ChatGPT) and edited by DisDev.
+- Images © 2026 [DisDev](https://discord.gg/DrSNm7w7tP), CC BY 4.0. Generated with AI (ChatGPT) and edited by DisDev. Banner and category illustrations also generated with AI (ChatGPT).
 - Website: [Just the Docs](https://github.com/just-the-docs/just-the-docs) theme (MIT).
 - Icons: [Lucide](https://lucide.dev) (ISC) and [Simple Icons](https://simpleicons.org) (CC0 1.0) for the Discord and GitHub logos.
 

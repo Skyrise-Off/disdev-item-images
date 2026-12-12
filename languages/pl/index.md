@@ -9,41 +9,50 @@ cards:
   - title: "Klucze"
     icon: keys
     url: /pl/keys/
-    image: /images/keys/car/car_key_pegassi.png
+    image: /assets/art/categories/keys.webp
+    fit: art
     text: "Klucze do aut, motocykli, łodzi i samolotów · 101 przedmiotów"
   - title: "Narkotyki"
     icon: drugs
     url: /pl/drugs/
-    image: /images/drugs/weed/weed_baggy.png
+    image: /assets/art/categories/drugs.webp
+    fit: art
     text: "Weed, kokaina i meth, od nasiona do woreczka · 22 przedmiotów"
   - title: "Opakowania"
     icon: packaging
     url: /pl/packaging/
-    image: /images/packaging/empty_baggies.png
+    image: /assets/art/categories/packaging.webp
+    fit: art
     text: "Woreczki, folia stretch, plandeka i pudełka · 5 przedmiotów"
   - title: "Narzędzia"
     icon: tools
     url: /pl/tools/
-    image: /images/tools/power_drill.png
+    image: /assets/art/categories/tools.webp
+    fit: art
     text: "Wiertarka i zestaw wytrychów · 2 przedmiotów"
   - title: "Elektronika"
     icon: electronics
     url: /pl/electronics/
-    image: /images/electronics/tablet_yellow.png
+    image: /assets/art/categories/electronics.webp
+    fit: art
     text: "Tablety i urządzenia hakerskie · 10 przedmiotów"
   - title: "Pieniądze i kosztowności"
     icon: valuables
     url: /pl/valuables/
-    image: /images/valuables/diamond.png
+    image: /assets/art/categories/valuables.webp
+    fit: art
     text: "Torba na gotówkę, diament, biżuteria i zegarek · 5 przedmiotów"
   - title: "Amunicja i kryminalistyka"
     icon: ammo-forensics
     url: /pl/ammo-forensics/
-    image: /images/ammo-forensics/casing_9mm.png
+    image: /assets/art/categories/ammo-forensics.webp
+    fit: art
     text: "Łuski według kalibru i worek na dowody · 10 przedmiotów"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+<img class="home-banner" src="{{ '/assets/art/banner.webp' | relative_url }}" alt="" width="1920" height="640" fetchpriority="high">
 
 # DisDev Item Images
 {: .fs-9 }

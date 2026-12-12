@@ -9,41 +9,50 @@ cards:
   - title: "Nøgler"
     icon: keys
     url: /da/keys/
-    image: /images/keys/car/car_key_pegassi.png
+    image: /assets/art/categories/keys.webp
+    fit: art
     text: "Nøgler til bil, motorcykel, båd og fly · 101 genstande"
   - title: "Stoffer"
     icon: drugs
     url: /da/drugs/
-    image: /images/drugs/weed/weed_baggy.png
+    image: /assets/art/categories/drugs.webp
+    fit: art
     text: "Weed, kokain og meth, fra frø til pose · 22 genstande"
   - title: "Emballage"
     icon: packaging
     url: /da/packaging/
-    image: /images/packaging/empty_baggies.png
+    image: /assets/art/categories/packaging.webp
+    fit: art
     text: "Poser, strækfilm, presenning og kasser · 5 genstande"
   - title: "Værktøj"
     icon: tools
     url: /da/tools/
-    image: /images/tools/power_drill.png
+    image: /assets/art/categories/tools.webp
+    fit: art
     text: "Boremaskine og dirkesæt · 2 genstande"
   - title: "Elektronik"
     icon: electronics
     url: /da/electronics/
-    image: /images/electronics/tablet_yellow.png
+    image: /assets/art/categories/electronics.webp
+    fit: art
     text: "Tablets og hackingenheder · 10 genstande"
   - title: "Penge og værdigenstande"
     icon: valuables
     url: /da/valuables/
-    image: /images/valuables/diamond.png
+    image: /assets/art/categories/valuables.webp
+    fit: art
     text: "Pengetaske, diamant, smykker og ur · 5 genstande"
   - title: "Ammunition og kriminalteknik"
     icon: ammo-forensics
     url: /da/ammo-forensics/
-    image: /images/ammo-forensics/casing_9mm.png
+    image: /assets/art/categories/ammo-forensics.webp
+    fit: art
     text: "Patronhylstre efter kaliber og bevispose · 10 genstande"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+<img class="home-banner" src="{{ '/assets/art/banner.webp' | relative_url }}" alt="" width="1920" height="640" fetchpriority="high">
 
 # DisDev Item Images
 {: .fs-9 }

@@ -9,41 +9,50 @@ cards:
   - title: "Kulcsok"
     icon: keys
     url: /hu/keys/
-    image: /images/keys/car/car_key_pegassi.png
+    image: /assets/art/categories/keys.webp
+    fit: art
     text: "Autó-, motor-, hajó- és repülőkulcsok · 101 tárgy"
   - title: "Drogok"
     icon: drugs
     url: /hu/drugs/
-    image: /images/drugs/weed/weed_baggy.png
+    image: /assets/art/categories/drugs.webp
+    fit: art
     text: "Weed, kokain és meth, a magtól a zacskóig · 22 tárgy"
   - title: "Csomagolás"
     icon: packaging
     url: /hu/packaging/
-    image: /images/packaging/empty_baggies.png
+    image: /assets/art/categories/packaging.webp
+    fit: art
     text: "Zacskók, sztreccsfólia, ponyva és dobozok · 5 tárgy"
   - title: "Szerszámok"
     icon: tools
     url: /hu/tools/
-    image: /images/tools/power_drill.png
+    image: /assets/art/categories/tools.webp
+    fit: art
     text: "Akkus fúró és zárnyitó készlet · 2 tárgy"
   - title: "Elektronika"
     icon: electronics
     url: /hu/electronics/
-    image: /images/electronics/tablet_yellow.png
+    image: /assets/art/categories/electronics.webp
+    fit: art
     text: "Tabletek és hackereszközök · 10 tárgy"
   - title: "Pénz és értéktárgyak"
     icon: valuables
     url: /hu/valuables/
-    image: /images/valuables/diamond.png
+    image: /assets/art/categories/valuables.webp
+    fit: art
     text: "Pénzes táska, gyémánt, ékszerek és óra · 5 tárgy"
   - title: "Lőszer és bűnügyi labor"
     icon: ammo-forensics
     url: /hu/ammo-forensics/
-    image: /images/ammo-forensics/casing_9mm.png
+    image: /assets/art/categories/ammo-forensics.webp
+    fit: art
     text: "Hüvelyek kaliber szerint és bizonyítéktasak · 10 tárgy"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+<img class="home-banner" src="{{ '/assets/art/banner.webp' | relative_url }}" alt="" width="1920" height="640" fetchpriority="high">
 
 # DisDev Item Images
 {: .fs-9 }

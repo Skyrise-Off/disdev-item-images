@@ -9,41 +9,50 @@ cards:
   - title: "Sleutels"
     icon: keys
     url: /nl/keys/
-    image: /images/keys/car/car_key_pegassi.png
+    image: /assets/art/categories/keys.webp
+    fit: art
     text: "Auto-, motor-, boot- en vliegtuigsleutels · 101 items"
   - title: "Drugs"
     icon: drugs
     url: /nl/drugs/
-    image: /images/drugs/weed/weed_baggy.png
+    image: /assets/art/categories/drugs.webp
+    fit: art
     text: "Weed, cocaïne en meth, van zaadje tot zakje · 22 items"
   - title: "Verpakking"
     icon: packaging
     url: /nl/packaging/
-    image: /images/packaging/empty_baggies.png
+    image: /assets/art/categories/packaging.webp
+    fit: art
     text: "Zakjes, rekfolie, dekzeil en dozen · 5 items"
   - title: "Gereedschap"
     icon: tools
     url: /nl/tools/
-    image: /images/tools/power_drill.png
+    image: /assets/art/categories/tools.webp
+    fit: art
     text: "Accuboormachine en lockpickset · 2 items"
   - title: "Elektronica"
     icon: electronics
     url: /nl/electronics/
-    image: /images/electronics/tablet_yellow.png
+    image: /assets/art/categories/electronics.webp
+    fit: art
     text: "Tablets en hackapparaten · 10 items"
   - title: "Geld en waardevolle spullen"
     icon: valuables
     url: /nl/valuables/
-    image: /images/valuables/diamond.png
+    image: /assets/art/categories/valuables.webp
+    fit: art
     text: "Geldtas, diamant, sieraden en horloge · 5 items"
   - title: "Munitie en forensisch"
     icon: ammo-forensics
     url: /nl/ammo-forensics/
-    image: /images/ammo-forensics/casing_9mm.png
+    image: /assets/art/categories/ammo-forensics.webp
+    fit: art
     text: "Hulzen per kaliber en bewijszak · 10 items"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+<img class="home-banner" src="{{ '/assets/art/banner.webp' | relative_url }}" alt="" width="1920" height="640" fetchpriority="high">
 
 # DisDev Item Images
 {: .fs-9 }
