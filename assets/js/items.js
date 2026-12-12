@@ -88,7 +88,7 @@
 
   function show(card) {
     current = card;
-    const { name, icon, preview } = card.dataset;
+    const { name, icon, preview, full } = card.dataset;
     // Large WebP preview (512 or 1024 px, by screen density). Without one, the 256 px icon is shown at most 2x, never stretched.
     // The full-size picture is never used for viewing: it is a download, counted by GitHub.
     img.removeAttribute('srcset');
