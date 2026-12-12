@@ -1,6 +1,6 @@
 // README.md of the repository, generated from the images and the English texts.
 const path = require('path');
-const { REPO, SITE, DISCORD, PATREON, LANGS, name, dirOf, pngs, leaves, total, art } = require('./catalog');
+const { REPO, SITE, DISCORD, PATREON, STATS, LANGS, name, dirOf, pngs, leaves, total, art } = require('./catalog');
 
 function readme() {
   const n = total();
@@ -24,6 +24,8 @@ ${top}
 [![Website](https://img.shields.io/badge/website-browse-7C3AED?style=for-the-badge)](${SITE})
 [![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](${DISCORD})
 [![Patreon](https://img.shields.io/badge/Patreon-support-F96854?style=for-the-badge&logo=patreon&logoColor=white)](${PATREON})
+
+${STATS.map(([label, img, link]) => `[![${label}](${img})](${link})`).join('\n')}
 
 **Free item icons for FiveM inventories. Find, download, drop in.**
 

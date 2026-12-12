@@ -104,6 +104,12 @@ $dd-shadow-hover: if($dd-light, (0 2px 4px rgba(0, 0, 0, 0.08), 0 12px 28px rgba
 .crumbs a, .crumbs span { display: inline-flex; align-items: center; gap: 5px; }
 .crumbs .dd-icon { width: 14px; height: 14px; }
 
+// ---- Repository stats on the home page (shields.io and hits.sh badges) ------------------
+.repo-stats { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 1.25rem; }
+.repo-stats a { display: inline-flex; border-radius: 4px; }
+.repo-stats img { display: block; height: 20px; width: auto; }
+.repo-stats a:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+
 // ---- Icons (assets/icons/sprite.svg: Lucide, ISC; Simple Icons, CC0) ----------------------
 .dd-icon { flex: none; width: 16px; height: 16px; vertical-align: -0.15em; }
 .dd-card-title { display: flex; align-items: center; gap: 8px; }

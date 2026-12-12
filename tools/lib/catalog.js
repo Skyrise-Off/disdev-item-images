@@ -9,6 +9,20 @@ const SITE = 'https://skyrise-off.github.io/disdev-item-images/';
 const DISCORD = 'https://discord.gg/DrSNm7w7tP';
 const PATREON = 'https://www.patreon.com/disdevoff';
 
+// Public repository stats (README header and website home): [label, badge image, link].
+const BADGE = 'style=flat-square&labelColor=23252f&color=7c3aed';
+const GH = 'Skyrise-Off/disdev-item-images';
+const STATS = [
+  ['Stars', `https://img.shields.io/github/stars/${GH}?${BADGE}`, `${REPO}/stargazers`],
+  ['Forks', `https://img.shields.io/github/forks/${GH}?${BADGE}`, `${REPO}/forks`],
+  ['Watchers', `https://img.shields.io/github/watchers/${GH}?${BADGE}`, `${REPO}/watchers`],
+  ['Last commit', `https://img.shields.io/github/last-commit/${GH}?${BADGE}`, `${REPO}/commits/main`],
+  ['Commit activity', `https://img.shields.io/github/commit-activity/m/${GH}?${BADGE}`, `${REPO}/graphs/commit-activity`],
+  ['Repository size', `https://img.shields.io/github/repo-size/${GH}?${BADGE}`, REPO],
+  ['Contributors', `https://img.shields.io/github/contributors/${GH}?${BADGE}`, `${REPO}/graphs/contributors`],
+  ['Visitors', `https://hits.sh/github.com/${GH}.svg?style=flat-square&label=visitors&labelColor=%2323252f&color=%237c3aed`, REPO],
+];
+
 // Category tree. The slug is the folder under images/, the page address and the icon id in assets/icons/sprite.svg.
 // icon = item shown on the category card until an illustration is added in assets/art/categories/<slug>.webp (or .png).
 const CATEGORIES = [
@@ -62,4 +76,4 @@ function art(base) {
   return null;
 }
 
-module.exports = { ROOT, REPO, RAW, SITE, DISCORD, PATREON, CATEGORIES, LANGS, T, name, text, dirOf, pngs, leaves, count, total, cardIcon, sourceUrl, art };
+module.exports = { ROOT, REPO, RAW, SITE, DISCORD, PATREON, STATS, CATEGORIES, LANGS, T, name, text, dirOf, pngs, leaves, count, total, cardIcon, sourceUrl, art };

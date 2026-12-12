@@ -10,6 +10,15 @@
 [![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
 [![Patreon](https://img.shields.io/badge/Patreon-support-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
 
+[![Stars](https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/stargazers)
+[![Forks](https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/forks)
+[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/watchers)
+[![Last commit](https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/commits/main)
+[![Commit activity](https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity)
+[![Repository size](https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images)
+[![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors)
+[![Visitors](https://hits.sh/github.com/Skyrise-Off/disdev-item-images.svg?style=flat-square&label=visitors&labelColor=%2323252f&color=%237c3aed)](https://github.com/Skyrise-Off/disdev-item-images)
+
 **Free item icons for FiveM inventories. Find, download, drop in.**
 
 [Browse the icons](https://skyrise-off.github.io/disdev-item-images/) · [Quick start](#quick-start) · [Gallery](#gallery) · [License](#license) · [Discord](https://discord.gg/DrSNm7w7tP) · [Patreon](https://www.patreon.com/disdevoff)
