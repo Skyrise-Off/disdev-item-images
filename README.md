@@ -79,6 +79,7 @@ assets/                                website styles, scripts, icons and artwor
 tools/build.js                         builds the website pages and this README, then checks every link
 tools/i18n.js                          website texts in every language
 tools/release.js                       prepares the files of a GitHub release (dist/)
+tools/previews.js                      makes the large lightbox previews (assets/previews/) from sources/
 ```
 
 Adding an icon: drop it in `images/<category>/` (and its full-size picture in `sources/`), then run:

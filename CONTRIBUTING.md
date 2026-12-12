@@ -27,7 +27,8 @@ Thanks for helping. Small and focused changes are the easiest to accept.
    | `images/ammo-forensics/` | Casings, evidence |
 
 5. **Rights:** only send images you made or have the right to share under [CC BY 4.0](LICENSE).
-6. **Build:** run `node tools/build.js` (Node 18 or later). It rebuilds the website pages and the README, then checks every link. It must end with `0 problem(s)`.
+6. **Previews (maintainers):** `node tools/previews.js` makes the large lightbox previews from the full-size pictures (needs `playwright-core` and Chrome). Without a preview the website shows the 256 px icon.
+7. **Build:** run `node tools/build.js` (Node 18 or later). It rebuilds the website pages and the README, then checks every link. It must end with `0 problem(s)`.
 
 New icons are published in the next minor release (1.1.0, 1.2.0…), listed in the [changelog](CHANGELOG.md).
 

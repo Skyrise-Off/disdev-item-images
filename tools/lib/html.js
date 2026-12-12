@@ -1,5 +1,7 @@
 // Small HTML and front matter builders used by the pages.
-const { T, name, text, count, cardIcon, sourceUrl, art, assetUrl } = require('./catalog');
+const fs = require('fs');
+const path = require('path');
+const { ROOT, T, name, text, count, cardIcon, sourceUrl, art, assetUrl } = require('./catalog');
 
 const prefix = (lang) => (lang === 'en' ? '/' : `/${lang}/`);
 const url = (lang, ...slugs) => prefix(lang) + slugs.map((s) => s + '/').join('');
@@ -32,7 +34,9 @@ function itemCard(lang, dir, file, cat) {
   const item = file.slice(0, -4);
   const png = rel(`/images/${dir}/${file}`);
   const full = sourceUrl(dir, file);
-  return `<div class="item-card" id="${item}" data-name="${item}" data-cat="${cat}" data-icon="${png}"${full ? ` data-full="${full}"` : ''}>` +
+  // Large preview for the lightbox (tools/previews.js); without one the lightbox shows the icon at most 2x.
+  const preview = fs.existsSync(path.join(ROOT, 'assets/previews/1024', `${item}.webp`)) ? rel(`/assets/previews/1024/${item}.webp`) : '';
+  return `<div class="item-card" id="${item}" data-name="${item}" data-cat="${cat}" data-icon="${png}"${full ? ` data-full="${full}"` : ''}${preview ? ` data-preview="${preview}"` : ''}>` +
     `<button type="button" class="item-media" aria-label="${item}"><img src="${png}" alt="${item}" loading="lazy" decoding="async" width="256" height="256"></button>` +
     `<code class="item-name" title="${item}">${item}</code><span class="item-count" data-assets="${file}${full ? ` ${item}_full.png` : ''}" hidden></span>` +
     `<a class="btn btn-primary item-download" href="${assetUrl(file)}" download="${file}">${t.download}</a>` +

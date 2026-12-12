@@ -88,9 +88,18 @@
 
   function show(card) {
     current = card;
-    const { name, icon, full } = card.dataset;
-    // The preview is the 256 px icon (served by the website). The full-size picture is a download, counted by GitHub.
-    img.src = icon;
+    const { name, icon, preview } = card.dataset;
+    // Large WebP preview (512 or 1024 px, by screen density). Without one, the 256 px icon is shown at most 2x, never stretched.
+    // The full-size picture is never used for viewing: it is a download, counted by GitHub.
+    img.removeAttribute('srcset');
+    img.classList.toggle('lightbox-img--icon', !preview);
+    if (preview) {
+      img.srcset = `${preview.replace('/1024/', '/512/')} 512w, ${preview} 1024w`;
+      img.sizes = 'min(600px, 84vw)';
+      img.src = preview;
+    } else {
+      img.src = icon;
+    }
     img.alt = name;
     $('.lightbox-name').textContent = name;
     $('.lightbox-png').href = card.querySelector('.item-download').href;

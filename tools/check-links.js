@@ -52,6 +52,7 @@ function checkLinks() {
     if (!/^title:/m.test(s)) fail(where, 'no title');
     for (const [, t] of s.matchAll(/\{\{ '([^']+)' \| relative_url \}\}/g)) check(where, t);
     for (const [, t] of s.matchAll(/^\s*(?:url|image):\s*(\S+)/gm)) check(where, t);
+    for (const [, t] of s.matchAll(/data-preview="\{\{ '([^']+)'/g)) check(where, t.replace('/1024/', '/512/'));
     for (const [, t] of s.matchAll(/(?:data-full|href)="(https:\/\/github\.com\/[^"]+\/releases\/latest\/download\/[^"]+)"/g)) check(where, t);
     const key = (s.match(/^path_key: "(.*)"/m) || [])[1];
     if (key !== undefined) for (const l of LANGS) check(where, prefix(l.code) + key);
