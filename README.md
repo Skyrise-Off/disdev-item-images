@@ -8,10 +8,11 @@
 [![License](https://img.shields.io/badge/license-CC%20BY%204.0-7C3AED?style=for-the-badge)](LICENSE)
 [![Website](https://img.shields.io/badge/website-browse-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/)
 [![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
+[![Patreon](https://img.shields.io/badge/Patreon-support-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
 
 **Free item icons for FiveM inventories. Find, download, drop in.**
 
-[Browse the icons](https://skyrise-off.github.io/disdev-item-images/) · [Quick start](#quick-start) · [Gallery](#gallery) · [License](#license) · [Discord](https://discord.gg/DrSNm7w7tP)
+[Browse the icons](https://skyrise-off.github.io/disdev-item-images/) · [Quick start](#quick-start) · [Gallery](#gallery) · [License](#license) · [Discord](https://discord.gg/DrSNm7w7tP) · [Patreon](https://www.patreon.com/disdevoff)
 
 </div>
 
@@ -61,14 +62,18 @@
 
 ```text
 images/<category>/<item>.png           256 x 256 icons, file name = item name
-images/<category>/sources/<item>.png   full-size pictures
+images/<category>/sources/<item>.png   full-size pictures (served from GitHub, not part of the website build)
 languages/<code>/                      website pages, one folder per language (generated)
-tools/build.js                         builds the website pages and this README from images/
+assets/                                website styles, scripts, icons and artwork
+tools/build.js                         builds the website pages and this README, then checks every link
 tools/i18n.js                          website texts in every language
-tools/check-links.js                   checks every link and image path
 ```
 
-Adding an icon: drop it in `images/<category>/`, then run `node tools/build.js` and `node tools/check-links.js`.
+Adding an icon: drop it in `images/<category>/` (and its full-size picture in `sources/`), then run:
+
+```sh
+node tools/build.js
+```
 
 ## License
 
@@ -87,12 +92,13 @@ The vehicle brand logos on some keys are fictional brands from Grand Theft Auto 
 
 The website is available in 14 languages. Translations are machine-assisted: corrections are welcome in an issue.
 
-If these icons are useful to you, a star helps others find them.
+If these icons are useful to you, a star helps others find them. You can also support our free work on [Patreon](https://www.patreon.com/disdevoff): it is optional, and the icons stay free for everyone.
 
 ## Credits
 
 - Images © 2026 [DisDev](https://discord.gg/DrSNm7w7tP), CC BY 4.0. Generated with AI (ChatGPT) and edited by DisDev.
 - Website: [Just the Docs](https://github.com/just-the-docs/just-the-docs) theme (MIT).
+- Icons: [Lucide](https://lucide.dev) (ISC) and [Simple Icons](https://simpleicons.org) (CC0 1.0) for the Discord and GitHub logos.
 
 <div align="center">
 <sub>Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.</sub>

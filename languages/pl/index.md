@@ -7,36 +7,43 @@ nav_exclude: true
 search_exclude: true
 cards: 
   - title: "Klucze"
+    icon: keys
     url: /pl/keys/
     image: /images/keys/car/car_key_pegassi.png
     text: "Klucze do aut, motocykli, łodzi i samolotów · 101 przedmiotów"
   - title: "Narkotyki"
+    icon: drugs
     url: /pl/drugs/
     image: /images/drugs/weed/weed_baggy.png
     text: "Weed, kokaina i meth, od nasiona do woreczka · 22 przedmiotów"
   - title: "Opakowania"
+    icon: packaging
     url: /pl/packaging/
     image: /images/packaging/empty_baggies.png
     text: "Woreczki, folia stretch, plandeka i pudełka · 5 przedmiotów"
   - title: "Narzędzia"
+    icon: tools
     url: /pl/tools/
     image: /images/tools/power_drill.png
     text: "Wiertarka i zestaw wytrychów · 2 przedmiotów"
   - title: "Elektronika"
+    icon: electronics
     url: /pl/electronics/
     image: /images/electronics/tablet_yellow.png
     text: "Tablety i urządzenia hakerskie · 10 przedmiotów"
   - title: "Pieniądze i kosztowności"
+    icon: valuables
     url: /pl/valuables/
     image: /images/valuables/diamond.png
     text: "Torba na gotówkę, diament, biżuteria i zegarek · 5 przedmiotów"
   - title: "Amunicja i kryminalistyka"
+    icon: ammo-forensics
     url: /pl/ammo-forensics/
     image: /images/ammo-forensics/casing_9mm.png
     text: "Łuski według kalibru i worek na dowody · 10 przedmiotów"
 ---
 
-{% include lang-menu.html inline=true %}
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # DisDev Item Images
 {: .fs-9 }
@@ -48,6 +55,6 @@ Darmowe ikony przedmiotów do ekwipunków FiveM.
 
 Wybierz kategorię lub [przeglądaj wszystkie przedmioty]({{ '/pl/all/' | relative_url }}). Kliknij ikonę, aby ją powiększyć, pobrać lub skopiować definicję przedmiotu dla ox_inventory, QBCore lub ESX.
 
-[Wszystkie przedmioty]({{ '/pl/all/' | relative_url }}){: .btn .btn-primary .mb-4 }
+<a class="btn btn-primary mb-4" href="{{ '/pl/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-all"></use></svg>Wszystkie przedmioty</a>
 
 {% include cards.html items=page.cards %}

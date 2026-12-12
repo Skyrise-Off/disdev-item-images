@@ -1,1 +1,7 @@
+{%- assign sprite = '/assets/icons/sprite.svg' | relative_url -%}
+<div class="head-tools">
+{% include theme-toggle.html %}
 {% include lang-menu.html %}
+<a class="head-link" href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener"><svg class="dd-icon" aria-hidden="true"><use href="{{ sprite }}#i-github"></use></svg><span>GitHub</span></a>
+<a class="head-link" href="https://discord.gg/DrSNm7w7tP" target="_blank" rel="noopener"><svg class="dd-icon" aria-hidden="true"><use href="{{ sprite }}#i-discord"></use></svg><span>Discord</span></a>
+</div>

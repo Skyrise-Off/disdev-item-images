@@ -1,12 +1,12 @@
 // Website texts in every language (machine-assisted translations; corrections welcome).
-// Item names are never translated. Tokens: {N} = number of icons, {ALL} = link to the "All items" page.
+// Item names are never translated. backToTop is the label of the floating button, theme the label of the theme switch. Tokens: {N} = number of icons, {ALL} = link to the "All items" page.
 // cat: [name, short description] for each category slug.
 
 module.exports = [
   {
     code: 'en', name: 'English',
     home: 'Home', all: 'All items', download: 'Download PNG', full: 'Full size', copy: 'Copy name', copied: 'Copied!', items: 'items',
-    search: 'Filter by name…', allChip: 'All', noResult: 'No item matches this name.', language: 'Language', backToTop: 'Back to top',
+    search: 'Filter by name…', allChip: 'All', noResult: 'No item matches this name.', language: 'Language', backToTop: 'Back to top', theme: 'Switch between dark and light theme',
     close: 'Close', prev: 'Previous item', next: 'Next item', copyFor: 'Copy item for',
     tagline: 'Free item icons for FiveM inventories',
     intro: '**{N}** icons for **ox_inventory**, **qb-inventory** and any FiveM inventory. 256 × 256 PNG, transparent background, file name = item name. Free under CC BY 4.0.',
@@ -36,7 +36,7 @@ module.exports = [
   {
     code: 'fr', name: 'Français',
     home: 'Accueil', all: 'Tous les objets', download: 'Télécharger PNG', full: 'Grand format', copy: 'Copier le nom', copied: 'Copié !', items: 'objets',
-    search: 'Filtrer par nom…', allChip: 'Tout', noResult: 'Aucun objet ne correspond à ce nom.', language: 'Langue', backToTop: 'Haut de page',
+    search: 'Filtrer par nom…', allChip: 'Tout', noResult: 'Aucun objet ne correspond à ce nom.', language: 'Langue', backToTop: 'Haut de page', theme: 'Basculer entre thème sombre et clair',
     close: 'Fermer', prev: 'Objet précédent', next: 'Objet suivant', copyFor: "Copier l'objet pour",
     tagline: "Icônes d'objets gratuites pour les inventaires FiveM",
     intro: "**{N}** icônes pour **ox_inventory**, **qb-inventory** et tout inventaire FiveM. PNG 256 × 256, fond transparent, nom du fichier = nom de l'objet. Gratuites sous licence CC BY 4.0.",
@@ -66,7 +66,7 @@ module.exports = [
   {
     code: 'de', name: 'Deutsch',
     home: 'Start', all: 'Alle Items', download: 'PNG herunterladen', full: 'Originalgröße', copy: 'Namen kopieren', copied: 'Kopiert!', items: 'Items',
-    search: 'Nach Namen filtern…', allChip: 'Alle', noResult: 'Kein Item passt zu diesem Namen.', language: 'Sprache', backToTop: 'Nach oben',
+    search: 'Nach Namen filtern…', allChip: 'Alle', noResult: 'Kein Item passt zu diesem Namen.', language: 'Sprache', backToTop: 'Nach oben', theme: 'Zwischen dunklem und hellem Design wechseln',
     close: 'Schließen', prev: 'Vorheriges Item', next: 'Nächstes Item', copyFor: 'Item kopieren für',
     tagline: 'Kostenlose Item-Icons für FiveM-Inventare',
     intro: '**{N}** Icons für **ox_inventory**, **qb-inventory** und jedes FiveM-Inventar. PNG 256 × 256, transparenter Hintergrund, Dateiname = Item-Name. Kostenlos unter CC BY 4.0.',
@@ -96,7 +96,7 @@ module.exports = [
   {
     code: 'es', name: 'Español',
     home: 'Inicio', all: 'Todos los objetos', download: 'Descargar PNG', full: 'Tamaño completo', copy: 'Copiar nombre', copied: '¡Copiado!', items: 'objetos',
-    search: 'Filtrar por nombre…', allChip: 'Todo', noResult: 'Ningún objeto coincide con este nombre.', language: 'Idioma', backToTop: 'Volver arriba',
+    search: 'Filtrar por nombre…', allChip: 'Todo', noResult: 'Ningún objeto coincide con este nombre.', language: 'Idioma', backToTop: 'Volver arriba', theme: 'Cambiar entre tema oscuro y claro',
     close: 'Cerrar', prev: 'Objeto anterior', next: 'Objeto siguiente', copyFor: 'Copiar objeto para',
     tagline: 'Iconos de objetos gratis para inventarios de FiveM',
     intro: '**{N}** iconos para **ox_inventory**, **qb-inventory** y cualquier inventario de FiveM. PNG 256 × 256, fondo transparente, nombre del archivo = nombre del objeto. Gratis con licencia CC BY 4.0.',
@@ -126,7 +126,7 @@ module.exports = [
   {
     code: 'pt-br', name: 'Português (Brasil)',
     home: 'Início', all: 'Todos os itens', download: 'Baixar PNG', full: 'Tamanho original', copy: 'Copiar nome', copied: 'Copiado!', items: 'itens',
-    search: 'Filtrar por nome…', allChip: 'Todos', noResult: 'Nenhum item corresponde a este nome.', language: 'Idioma', backToTop: 'Voltar ao topo',
+    search: 'Filtrar por nome…', allChip: 'Todos', noResult: 'Nenhum item corresponde a este nome.', language: 'Idioma', backToTop: 'Voltar ao topo', theme: 'Alternar entre tema escuro e claro',
     close: 'Fechar', prev: 'Item anterior', next: 'Próximo item', copyFor: 'Copiar item para',
     tagline: 'Ícones de itens grátis para inventários de FiveM',
     intro: '**{N}** ícones para **ox_inventory**, **qb-inventory** e qualquer inventário de FiveM. PNG 256 × 256, fundo transparente, nome do arquivo = nome do item. Grátis sob CC BY 4.0.',
@@ -156,7 +156,7 @@ module.exports = [
   {
     code: 'nl', name: 'Nederlands',
     home: 'Home', all: 'Alle items', download: 'PNG downloaden', full: 'Volledige grootte', copy: 'Naam kopiëren', copied: 'Gekopieerd!', items: 'items',
-    search: 'Filteren op naam…', allChip: 'Alles', noResult: 'Geen item komt overeen met deze naam.', language: 'Taal', backToTop: 'Naar boven',
+    search: 'Filteren op naam…', allChip: 'Alles', noResult: 'Geen item komt overeen met deze naam.', language: 'Taal', backToTop: 'Naar boven', theme: 'Wisselen tussen donker en licht thema',
     close: 'Sluiten', prev: 'Vorig item', next: 'Volgend item', copyFor: 'Item kopiëren voor',
     tagline: 'Gratis item-iconen voor FiveM-inventarissen',
     intro: '**{N}** iconen voor **ox_inventory**, **qb-inventory** en elke FiveM-inventaris. PNG 256 × 256, transparante achtergrond, bestandsnaam = itemnaam. Gratis onder CC BY 4.0.',
@@ -186,7 +186,7 @@ module.exports = [
   {
     code: 'pl', name: 'Polski',
     home: 'Strona główna', all: 'Wszystkie przedmioty', download: 'Pobierz PNG', full: 'Pełny rozmiar', copy: 'Kopiuj nazwę', copied: 'Skopiowano!', items: 'przedmiotów',
-    search: 'Filtruj po nazwie…', allChip: 'Wszystko', noResult: 'Żaden przedmiot nie pasuje do tej nazwy.', language: 'Język', backToTop: 'Do góry',
+    search: 'Filtruj po nazwie…', allChip: 'Wszystko', noResult: 'Żaden przedmiot nie pasuje do tej nazwy.', language: 'Język', backToTop: 'Do góry', theme: 'Przełącz motyw ciemny lub jasny',
     close: 'Zamknij', prev: 'Poprzedni przedmiot', next: 'Następny przedmiot', copyFor: 'Kopiuj przedmiot dla',
     tagline: 'Darmowe ikony przedmiotów do ekwipunków FiveM',
     intro: '**{N}** ikon do **ox_inventory**, **qb-inventory** i każdego ekwipunku FiveM. PNG 256 × 256, przezroczyste tło, nazwa pliku = nazwa przedmiotu. Za darmo na licencji CC BY 4.0.',
@@ -216,7 +216,7 @@ module.exports = [
   {
     code: 'tr', name: 'Türkçe',
     home: 'Ana sayfa', all: 'Tüm eşyalar', download: 'PNG indir', full: 'Tam boyut', copy: 'Adı kopyala', copied: 'Kopyalandı!', items: 'eşya',
-    search: 'Ada göre filtrele…', allChip: 'Tümü', noResult: 'Bu adla eşleşen eşya yok.', language: 'Dil', backToTop: 'Başa dön',
+    search: 'Ada göre filtrele…', allChip: 'Tümü', noResult: 'Bu adla eşleşen eşya yok.', language: 'Dil', backToTop: 'Başa dön', theme: 'Koyu ve açık tema arasında geç',
     close: 'Kapat', prev: 'Önceki eşya', next: 'Sonraki eşya', copyFor: 'Eşyayı kopyala:',
     tagline: 'FiveM envanterleri için ücretsiz eşya ikonları',
     intro: '**ox_inventory**, **qb-inventory** ve tüm FiveM envanterleri için **{N}** ikon. PNG 256 × 256, şeffaf arka plan, dosya adı = eşya adı. CC BY 4.0 lisansıyla ücretsiz.',
@@ -246,7 +246,7 @@ module.exports = [
   {
     code: 'it', name: 'Italiano',
     home: 'Home', all: 'Tutti gli oggetti', download: 'Scarica PNG', full: 'Dimensione originale', copy: 'Copia nome', copied: 'Copiato!', items: 'oggetti',
-    search: 'Filtra per nome…', allChip: 'Tutti', noResult: 'Nessun oggetto corrisponde a questo nome.', language: 'Lingua', backToTop: 'Torna su',
+    search: 'Filtra per nome…', allChip: 'Tutti', noResult: 'Nessun oggetto corrisponde a questo nome.', language: 'Lingua', backToTop: 'Torna su', theme: 'Passa dal tema scuro a quello chiaro',
     close: 'Chiudi', prev: 'Oggetto precedente', next: 'Oggetto successivo', copyFor: 'Copia oggetto per',
     tagline: 'Icone di oggetti gratuite per gli inventari FiveM',
     intro: '**{N}** icone per **ox_inventory**, **qb-inventory** e qualsiasi inventario FiveM. PNG 256 × 256, sfondo trasparente, nome del file = nome dell’oggetto. Gratis con licenza CC BY 4.0.',
@@ -276,7 +276,7 @@ module.exports = [
   {
     code: 'cs', name: 'Čeština',
     home: 'Domů', all: 'Všechny předměty', download: 'Stáhnout PNG', full: 'Plná velikost', copy: 'Kopírovat název', copied: 'Zkopírováno!', items: 'předmětů',
-    search: 'Filtrovat podle názvu…', allChip: 'Vše', noResult: 'Tomuto názvu neodpovídá žádný předmět.', language: 'Jazyk', backToTop: 'Nahoru',
+    search: 'Filtrovat podle názvu…', allChip: 'Vše', noResult: 'Tomuto názvu neodpovídá žádný předmět.', language: 'Jazyk', backToTop: 'Nahoru', theme: 'Přepnout tmavý a světlý motiv',
     close: 'Zavřít', prev: 'Předchozí předmět', next: 'Další předmět', copyFor: 'Kopírovat předmět pro',
     tagline: 'Ikony předmětů zdarma pro inventáře FiveM',
     intro: '**{N}** ikon pro **ox_inventory**, **qb-inventory** a jakýkoli inventář FiveM. PNG 256 × 256, průhledné pozadí, název souboru = název předmětu. Zdarma pod licencí CC BY 4.0.',
@@ -306,7 +306,7 @@ module.exports = [
   {
     code: 'sv', name: 'Svenska',
     home: 'Hem', all: 'Alla föremål', download: 'Ladda ner PNG', full: 'Full storlek', copy: 'Kopiera namn', copied: 'Kopierat!', items: 'föremål',
-    search: 'Filtrera på namn…', allChip: 'Alla', noResult: 'Inget föremål matchar det här namnet.', language: 'Språk', backToTop: 'Till toppen',
+    search: 'Filtrera på namn…', allChip: 'Alla', noResult: 'Inget föremål matchar det här namnet.', language: 'Språk', backToTop: 'Till toppen', theme: 'Växla mellan mörkt och ljust tema',
     close: 'Stäng', prev: 'Föregående föremål', next: 'Nästa föremål', copyFor: 'Kopiera föremål för',
     tagline: 'Gratis föremålsikoner för FiveM-inventarier',
     intro: '**{N}** ikoner för **ox_inventory**, **qb-inventory** och alla FiveM-inventarier. PNG 256 × 256, transparent bakgrund, filnamn = föremålets namn. Gratis under CC BY 4.0.',
@@ -336,7 +336,7 @@ module.exports = [
   {
     code: 'da', name: 'Dansk',
     home: 'Forside', all: 'Alle genstande', download: 'Hent PNG', full: 'Fuld størrelse', copy: 'Kopiér navn', copied: 'Kopieret!', items: 'genstande',
-    search: 'Filtrér efter navn…', allChip: 'Alle', noResult: 'Ingen genstand matcher dette navn.', language: 'Sprog', backToTop: 'Til toppen',
+    search: 'Filtrér efter navn…', allChip: 'Alle', noResult: 'Ingen genstand matcher dette navn.', language: 'Sprog', backToTop: 'Til toppen', theme: 'Skift mellem mørkt og lyst tema',
     close: 'Luk', prev: 'Forrige genstand', next: 'Næste genstand', copyFor: 'Kopiér genstand til',
     tagline: 'Gratis genstandsikoner til FiveM-inventarer',
     intro: '**{N}** ikoner til **ox_inventory**, **qb-inventory** og alle FiveM-inventarer. PNG 256 × 256, gennemsigtig baggrund, filnavn = genstandens navn. Gratis under CC BY 4.0.',
@@ -366,7 +366,7 @@ module.exports = [
   {
     code: 'ro', name: 'Română',
     home: 'Acasă', all: 'Toate obiectele', download: 'Descarcă PNG', full: 'Mărime completă', copy: 'Copiază numele', copied: 'Copiat!', items: 'obiecte',
-    search: 'Filtrează după nume…', allChip: 'Toate', noResult: 'Niciun obiect nu se potrivește cu acest nume.', language: 'Limbă', backToTop: 'Sus',
+    search: 'Filtrează după nume…', allChip: 'Toate', noResult: 'Niciun obiect nu se potrivește cu acest nume.', language: 'Limbă', backToTop: 'Sus', theme: 'Comută între tema întunecată și cea luminoasă',
     close: 'Închide', prev: 'Obiectul anterior', next: 'Obiectul următor', copyFor: 'Copiază obiectul pentru',
     tagline: 'Iconițe gratuite de obiecte pentru inventarele FiveM',
     intro: '**{N}** iconițe pentru **ox_inventory**, **qb-inventory** și orice inventar FiveM. PNG 256 × 256, fundal transparent, numele fișierului = numele obiectului. Gratuite sub licența CC BY 4.0.',
@@ -396,7 +396,7 @@ module.exports = [
   {
     code: 'hu', name: 'Magyar',
     home: 'Kezdőlap', all: 'Összes tárgy', download: 'PNG letöltése', full: 'Teljes méret', copy: 'Név másolása', copied: 'Másolva!', items: 'tárgy',
-    search: 'Szűrés név szerint…', allChip: 'Mind', noResult: 'Egy tárgy sem felel meg ennek a névnek.', language: 'Nyelv', backToTop: 'Vissza a tetejére',
+    search: 'Szűrés név szerint…', allChip: 'Mind', noResult: 'Egy tárgy sem felel meg ennek a névnek.', language: 'Nyelv', backToTop: 'Vissza a tetejére', theme: 'Váltás sötét és világos téma között',
     close: 'Bezárás', prev: 'Előző tárgy', next: 'Következő tárgy', copyFor: 'Tárgy másolása ehhez:',
     tagline: 'Ingyenes tárgyikonok FiveM-inventárokhoz',
     intro: '**{N}** ikon az **ox_inventory**, a **qb-inventory** és bármely FiveM-inventár számára. PNG 256 × 256, átlátszó háttér, fájlnév = tárgynév. Ingyenes, CC BY 4.0 licenc alatt.',

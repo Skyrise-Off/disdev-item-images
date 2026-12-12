@@ -3,18 +3,22 @@ title: "Droger"
 has_toc: false
 cards: 
   - title: "Weed"
+    icon: weed
     url: /sv/drugs/weed/
     image: /images/drugs/weed/weed_baggy.png
     text: "Frön, toppar, block och påsar · 5 föremål"
   - title: "Kokain"
+    icon: cocaine
     url: /sv/drugs/cocaine/
     image: /images/drugs/cocaine/coca_leaf.png
     text: "Kokablad, pasta, pulver och block · 7 föremål"
   - title: "Meth"
+    icon: meth
     url: /sv/drugs/meth/
     image: /images/drugs/meth/meth_baggy.png
     text: "Kristaller, piller och prekursor · 4 föremål"
   - title: "Labbutrustning"
+    icon: lab-supplies
     url: /sv/drugs/lab-supplies/
     image: /images/drugs/lab-supplies/chemical_barrel.png
     text: "Kemikalier, fat, gödsel och torkställ · 6 föremål"
@@ -25,9 +29,9 @@ nav_exclude: true
 search_exclude: true
 ---
 
-{% include lang-menu.html inline=true %}
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-<nav class="crumbs" aria-label="Hem"><a href="{{ '/sv/' | relative_url }}">Hem</a> › <span>Droger</span></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/sv/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-home"></use></svg>Hem</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-drugs"></use></svg>Droger</span></nav>
 
 # Droger
 

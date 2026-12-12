@@ -1,0 +1,5 @@
+{%- comment -%} Dark / light switch (assets/js/site.js). The icon shows the theme you switch to. {%- endcomment -%}
+{%- assign current = site.data.languages | where: "code", page.lang | first -%}
+{%- unless current -%}{%- assign current = site.data.languages | first -%}{%- endunless -%}
+{%- assign sprite = '/assets/icons/sprite.svg' | relative_url -%}
+<button type="button" class="theme-toggle" aria-label="{{ current.theme }}" title="{{ current.theme }}"><svg class="dd-icon theme-icon-sun" aria-hidden="true"><use href="{{ sprite }}#i-sun"></use></svg><svg class="dd-icon theme-icon-moon" aria-hidden="true"><use href="{{ sprite }}#i-moon"></use></svg></button>

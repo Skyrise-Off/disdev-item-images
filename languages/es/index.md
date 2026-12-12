@@ -7,36 +7,43 @@ nav_exclude: true
 search_exclude: true
 cards: 
   - title: "Llaves"
+    icon: keys
     url: /es/keys/
     image: /images/keys/car/car_key_pegassi.png
     text: "Llaves de coche, moto, barco y avión · 101 objetos"
   - title: "Drogas"
+    icon: drugs
     url: /es/drugs/
     image: /images/drugs/weed/weed_baggy.png
     text: "Weed, cocaína y meth, de la semilla a la bolsita · 22 objetos"
   - title: "Embalaje"
+    icon: packaging
     url: /es/packaging/
     image: /images/packaging/empty_baggies.png
     text: "Bolsitas, film estirable, lona y cajas · 5 objetos"
   - title: "Herramientas"
+    icon: tools
     url: /es/tools/
     image: /images/tools/power_drill.png
     text: "Taladro y juego de ganzúas · 2 objetos"
   - title: "Electrónica"
+    icon: electronics
     url: /es/electronics/
     image: /images/electronics/tablet_yellow.png
     text: "Tablets y dispositivos de hackeo · 10 objetos"
   - title: "Dinero y objetos de valor"
+    icon: valuables
     url: /es/valuables/
     image: /images/valuables/diamond.png
     text: "Bolsa de dinero, diamante, joyas y reloj · 5 objetos"
   - title: "Munición y forense"
+    icon: ammo-forensics
     url: /es/ammo-forensics/
     image: /images/ammo-forensics/casing_9mm.png
     text: "Casquillos por calibre y bolsa de pruebas · 10 objetos"
 ---
 
-{% include lang-menu.html inline=true %}
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # DisDev Item Images
 {: .fs-9 }
@@ -48,6 +55,6 @@ Iconos de objetos gratis para inventarios de FiveM.
 
 Elige una categoría o [mira todos los objetos]({{ '/es/all/' | relative_url }}). Haz clic en un icono para verlo en grande, descargarlo o copiar su definición para ox_inventory, QBCore o ESX.
 
-[Todos los objetos]({{ '/es/all/' | relative_url }}){: .btn .btn-primary .mb-4 }
+<a class="btn btn-primary mb-4" href="{{ '/es/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-all"></use></svg>Todos los objetos</a>
 
 {% include cards.html items=page.cards %}

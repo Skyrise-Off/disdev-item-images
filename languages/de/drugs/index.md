@@ -3,18 +3,22 @@ title: "Drogen"
 has_toc: false
 cards: 
   - title: "Weed"
+    icon: weed
     url: /de/drugs/weed/
     image: /images/drugs/weed/weed_baggy.png
     text: "Samen, Blüten, Blöcke und Tütchen · 5 Items"
   - title: "Kokain"
+    icon: cocaine
     url: /de/drugs/cocaine/
     image: /images/drugs/cocaine/coca_leaf.png
     text: "Kokablätter, Paste, Pulver und Blöcke · 7 Items"
   - title: "Meth"
+    icon: meth
     url: /de/drugs/meth/
     image: /images/drugs/meth/meth_baggy.png
     text: "Kristalle, Pillen und Grundstoff · 4 Items"
   - title: "Laborbedarf"
+    icon: lab-supplies
     url: /de/drugs/lab-supplies/
     image: /images/drugs/lab-supplies/chemical_barrel.png
     text: "Chemikalien, Fässer, Dünger und Trockengestell · 6 Items"
@@ -25,9 +29,9 @@ nav_exclude: true
 search_exclude: true
 ---
 
-{% include lang-menu.html inline=true %}
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-<nav class="crumbs" aria-label="Start"><a href="{{ '/de/' | relative_url }}">Start</a> › <span>Drogen</span></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/de/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-home"></use></svg>Start</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-drugs"></use></svg>Drogen</span></nav>
 
 # Drogen
 

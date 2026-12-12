@@ -8,21 +8,23 @@ remote_theme: just-the-docs/just-the-docs@v0.12.0
 plugins:
   - jekyll-remote-theme
   - jekyll-seo-tag
+# Dark by default; visitors can switch to light (assets/js/site.js, remembered in localStorage).
 color_scheme: dark
 search_enabled: true
 search:
   heading_level: 2
   previews: 2
 heading_anchors: true
+# Replaced by the floating button of assets/js/site.js.
 back_to_top: false
-aux_links:
-  "GitHub": "https://github.com/Skyrise-Off/disdev-item-images"
-  "Discord": "https://discord.gg/DrSNm7w7tP"
-aux_links_new_tab: true
 exclude:
   - Gemfile
   - Gemfile.lock
   - tools/
   - README.md
   - LICENSE
+  - .github/
   - assets/art/README.md
+  # Full-size pictures (about 200 MB) are linked from raw GitHub, not copied into the website.
+  - images/*/sources
+  - images/*/*/sources

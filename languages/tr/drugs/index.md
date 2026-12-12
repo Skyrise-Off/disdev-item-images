@@ -3,18 +3,22 @@ title: "Uyuşturucular"
 has_toc: false
 cards: 
   - title: "Weed"
+    icon: weed
     url: /tr/drugs/weed/
     image: /images/drugs/weed/weed_baggy.png
     text: "Tohumlar, tomurcuklar, kalıplar ve poşetler · 5 eşya"
   - title: "Kokain"
+    icon: cocaine
     url: /tr/drugs/cocaine/
     image: /images/drugs/cocaine/coca_leaf.png
     text: "Koka yaprakları, macun, toz ve kalıplar · 7 eşya"
   - title: "Meth"
+    icon: meth
     url: /tr/drugs/meth/
     image: /images/drugs/meth/meth_baggy.png
     text: "Kristaller, haplar ve öncül madde · 4 eşya"
   - title: "Laboratuvar malzemeleri"
+    icon: lab-supplies
     url: /tr/drugs/lab-supplies/
     image: /images/drugs/lab-supplies/chemical_barrel.png
     text: "Kimyasallar, variller, gübre ve kurutma rafı · 6 eşya"
@@ -25,9 +29,9 @@ nav_exclude: true
 search_exclude: true
 ---
 
-{% include lang-menu.html inline=true %}
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-<nav class="crumbs" aria-label="Ana sayfa"><a href="{{ '/tr/' | relative_url }}">Ana sayfa</a> › <span>Uyuşturucular</span></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/tr/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-home"></use></svg>Ana sayfa</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-drugs"></use></svg>Uyuşturucular</span></nav>
 
 # Uyuşturucular
 

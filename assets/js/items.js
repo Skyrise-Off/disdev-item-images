@@ -71,7 +71,7 @@
         <code id="lightbox-name" class="lightbox-name"></code>
         <div class="lightbox-actions">
           <a class="btn btn-primary lightbox-png" download>${t.png}</a>
-          <a class="btn lightbox-full" download>${t.full}</a>
+          <a class="btn lightbox-full" target="_blank" rel="noopener">${t.full}</a>
           <button type="button" class="btn lightbox-copy">${t.copy}</button>
         </div>
         <div class="lightbox-snippets"><span>${t.copyFor}</span>
@@ -106,6 +106,7 @@
     const scrollbar = window.innerWidth - document.documentElement.clientWidth;
     document.documentElement.style.overflow = 'hidden';
     document.documentElement.style.paddingRight = scrollbar + 'px';
+    document.documentElement.classList.add('lightbox-open'); // hides the floating back-to-top button
     show(card);
     box.hidden = false;
     $('.lightbox-close').focus();
@@ -115,6 +116,7 @@
     img.removeAttribute('src');
     document.documentElement.style.overflow = '';
     document.documentElement.style.paddingRight = '';
+    document.documentElement.classList.remove('lightbox-open');
     if (opener) opener.focus();
   }
   function step(delta) {

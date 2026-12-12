@@ -1,12 +1,20 @@
-// DisDev Item Images: cards, item grid, filter and lightbox on top of Just the Docs (dark).
+// DisDev Item Images: cards, item grid, filter, lightbox and header tools on top of Just the Docs.
+// This file is compiled once per color scheme (dark = default, light = switch in the header), so every color
+// below comes from the scheme or from the two token sets just under. Text pairs meet WCAG AA in both.
 // Surfaces: radius 16 outside, 8 inside with an 8 px inset (16 = 8 + 8). One soft shadow for raised cards.
 
-$dd-surface: #23252f;
-$dd-surface-hover: #292c38;
-$dd-edge: rgba(255, 255, 255, 0.08);
-$dd-media: radial-gradient(circle at 50% 42%, #454b5e 0%, #2a2e3b 62%, #20232d 100%);
-$dd-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 18px rgba(0, 0, 0, 0.22);
-$dd-shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 32px rgba(0, 0, 0, 0.35);
+$dd-light: variable-exists(color-scheme) and $color-scheme == light;
+$dd-surface: if($dd-light, #ffffff, #23252f);
+$dd-surface-hover: if($dd-light, #f6f6fa, #292c38);
+$dd-edge: if($dd-light, rgba(0, 0, 0, 0.1), rgba(255, 255, 255, 0.08));
+$dd-edge-strong: if($dd-light, rgba(0, 0, 0, 0.22), $dd-edge-strong);
+$dd-strong: if($dd-light, #1f1e24, #ffffff);
+$dd-muted: if($dd-light, #5c5962, #e6e1e8);
+$dd-soft: if($dd-light, rgba(0, 0, 0, 0.05), rgba(255, 255, 255, 0.06));
+// Icon backdrop: a soft neutral gradient so transparent edges and drop shadows stay readable.
+$dd-media: if($dd-light, radial-gradient(circle at 50% 42%, #f4f5f9 0%, #e3e5ec 70%, #d9dce5 100%), radial-gradient(circle at 50% 42%, #454b5e 0%, #2a2e3b 62%, #20232d 100%));
+$dd-shadow: if($dd-light, (0 1px 2px rgba(0, 0, 0, 0.06), 0 4px 14px rgba(0, 0, 0, 0.06)), (0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 18px rgba(0, 0, 0, 0.22)));
+$dd-shadow-hover: if($dd-light, (0 2px 4px rgba(0, 0, 0, 0.08), 0 12px 28px rgba(0, 0, 0, 0.12)), (0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 32px rgba(0, 0, 0, 0.35)));
 
 // ---- Category cards (_includes/cards.html) ----------------------------------------------
 .dd-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: 16px; margin: 1.5rem 0 2rem; }
@@ -16,8 +24,8 @@ $dd-shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 32px rgba(0, 0, 0, 0.35);
 .dd-card-media img { width: 58%; height: 78%; object-fit: contain; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35)); }
 .dd-card-media--art img { width: 100%; height: 100%; object-fit: cover; filter: none; }
 .dd-card-body { display: flex; flex-direction: column; gap: 4px; padding: 10px 6px 6px; }
-.dd-card-title { font-weight: 600; font-size: 1rem; line-height: 1.3; color: #fff; }
-.dd-card-text { font-size: 0.8rem; line-height: 1.4; color: $grey-lt-300; }
+.dd-card-title { font-weight: 600; font-size: 1rem; line-height: 1.3; color: $dd-strong; }
+.dd-card-text { font-size: 0.8rem; line-height: 1.4; color: $dd-muted; }
 @media (hover: hover) {
   .dd-card:hover { transform: translateY(-2px); border-color: rgba($link-color, 0.6); background: $dd-surface-hover; box-shadow: $dd-shadow-hover; text-decoration: none; }
   .dd-card:hover .dd-card-title { color: $link-color; }
@@ -31,33 +39,33 @@ $dd-shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 32px rgba(0, 0, 0, 0.35);
 .item-media { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 1; padding: 0; border: 0; border-radius: 8px; background: $dd-media; cursor: zoom-in; -webkit-tap-highlight-color: transparent; }
 .item-media img { width: 80%; height: 80%; object-fit: contain; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35)); transition: transform 0.15s ease; }
 .item-media:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
-.main-content code.item-name, .item-name { display: block; overflow: hidden; margin: 2px 4px 0; padding: 0; border: 0; background: none; color: #fff; font-size: 0.8rem; line-height: 1.4; text-align: center; text-overflow: ellipsis; white-space: nowrap; }
+.main-content code.item-name, .item-name { display: block; overflow: hidden; margin: 2px 4px 0; padding: 0; border: 0; background: none; color: $dd-strong; font-size: 0.8rem; line-height: 1.4; text-align: center; text-overflow: ellipsis; white-space: nowrap; }
 .item-card .btn { margin: 0; min-height: 32px; padding: 0.3em 0.6em; font-size: 0.75rem; line-height: 1.4; text-align: center; box-shadow: none; }
 .item-download { display: flex; align-items: center; justify-content: center; margin-top: auto !important; }
 .item-secondary { display: grid; grid-template-columns: repeat(auto-fit, minmax(76px, 1fr)); gap: 6px; }
-.item-secondary .btn { display: flex; align-items: center; justify-content: center; border: 1px solid $dd-edge; background: transparent; color: $grey-lt-100; white-space: nowrap; }
+.item-secondary .btn { display: flex; align-items: center; justify-content: center; border: 1px solid $dd-edge; background: transparent; color: $body-text-color; white-space: nowrap; }
 @media (hover: hover) {
   .item-card:hover { border-color: rgba($link-color, 0.55); background: $dd-surface-hover; box-shadow: $dd-shadow-hover; }
   .item-card:hover .item-media img { transform: scale(1.04); }
-  .item-secondary .btn:hover { border-color: rgba($link-color, 0.6); color: #fff; }
+  .item-secondary .btn:hover { border-color: rgba($link-color, 0.6); color: $dd-strong; }
 }
 
 // ---- Live filter and category chips -----------------------------------------------------
 .item-filter { display: flex; flex-direction: column; gap: 12px; margin: 1rem 0 1.25rem; }
-.item-search { width: 100%; max-width: 420px; min-height: 40px; padding: 0.5em 0.9em; border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 10px; background: $dd-surface; color: #fff; font-size: 0.95rem; }
-.item-search::placeholder { color: $grey-lt-300; }
+.item-search { width: 100%; max-width: 420px; min-height: 40px; padding: 0.5em 0.9em; border: 1px solid $dd-edge-strong; border-radius: 10px; background: $dd-surface; color: $dd-strong; font-size: 0.95rem; }
+.item-search::placeholder { color: $dd-muted; }
 .item-search:focus-visible { outline: 2px solid $link-color; outline-offset: 1px; }
 .item-chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.item-chip { min-height: 32px; padding: 0.25em 0.95em; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 999px; background: transparent; color: $grey-lt-100; font-size: 0.8rem; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.item-chip { min-height: 32px; padding: 0.25em 0.95em; border: 1px solid $dd-edge-strong; border-radius: 999px; background: transparent; color: $body-text-color; font-size: 0.8rem; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .item-chip[aria-pressed="true"] { border-color: $link-color; background: $link-color; color: #fff; }
 .item-chip:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
 @media (hover: hover) { .item-chip:hover { border-color: $link-color; } }
-.item-empty { color: $grey-lt-300; }
+.item-empty { color: $dd-muted; }
 
 // ---- Lightbox: centered, darkened backdrop, fade only, the page behind does not move ----
-.lightbox { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(5, 6, 10, 0.8); animation: lightbox-fade 0.12s ease-out; }
+.lightbox { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 16px; background: if($dd-light, rgba(20, 22, 30, 0.6), rgba(5, 6, 10, 0.8)); animation: lightbox-fade 0.12s ease-out; }
 .lightbox[hidden] { display: none; }
-.lightbox-dialog { position: relative; display: flex; flex-direction: column; width: min(680px, 100%); max-height: calc(100dvh - 32px); overflow: auto; overscroll-behavior: contain; padding: 8px; border: 1px solid $dd-edge; border-radius: 20px; background: $dd-surface; box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55); }
+.lightbox-dialog { position: relative; display: flex; flex-direction: column; width: min(680px, 100%); max-height: calc(100dvh - 32px); overflow: auto; overscroll-behavior: contain; padding: 8px; border: 1px solid $dd-edge; border-radius: 20px; background: $dd-surface; box-shadow: 0 24px 64px rgba(0, 0, 0, if($dd-light, 0.3, 0.55)); }
 .lightbox-stage { position: relative; display: flex; align-items: center; justify-content: center; aspect-ratio: 1; max-height: 60dvh; border-radius: 12px; background: radial-gradient(circle at 50% 45%, #9aa0ab 0%, #7d828e 70%, #727782 100%); }
 .lightbox-img { width: 84%; height: 84%; object-fit: contain; filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.28)); }
 .lightbox-close, .lightbox-nav { display: flex; align-items: center; justify-content: center; border: 0; background: rgba(15, 17, 24, 0.55); color: #fff; cursor: pointer; -webkit-tap-highlight-color: transparent; }
@@ -68,20 +76,20 @@ $dd-shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 32px rgba(0, 0, 0, 0.35);
 .lightbox-close:focus-visible, .lightbox-nav:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 @media (hover: hover) { .lightbox-close:hover, .lightbox-nav:hover { background: rgba(15, 17, 24, 0.8); } }
 .lightbox-info { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 14px 8px 10px; }
-.main-content .lightbox-name, .lightbox-name { padding: 0; border: 0; background: none; color: #fff; font-size: 1rem; overflow-wrap: anywhere; text-align: center; }
+.main-content .lightbox-name, .lightbox-name { padding: 0; border: 0; background: none; color: $dd-strong; font-size: 1rem; overflow-wrap: anywhere; text-align: center; }
 .lightbox-actions, .lightbox-snippets { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; }
 .lightbox-actions .btn, .lightbox-snippets .btn { display: inline-flex; align-items: center; justify-content: center; margin: 0; min-height: 36px; padding: 0 0.9em; line-height: 1; font-size: 0.8rem; box-shadow: none; }
-.lightbox-actions .btn:not(.btn-primary), .lightbox-snippets .btn { border: 1px solid $dd-edge; background: transparent; color: $grey-lt-100; }
+.lightbox-actions .btn:not(.btn-primary), .lightbox-snippets .btn { border: 1px solid $dd-edge; background: transparent; color: $body-text-color; }
 .lightbox-snippets { padding-top: 12px; border-top: 1px solid $dd-edge; width: 100%; }
-.lightbox-snippets span { width: 100%; font-size: 0.75rem; color: $grey-lt-300; text-align: center; }
+.lightbox-snippets span { width: 100%; font-size: 0.75rem; color: $dd-muted; text-align: center; }
 @keyframes lightbox-fade { from { opacity: 0; } to { opacity: 1; } }
 
 // ---- Logo, language menu, breadcrumb, banner ----------------------------------------------
 .site-title { display: flex; align-items: center; gap: 10px; }
 .site-logo-img { flex: none; width: 32px; height: 32px; }
 .site-title-text { font-size: 1.05rem; font-weight: 600; line-height: 1.2; }
-.lang-menu { position: relative; align-self: center; margin-right: 1rem; }
-.lang-menu summary { display: flex; align-items: center; gap: 6px; min-height: 32px; padding: 0.2em 0.8em; border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 999px; color: $link-color; font-size: 0.8rem; white-space: nowrap; cursor: pointer; list-style: none; }
+.lang-menu { position: relative; align-self: center; }
+.lang-menu summary { display: flex; align-items: center; gap: 6px; min-height: 32px; padding: 0.2em 0.8em; border: 1px solid $dd-edge-strong; border-radius: 999px; color: $link-color; font-size: 0.8rem; white-space: nowrap; cursor: pointer; list-style: none; }
 .lang-menu summary::-webkit-details-marker { display: none; }
 .lang-menu summary::after { content: ""; width: 6px; height: 6px; margin-left: 2px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); }
 .lang-menu summary:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
@@ -89,15 +97,50 @@ $dd-shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 32px rgba(0, 0, 0, 0.35);
 .lang-menu-list li { margin: 0; padding: 0; }
 .lang-menu-list li::before { content: none; }
 .lang-menu-list a { display: block; padding: 6px 10px; border-radius: 6px; color: $body-text-color; font-size: 0.85rem; text-decoration: none; }
-.lang-menu-list a[aria-current] { background: rgba($link-color, 0.18); color: #fff; font-weight: 600; }
-@media (hover: hover) { .lang-menu-list a:hover { background: rgba(255, 255, 255, 0.06); color: #fff; } }
-.lang-menu--inline { display: none; }
-.crumbs { margin-bottom: 1rem; font-size: 0.8rem; color: $grey-lt-300; }
+.lang-menu-list a[aria-current] { background: rgba($link-color, 0.14); color: $dd-strong; font-weight: 600; }
+@media (hover: hover) { .lang-menu-list a:hover { background: $dd-soft; color: $dd-strong; } }
+.inline-tools { display: none; }
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin-bottom: 1rem; font-size: 0.8rem; color: $dd-muted; }
+.crumbs a, .crumbs span { display: inline-flex; align-items: center; gap: 5px; }
+.crumbs .dd-icon { width: 14px; height: 14px; }
+
+// ---- Icons (assets/icons/sprite.svg: Lucide, ISC; Simple Icons, CC0) ----------------------
+.dd-icon { flex: none; width: 16px; height: 16px; vertical-align: -0.15em; }
+.dd-card-title { display: flex; align-items: center; gap: 8px; }
+.dd-card-title .dd-icon { width: 18px; height: 18px; color: $link-color; }
+.btn .dd-icon { margin-right: 6px; }
+// Sidebar: room for the icon is reserved in CSS, so adding it (assets/js/site.js) moves nothing.
+.site-nav .nav-list .nav-list-item > .nav-list-link { position: relative; padding-left: 2.6rem; }
+.site-nav .nav-list .nav-list .nav-list-item > .nav-list-link { padding-left: 2.6rem; }
+.site-nav .nav-list-link > .dd-icon { position: absolute; left: 1.1rem; top: 50%; width: 16px; height: 16px; margin-top: -8px; opacity: 0.85; }
+.breadcrumb-nav-list-item a .dd-icon { width: 14px; height: 14px; margin-right: 5px; }
+
+// ---- Header tools: theme switch, language menu, GitHub and Discord -----------------------
+.head-tools { display: flex; align-items: center; gap: 8px; margin-left: auto; padding-right: 1rem; }
+.theme-toggle { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 34px; height: 34px; padding: 0; border: 1px solid $dd-edge-strong; border-radius: 50%; background: transparent; color: $link-color; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.theme-toggle:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+.theme-icon-moon, .theme-light .theme-icon-sun { display: none; }
+.theme-light .theme-icon-moon { display: block; }
+.head-link { display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 0 8px; border-radius: 8px; color: $link-color; font-size: 0.8rem; text-decoration: none; white-space: nowrap; }
+.head-link:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+@media (hover: hover) {
+  .theme-toggle:hover { border-color: $link-color; }
+  .head-link:hover { background: $dd-soft; text-decoration: none; }
+}
+
+// ---- Footer and the floating back-to-top button ------------------------------------------
+.foot-links { display: flex; flex-wrap: wrap; gap: 16px; }
+.foot-links a { display: inline-flex; align-items: center; gap: 6px; }
+.to-top { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 50; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 1px solid $dd-edge-strong; border-radius: 50%; background: $dd-surface; box-shadow: $dd-shadow-hover; color: $link-color; cursor: pointer; animation: lightbox-fade 0.15s ease-out; -webkit-tap-highlight-color: transparent; }
+.to-top[hidden], .lightbox-open .to-top { display: none; }
+.to-top .dd-icon { width: 20px; height: 20px; }
+.to-top:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+@media (hover: hover) { .to-top:hover { border-color: $link-color; background: $dd-surface-hover; } }
 .home-banner { display: block; width: 100%; height: auto; margin-bottom: 1rem; border-radius: 16px; }
 
 // ---- Small screens: two columns, visible language switch --------------------------------
 @media (max-width: 49.99rem) {
-  .lang-menu--inline { display: block; width: fit-content; margin: 0 0 0.75rem auto; z-index: 5; }
+  .inline-tools { position: relative; z-index: 5; display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin: 0 0 0.75rem; }
   .dd-cards, .item-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .dd-card-title { font-size: 0.9rem; }
   .dd-card-text { font-size: 0.75rem; }
@@ -109,5 +152,5 @@ $dd-shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 32px rgba(0, 0, 0, 0.35);
   .dd-card, .item-card, .item-media img { transition: none; }
   .dd-card:hover { transform: none; }
   .item-card:hover .item-media img { transform: none; }
-  .lightbox { animation: none; }
+  .lightbox, .to-top { animation: none; }
 }

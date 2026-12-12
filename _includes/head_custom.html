@@ -1,5 +1,16 @@
-<script>document.documentElement.lang = "{{ page.lang | default: site.lang }}";</script>
+<script>
+  // Page language and saved theme, applied before the first paint (no flash). Dark is the default.
+  document.documentElement.lang = "{{ page.lang | default: site.lang }}";
+  try {
+    if (localStorage.getItem("dd-theme") === "light") {
+      document.documentElement.classList.add("theme-light");
+      var css = document.querySelector('link[rel="stylesheet"][href*="just-the-docs-default"]');
+      if (css) css.href = css.href.replace(/just-the-docs-[a-z]+\.css/, "just-the-docs-light.css");
+    }
+  } catch (e) {}
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/logo-32.png' | relative_url }}">
 <link rel="icon" type="image/png" sizes="64x64" href="{{ '/assets/images/logo-64.png' | relative_url }}">
 <link rel="apple-touch-icon" href="{{ '/assets/images/logo-180.png' | relative_url }}">
+<script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/items.js' | relative_url }}" defer></script>
