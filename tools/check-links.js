@@ -4,20 +4,35 @@
 // - every relative README link points to an existing file and every website link to a page.
 const fs = require('fs');
 const path = require('path');
-const { ROOT, RAW, SITE, LANGS } = require('./lib/catalog');
+const { ROOT, SITE, LANGS, RELEASE } = require('./lib/catalog');
 const { prefix } = require('./lib/html');
+
+// Repository documents, not website pages.
+const REPO_DOCS = ['README.md', 'CHANGELOG.md', 'CONTRIBUTING.md', 'CODE_OF_CONDUCT.md', 'PULL_REQUEST_TEMPLATE.md'];
 
 function markdownPages(dir, found = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (e.name.startsWith('.') || ['_site', 'tools', 'node_modules', 'images'].includes(e.name)) continue;
+    if (e.name.startsWith('.') || ['_site', 'tools', 'node_modules', 'images', 'dist'].includes(e.name)) continue;
     const p = path.join(dir, e.name);
     if (e.isDirectory()) markdownPages(p, found);
-    else if (e.name.endsWith('.md') && e.name !== 'README.md') found.push(p);
+    else if (e.name.endsWith('.md') && !REPO_DOCS.includes(e.name)) found.push(p);
   }
   return found;
 }
 
+// Files tools/release.js attaches to a release: every icon, every full-size picture as <item>_full.png, two zips.
+function releaseAssets() {
+  const names = new Set(['disdev-item-images-icons.zip', 'disdev-item-images-sources.zip']);
+  const walk = (dir, full) => fs.readdirSync(dir, { withFileTypes: true }).forEach((e) => {
+    if (e.isDirectory()) walk(path.join(dir, e.name), full || e.name === 'sources');
+    else if (e.name.endsWith('.png')) names.add(full ? e.name.replace(/\.png$/, '_full.png') : e.name);
+  });
+  walk(path.join(ROOT, 'images'), false);
+  return names;
+}
+
 function checkLinks() {
+  const releaseFiles = releaseAssets();
   const pages = markdownPages(ROOT);
   const permalinks = new Set(pages.map((p) => (fs.readFileSync(p, 'utf8').match(/^permalink:\s*(\S+)/m) || [])[1]).filter(Boolean));
   let errors = 0;
@@ -26,7 +41,7 @@ function checkLinks() {
   const fileExists = (rel) => fs.existsSync(path.join(ROOT, rel.split('#')[0]));
   const check = (where, target) => {
     links++;
-    if (target.startsWith(RAW)) { if (!fileExists(target.slice(RAW.length))) fail(where, `missing file ${target}`); }
+    if (target.startsWith(RELEASE)) { if (!releaseFiles.has(target.slice(RELEASE.length))) fail(where, `not a release asset ${target}`); }
     else if (/^\/(images|assets)\//.test(target)) { if (!fileExists(target.slice(1))) fail(where, `missing file ${target}`); }
     else if (!permalinks.has(target)) fail(where, `unknown page ${target}`);
   };
@@ -37,7 +52,7 @@ function checkLinks() {
     if (!/^title:/m.test(s)) fail(where, 'no title');
     for (const [, t] of s.matchAll(/\{\{ '([^']+)' \| relative_url \}\}/g)) check(where, t);
     for (const [, t] of s.matchAll(/^\s*(?:url|image):\s*(\S+)/gm)) check(where, t);
-    for (const [, t] of s.matchAll(/data-full="([^"]+)"/g)) check(where, t);
+    for (const [, t] of s.matchAll(/(?:data-full|href)="(https:\/\/github\.com\/[^"]+\/releases\/latest\/download\/[^"]+)"/g)) check(where, t);
     const key = (s.match(/^path_key: "(.*)"/m) || [])[1];
     if (key !== undefined) for (const l of LANGS) check(where, prefix(l.code) + key);
   }
@@ -45,6 +60,7 @@ function checkLinks() {
   const readme = fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8');
   for (const [, t] of readme.matchAll(/(?:\]\(|src=")([^)"\s#]+)/g)) {
     if (t.startsWith(SITE)) check('README.md', '/' + t.slice(SITE.length));
+    else if (t.startsWith(RELEASE)) check('README.md', t);
     else if (!/^https?:/.test(t)) { links++; if (!fileExists(t)) fail('README.md', `missing ${t}`); }
   }
 

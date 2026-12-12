@@ -4,7 +4,6 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const REPO = 'https://github.com/Skyrise-Off/disdev-item-images';
-const RAW = 'https://raw.githubusercontent.com/Skyrise-Off/disdev-item-images/main/';
 const SITE = 'https://skyrise-off.github.io/disdev-item-images/';
 const DISCORD = 'https://discord.gg/DrSNm7w7tP';
 const PATREON = 'https://www.patreon.com/disdevoff';
@@ -12,7 +11,15 @@ const PATREON = 'https://www.patreon.com/disdevoff';
 // Public repository stats (README header and website home): [label, badge image, link].
 const BADGE = 'style=flat-square&labelColor=23252f&color=7c3aed';
 const GH = 'Skyrise-Off/disdev-item-images';
+// Release assets (made by tools/release.js); "latest" always points to the newest release.
+const ZIP_ICONS = `${REPO}/releases/latest/download/disdev-item-images-icons.zip`;
+const ZIP_SOURCES = `${REPO}/releases/latest/download/disdev-item-images-sources.zip`;
+// Every 256 px icon is also a release asset, so GitHub counts its downloads (assets/js/items.js shows the count).
+const RELEASE = `${REPO}/releases/latest/download/`;
+const assetUrl = (file) => RELEASE + file;
 const STATS = [
+  ['Release', `https://img.shields.io/github/v/release/${GH}?${BADGE}`, `${REPO}/releases/latest`],
+  ['Downloads', `https://img.shields.io/github/downloads/${GH}/total?${BADGE}`, `${REPO}/releases`],
   ['Stars', `https://img.shields.io/github/stars/${GH}?${BADGE}`, `${REPO}/stargazers`],
   ['Forks', `https://img.shields.io/github/forks/${GH}?${BADGE}`, `${REPO}/forks`],
   ['Watchers', `https://img.shields.io/github/watchers/${GH}?${BADGE}`, `${REPO}/watchers`],
@@ -20,7 +27,8 @@ const STATS = [
   ['Commit activity', `https://img.shields.io/github/commit-activity/m/${GH}?${BADGE}`, `${REPO}/graphs/commit-activity`],
   ['Repository size', `https://img.shields.io/github/repo-size/${GH}?${BADGE}`, REPO],
   ['Contributors', `https://img.shields.io/github/contributors/${GH}?${BADGE}`, `${REPO}/graphs/contributors`],
-  ['Visitors', `https://hits.sh/github.com/${GH}.svg?style=flat-square&label=visitors&labelColor=%2323252f&color=%237c3aed`, REPO],
+  // README only: on GitHub the badge goes through GitHub's image proxy, so visitors' addresses are not sent to hits.sh.
+  ['Visitors', `https://hits.sh/github.com/${GH}.svg?style=flat-square&label=visitors&labelColor=%2323252f&color=%237c3aed`, REPO, 'readme'],
 ];
 
 // Category tree. The slug is the folder under images/, the page address and the icon id in assets/icons/sprite.svg.
@@ -61,10 +69,9 @@ function cardIcon(cat, parent) {
   return `${dir}/${cat.icon ? cat.icon + '.png' : pngs(dir)[0]}`;
 }
 
-/** Full-size picture of an icon, served from GitHub (sources are not part of the website build). */
+/** Full-size picture of an icon: a release asset named <item>_full.png (sources are not part of the website build). */
 function sourceUrl(dir, file) {
-  const rel = `images/${dir}/sources/${file}`;
-  return fs.existsSync(path.join(ROOT, rel)) ? RAW + rel : null;
+  return fs.existsSync(path.join(ROOT, 'images', dir, 'sources', file)) ? assetUrl(file.replace(/\.png$/, '_full.png')) : null;
 }
 
 // Artwork slots (assets/art/README.md). Missing files fall back to item icons.
@@ -76,4 +83,4 @@ function art(base) {
   return null;
 }
 
-module.exports = { ROOT, REPO, RAW, SITE, DISCORD, PATREON, STATS, CATEGORIES, LANGS, T, name, text, dirOf, pngs, leaves, count, total, cardIcon, sourceUrl, art };
+module.exports = { ROOT, REPO, SITE, DISCORD, PATREON, STATS, ZIP_ICONS, ZIP_SOURCES, RELEASE, assetUrl, CATEGORIES, LANGS, T, name, text, dirOf, pngs, leaves, count, total, cardIcon, sourceUrl, art };

@@ -1,6 +1,6 @@
 {%- assign current = site.data.languages | where: "code", page.lang | first -%}
 {%- unless current -%}{%- assign current = site.data.languages | first -%}{%- endunless -%}
 {%- assign sprite = '/assets/icons/sprite.svg' | relative_url -%}
-<p class="foot-links"><a href="https://discord.gg/DrSNm7w7tP"><svg class="dd-icon" aria-hidden="true"><use href="{{ sprite }}#i-discord"></use></svg>Discord</a><a href="https://github.com/Skyrise-Off/disdev-item-images"><svg class="dd-icon" aria-hidden="true"><use href="{{ sprite }}#i-github"></use></svg>GitHub</a></p>
+<p class="foot-links"><a href="https://discord.gg/DrSNm7w7tP"><svg class="dd-icon dd-mark" aria-hidden="true"><use href="{{ sprite }}#i-discord"></use></svg>Discord</a><a href="https://github.com/Skyrise-Off/disdev-item-images"><svg class="dd-icon dd-mark" aria-hidden="true"><use href="{{ sprite }}#i-github"></use></svg>GitHub</a></p>
 <p>{{ current.footer }}</p>
 <button type="button" class="to-top" aria-label="{{ current.back_to_top }}" title="{{ current.back_to_top }}" hidden><svg class="dd-icon" aria-hidden="true"><use href="{{ sprite }}#i-arrow-up"></use></svg></button>

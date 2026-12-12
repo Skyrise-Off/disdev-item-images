@@ -21,7 +21,11 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - tools/
+  - dist/
   - README.md
+  - CHANGELOG.md
+  - CONTRIBUTING.md
+  - CODE_OF_CONDUCT.md
   - LICENSE
   - .github/
   - assets/art/README.md

@@ -1,7 +1,7 @@
 // Website pages: one folder per language under languages/<code>/, same addresses in every language.
 const fs = require('fs');
 const path = require('path');
-const { ROOT, DISCORD, STATS, CATEGORIES, LANGS, T, name, text, dirOf, pngs, leaves, total, art } = require('./catalog');
+const { ROOT, DISCORD, STATS, ZIP_ICONS, CATEGORIES, LANGS, T, name, text, dirOf, pngs, leaves, total, art } = require('./catalog');
 const { prefix, url, yaml, rel, icon, frontMatter, cardsYaml, itemCard, filterBar, grid, breadcrumb } = require('./html');
 
 const OUT = path.join(ROOT, 'languages');
@@ -32,13 +32,13 @@ function languagePages(lang) {
 ${t.tagline}.
 {: .fs-6 .fw-300 }
 
-<p class="repo-stats">${STATS.map(([label, img, link]) => `<a href="${link}" target="_blank" rel="noopener"><img src="${img.replace(/&/g, '&amp;')}" alt="${label}" height="20" loading="lazy"></a>`).join('')}</p>
+<p class="repo-stats">${STATS.filter((s) => s[3] !== 'readme').map(([label, img, link]) => `<a href="${link}" target="_blank" rel="noopener"><img src="${img.replace(/&/g, '&amp;')}" alt="${label}" height="20" loading="lazy"></a>`).join('')}</p>
 
 ${fill(t.intro)}
 
 ${fill(t.how)}
 
-<a class="btn btn-primary mb-4" href="${rel(url(lang, 'all'))}">${icon('all')}${t.all}</a>
+<p class="home-actions"><a class="btn btn-primary" href="${rel(url(lang, 'all'))}">${icon('all')}${t.all}</a><a class="btn" href="${ZIP_ICONS}">${icon('download')}${t.downloadAll}</a></p>
 
 {% include cards.html items=page.cards %}
 `);

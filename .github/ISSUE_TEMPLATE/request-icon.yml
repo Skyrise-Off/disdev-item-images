@@ -1,0 +1,26 @@
+name: Request an icon
+description: Ask for an item icon that is missing.
+labels: [icon request]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Item name
+      description: The item name used by your inventory (snake_case). It becomes the file name.
+      placeholder: gold_bar
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: ['Keys', 'Drugs', 'Packaging', 'Tools', 'Electronics', 'Money and valuables', 'Ammo and forensics', 'Something new']
+    validations:
+      required: true
+  - type: textarea
+    id: look
+    attributes:
+      label: What should it look like?
+      description: A short description, or a link to a reference picture you are allowed to share.
+    validations:
+      required: true

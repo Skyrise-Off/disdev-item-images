@@ -5,6 +5,7 @@
 module.exports = [
   {
     code: 'en', name: 'English',
+    downloadAll: 'Download all (zip)', downloads: 'downloads',
     home: 'Home', all: 'All items', download: 'Download PNG', full: 'Full size', copy: 'Copy name', copied: 'Copied!', items: 'items',
     search: 'Filter by name…', allChip: 'All', noResult: 'No item matches this name.', language: 'Language', backToTop: 'Back to top', theme: 'Switch between dark and light theme',
     close: 'Close', prev: 'Previous item', next: 'Next item', copyFor: 'Copy item for',
@@ -35,6 +36,7 @@ module.exports = [
   },
   {
     code: 'fr', name: 'Français',
+    downloadAll: 'Tout télécharger (zip)', downloads: 'téléchargements',
     home: 'Accueil', all: 'Tous les objets', download: 'Télécharger PNG', full: 'Grand format', copy: 'Copier le nom', copied: 'Copié !', items: 'objets',
     search: 'Filtrer par nom…', allChip: 'Tout', noResult: 'Aucun objet ne correspond à ce nom.', language: 'Langue', backToTop: 'Haut de page', theme: 'Basculer entre thème sombre et clair',
     close: 'Fermer', prev: 'Objet précédent', next: 'Objet suivant', copyFor: "Copier l'objet pour",
@@ -65,6 +67,7 @@ module.exports = [
   },
   {
     code: 'de', name: 'Deutsch',
+    downloadAll: 'Alle herunterladen (ZIP)', downloads: 'Downloads',
     home: 'Start', all: 'Alle Items', download: 'PNG herunterladen', full: 'Originalgröße', copy: 'Namen kopieren', copied: 'Kopiert!', items: 'Items',
     search: 'Nach Namen filtern…', allChip: 'Alle', noResult: 'Kein Item passt zu diesem Namen.', language: 'Sprache', backToTop: 'Nach oben', theme: 'Zwischen dunklem und hellem Design wechseln',
     close: 'Schließen', prev: 'Vorheriges Item', next: 'Nächstes Item', copyFor: 'Item kopieren für',
@@ -95,6 +98,7 @@ module.exports = [
   },
   {
     code: 'es', name: 'Español',
+    downloadAll: 'Descargar todo (zip)', downloads: 'descargas',
     home: 'Inicio', all: 'Todos los objetos', download: 'Descargar PNG', full: 'Tamaño completo', copy: 'Copiar nombre', copied: '¡Copiado!', items: 'objetos',
     search: 'Filtrar por nombre…', allChip: 'Todo', noResult: 'Ningún objeto coincide con este nombre.', language: 'Idioma', backToTop: 'Volver arriba', theme: 'Cambiar entre tema oscuro y claro',
     close: 'Cerrar', prev: 'Objeto anterior', next: 'Objeto siguiente', copyFor: 'Copiar objeto para',
@@ -125,6 +129,7 @@ module.exports = [
   },
   {
     code: 'pt-br', name: 'Português (Brasil)',
+    downloadAll: 'Baixar tudo (zip)', downloads: 'downloads',
     home: 'Início', all: 'Todos os itens', download: 'Baixar PNG', full: 'Tamanho original', copy: 'Copiar nome', copied: 'Copiado!', items: 'itens',
     search: 'Filtrar por nome…', allChip: 'Todos', noResult: 'Nenhum item corresponde a este nome.', language: 'Idioma', backToTop: 'Voltar ao topo', theme: 'Alternar entre tema escuro e claro',
     close: 'Fechar', prev: 'Item anterior', next: 'Próximo item', copyFor: 'Copiar item para',
@@ -155,6 +160,7 @@ module.exports = [
   },
   {
     code: 'nl', name: 'Nederlands',
+    downloadAll: 'Alles downloaden (zip)', downloads: 'downloads',
     home: 'Home', all: 'Alle items', download: 'PNG downloaden', full: 'Volledige grootte', copy: 'Naam kopiëren', copied: 'Gekopieerd!', items: 'items',
     search: 'Filteren op naam…', allChip: 'Alles', noResult: 'Geen item komt overeen met deze naam.', language: 'Taal', backToTop: 'Naar boven', theme: 'Wisselen tussen donker en licht thema',
     close: 'Sluiten', prev: 'Vorig item', next: 'Volgend item', copyFor: 'Item kopiëren voor',
@@ -185,6 +191,7 @@ module.exports = [
   },
   {
     code: 'pl', name: 'Polski',
+    downloadAll: 'Pobierz wszystko (zip)', downloads: 'pobrań',
     home: 'Strona główna', all: 'Wszystkie przedmioty', download: 'Pobierz PNG', full: 'Pełny rozmiar', copy: 'Kopiuj nazwę', copied: 'Skopiowano!', items: 'przedmiotów',
     search: 'Filtruj po nazwie…', allChip: 'Wszystko', noResult: 'Żaden przedmiot nie pasuje do tej nazwy.', language: 'Język', backToTop: 'Do góry', theme: 'Przełącz motyw ciemny lub jasny',
     close: 'Zamknij', prev: 'Poprzedni przedmiot', next: 'Następny przedmiot', copyFor: 'Kopiuj przedmiot dla',
@@ -215,6 +222,7 @@ module.exports = [
   },
   {
     code: 'tr', name: 'Türkçe',
+    downloadAll: 'Tümünü indir (zip)', downloads: 'indirme',
     home: 'Ana sayfa', all: 'Tüm eşyalar', download: 'PNG indir', full: 'Tam boyut', copy: 'Adı kopyala', copied: 'Kopyalandı!', items: 'eşya',
     search: 'Ada göre filtrele…', allChip: 'Tümü', noResult: 'Bu adla eşleşen eşya yok.', language: 'Dil', backToTop: 'Başa dön', theme: 'Koyu ve açık tema arasında geç',
     close: 'Kapat', prev: 'Önceki eşya', next: 'Sonraki eşya', copyFor: 'Eşyayı kopyala:',
@@ -245,6 +253,7 @@ module.exports = [
   },
   {
     code: 'it', name: 'Italiano',
+    downloadAll: 'Scarica tutto (zip)', downloads: 'download',
     home: 'Home', all: 'Tutti gli oggetti', download: 'Scarica PNG', full: 'Dimensione originale', copy: 'Copia nome', copied: 'Copiato!', items: 'oggetti',
     search: 'Filtra per nome…', allChip: 'Tutti', noResult: 'Nessun oggetto corrisponde a questo nome.', language: 'Lingua', backToTop: 'Torna su', theme: 'Passa dal tema scuro a quello chiaro',
     close: 'Chiudi', prev: 'Oggetto precedente', next: 'Oggetto successivo', copyFor: 'Copia oggetto per',
@@ -275,6 +284,7 @@ module.exports = [
   },
   {
     code: 'cs', name: 'Čeština',
+    downloadAll: 'Stáhnout vše (zip)', downloads: 'stažení',
     home: 'Domů', all: 'Všechny předměty', download: 'Stáhnout PNG', full: 'Plná velikost', copy: 'Kopírovat název', copied: 'Zkopírováno!', items: 'předmětů',
     search: 'Filtrovat podle názvu…', allChip: 'Vše', noResult: 'Tomuto názvu neodpovídá žádný předmět.', language: 'Jazyk', backToTop: 'Nahoru', theme: 'Přepnout tmavý a světlý motiv',
     close: 'Zavřít', prev: 'Předchozí předmět', next: 'Další předmět', copyFor: 'Kopírovat předmět pro',
@@ -305,6 +315,7 @@ module.exports = [
   },
   {
     code: 'sv', name: 'Svenska',
+    downloadAll: 'Ladda ner allt (zip)', downloads: 'nedladdningar',
     home: 'Hem', all: 'Alla föremål', download: 'Ladda ner PNG', full: 'Full storlek', copy: 'Kopiera namn', copied: 'Kopierat!', items: 'föremål',
     search: 'Filtrera på namn…', allChip: 'Alla', noResult: 'Inget föremål matchar det här namnet.', language: 'Språk', backToTop: 'Till toppen', theme: 'Växla mellan mörkt och ljust tema',
     close: 'Stäng', prev: 'Föregående föremål', next: 'Nästa föremål', copyFor: 'Kopiera föremål för',
@@ -335,6 +346,7 @@ module.exports = [
   },
   {
     code: 'da', name: 'Dansk',
+    downloadAll: 'Download alt (zip)', downloads: 'downloads',
     home: 'Forside', all: 'Alle genstande', download: 'Hent PNG', full: 'Fuld størrelse', copy: 'Kopiér navn', copied: 'Kopieret!', items: 'genstande',
     search: 'Filtrér efter navn…', allChip: 'Alle', noResult: 'Ingen genstand matcher dette navn.', language: 'Sprog', backToTop: 'Til toppen', theme: 'Skift mellem mørkt og lyst tema',
     close: 'Luk', prev: 'Forrige genstand', next: 'Næste genstand', copyFor: 'Kopiér genstand til',
@@ -365,6 +377,7 @@ module.exports = [
   },
   {
     code: 'ro', name: 'Română',
+    downloadAll: 'Descarcă tot (zip)', downloads: 'descărcări',
     home: 'Acasă', all: 'Toate obiectele', download: 'Descarcă PNG', full: 'Mărime completă', copy: 'Copiază numele', copied: 'Copiat!', items: 'obiecte',
     search: 'Filtrează după nume…', allChip: 'Toate', noResult: 'Niciun obiect nu se potrivește cu acest nume.', language: 'Limbă', backToTop: 'Sus', theme: 'Comută între tema întunecată și cea luminoasă',
     close: 'Închide', prev: 'Obiectul anterior', next: 'Obiectul următor', copyFor: 'Copiază obiectul pentru',
@@ -395,6 +408,7 @@ module.exports = [
   },
   {
     code: 'hu', name: 'Magyar',
+    downloadAll: 'Az összes letöltése (zip)', downloads: 'letöltés',
     home: 'Kezdőlap', all: 'Összes tárgy', download: 'PNG letöltése', full: 'Teljes méret', copy: 'Név másolása', copied: 'Másolva!', items: 'tárgy',
     search: 'Szűrés név szerint…', allChip: 'Mind', noResult: 'Egy tárgy sem felel meg ennek a névnek.', language: 'Nyelv', backToTop: 'Vissza a tetejére', theme: 'Váltás sötét és világos téma között',
     close: 'Bezárás', prev: 'Előző tárgy', next: 'Következő tárgy', copyFor: 'Tárgy másolása ehhez:',

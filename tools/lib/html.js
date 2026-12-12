@@ -1,5 +1,5 @@
 // Small HTML and front matter builders used by the pages.
-const { T, name, text, count, cardIcon, sourceUrl, art } = require('./catalog');
+const { T, name, text, count, cardIcon, sourceUrl, art, assetUrl } = require('./catalog');
 
 const prefix = (lang) => (lang === 'en' ? '/' : `/${lang}/`);
 const url = (lang, ...slugs) => prefix(lang) + slugs.map((s) => s + '/').join('');
@@ -34,10 +34,10 @@ function itemCard(lang, dir, file, cat) {
   const full = sourceUrl(dir, file);
   return `<div class="item-card" id="${item}" data-name="${item}" data-cat="${cat}" data-icon="${png}"${full ? ` data-full="${full}"` : ''}>` +
     `<button type="button" class="item-media" aria-label="${item}"><img src="${png}" alt="${item}" loading="lazy" decoding="async" width="256" height="256"></button>` +
-    `<code class="item-name" title="${item}">${item}</code>` +
-    `<a class="btn btn-primary item-download" href="${png}" download="${file}">${t.download}</a>` +
+    `<code class="item-name" title="${item}">${item}</code><span class="item-count" data-assets="${file}${full ? ` ${item}_full.png` : ''}" hidden></span>` +
+    `<a class="btn btn-primary item-download" href="${assetUrl(file)}" download="${file}">${t.download}</a>` +
     `<span class="item-secondary">` +
-    (full ? `<a class="btn item-full" href="${full}" target="_blank" rel="noopener">${t.full}</a>` : '') +
+    (full ? `<a class="btn item-full" href="${full}">${t.full}</a>` : '') +
     `<button type="button" class="btn item-copy" data-copy="${item}" data-done="${t.copied}">${t.copy}</button></span></div>`;
 }
 
@@ -54,7 +54,7 @@ function filterBar(lang, chips) {
 /** Item grid; carries the lightbox texts of the page language. */
 function grid(lang, cards) {
   const t = T[lang];
-  const js = { close: t.close, prev: t.prev, next: t.next, copy: t.copy, copied: t.copied, png: t.download, full: t.full, copyFor: t.copyFor };
+  const js = { close: t.close, prev: t.prev, next: t.next, copy: t.copy, copied: t.copied, png: t.download, full: t.full, copyFor: t.copyFor, downloads: t.downloads };
   return `<div class="item-grid" data-text='${JSON.stringify(js).replace(/'/g, '&#39;')}'>\n${cards.join('\n')}\n</div>\n` +
     `<p class="item-empty" hidden>${t.noResult}</p>\n`;
 }

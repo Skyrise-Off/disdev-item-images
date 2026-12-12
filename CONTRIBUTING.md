@@ -1,0 +1,34 @@
+# Contributing
+
+Thanks for helping. Small and focused changes are the easiest to accept.
+
+- **Missing icon:** [request an icon](https://github.com/Skyrise-Off/disdev-item-images/issues/new?template=request-icon.yml).
+- **Broken image or page:** [report a problem](https://github.com/Skyrise-Off/disdev-item-images/issues/new?template=report-problem.yml).
+- **Question:** open a ticket on our [Discord](https://discord.gg/DrSNm7w7tP).
+
+## Proposing an icon
+
+1. **Format:** PNG, 256 x 256 px, transparent background, the object centred with a little margin. No text, no watermark, no real brand.
+2. **Full size (optional):** the original picture, same file name, in the `sources/` folder next to the icon.
+3. **Name:** the file name is the item name, in `snake_case`, in English, without a script or studio prefix.
+   - Name what the item is: `weed_baggy`, `power_drill`, `casing_9mm`.
+   - Variants end with what changes: `tablet_yellow`, `watch_silver`.
+   - Keys: `car_key_<brand>`, `motorcycle_key_<brand>`, `boat_key_<brand>`, `aircraft_key_<brand>`; keys without a logo get a descriptive name (`car_key_flip_chrome`).
+4. **Category:** put it in the folder of what the item represents, never of the script that uses it:
+
+   | Folder | What goes there |
+   |---|---|
+   | `images/keys/<car, motorcycle, boat, aircraft, generic>/` | Vehicle keys and generic keys |
+   | `images/drugs/<weed, cocaine, meth, lab-supplies>/` | Drugs, from the seed to the baggy, and lab supplies |
+   | `images/packaging/` | Baggies, wrap, tarps, boxes |
+   | `images/tools/` | Tools |
+   | `images/electronics/` | Tablets, phones, hacking devices |
+   | `images/valuables/` | Cash, jewels, watches |
+   | `images/ammo-forensics/` | Casings, evidence |
+
+5. **Rights:** only send images you made or have the right to share under [CC BY 4.0](LICENSE).
+6. **Build:** run `node tools/build.js` (Node 18 or later). It rebuilds the website pages and the README, then checks every link. It must end with `0 problem(s)`.
+
+New icons are published in the next minor release (1.1.0, 1.2.0…), listed in the [changelog](CHANGELOG.md).
+
+Everyone taking part follows our [code of conduct](CODE_OF_CONDUCT.md).

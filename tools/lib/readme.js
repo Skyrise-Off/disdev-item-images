@@ -1,6 +1,6 @@
 // README.md of the repository, generated from the images and the English texts.
 const path = require('path');
-const { REPO, SITE, DISCORD, PATREON, STATS, LANGS, name, dirOf, pngs, leaves, total, art } = require('./catalog');
+const { REPO, SITE, DISCORD, PATREON, STATS, ZIP_ICONS, ZIP_SOURCES, LANGS, name, dirOf, pngs, leaves, total, art } = require('./catalog');
 
 function readme() {
   const n = total();
@@ -29,7 +29,7 @@ ${STATS.map(([label, img, link]) => `[![${label}](${img})](${link})`).join('\n')
 
 **Free item icons for FiveM inventories. Find, download, drop in.**
 
-[Browse the icons](${SITE}) · [Quick start](#quick-start) · [Gallery](#gallery) · [License](#license) · [Discord](${DISCORD}) · [Patreon](${PATREON})
+[Browse the icons](${SITE}) · [Download all](${ZIP_ICONS}) · [Quick start](#quick-start) · [Gallery](#gallery) · [License](#license) · [Discord](${DISCORD}) · [Patreon](${PATREON})
 
 </div>
 
@@ -54,7 +54,7 @@ ${n} item icons, free for every FiveM server. They work with **ox_inventory**, *
 4. Restart the inventory.
 
 > [!TIP]
-> Need everything? [Download the whole repository](${REPO}/archive/refs/heads/main.zip) (about 200 MB, full-size pictures included).
+> Need everything? Download [every icon in one zip](${ZIP_ICONS}) (about 11 MB) or [every full-size picture](${ZIP_SOURCES}) from the [latest release](${REPO}/releases/latest).
 
 ## Gallery
 
@@ -71,6 +71,7 @@ languages/<code>/                      website pages, one folder per language (g
 assets/                                website styles, scripts, icons and artwork
 tools/build.js                         builds the website pages and this README, then checks every link
 tools/i18n.js                          website texts in every language
+tools/release.js                       prepares the files of a GitHub release (dist/)
 \`\`\`
 
 Adding an icon: drop it in \`images/<category>/\` (and its full-size picture in \`sources/\`), then run:
@@ -88,6 +89,10 @@ Item images by DisDev (${DISCORD}), CC BY 4.0
 \`\`\`
 
 The vehicle brand logos on some keys are fictional brands from Grand Theft Auto V. They belong to Rockstar Games and are not covered by the CC BY 4.0 license.
+
+## Contributing
+
+New icons are welcome: read [CONTRIBUTING.md](CONTRIBUTING.md) (format, names, categories). Each release is listed in the [changelog](CHANGELOG.md). Everyone follows our [code of conduct](CODE_OF_CONDUCT.md).
 
 ## Help
 

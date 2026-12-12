@@ -1,4 +1,4 @@
-// Item pages: copy buttons, live filter, category chips and the lightbox.
+// Item pages: copy buttons, live filter, category chips, download counts and the lightbox.
 (() => {
   const grid = document.querySelector('.item-grid');
   if (!grid) return;
@@ -69,9 +69,10 @@
       </div>
       <div class="lightbox-info">
         <code id="lightbox-name" class="lightbox-name"></code>
+        <span class="item-count lightbox-count" hidden></span>
         <div class="lightbox-actions">
           <a class="btn btn-primary lightbox-png" download>${t.png}</a>
-          <a class="btn lightbox-full" target="_blank" rel="noopener">${t.full}</a>
+          <a class="btn lightbox-full">${t.full}</a>
           <button type="button" class="btn lightbox-copy">${t.copy}</button>
         </div>
         <div class="lightbox-snippets"><span>${t.copyFor}</span>
@@ -88,16 +89,14 @@
   function show(card) {
     current = card;
     const { name, icon, full } = card.dataset;
-    // Show the 256 px icon at once, then swap in the full-size picture once it has loaded.
+    // The preview is the 256 px icon (served by the website). The full-size picture is a download, counted by GitHub.
     img.src = icon;
     img.alt = name;
-    if (full) {
-      const big = new Image();
-      big.onload = () => { if (current === card) img.src = full; };
-      big.src = full;
-    }
     $('.lightbox-name').textContent = name;
-    $('.lightbox-png').href = icon;
+    $('.lightbox-png').href = card.querySelector('.item-download').href;
+    const count = card.querySelector('.item-count');
+    $('.lightbox-count').hidden = count.hidden;
+    $('.lightbox-count').textContent = count.textContent;
     $('.lightbox-full').hidden = !full;
     if (full) $('.lightbox-full').href = full;
   }
@@ -152,4 +151,39 @@
       else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
     }
   });
+
+  // ---- Download counts: GitHub counts every release asset; summed over all releases ----
+  // One API call per visitor and hour at most (cached in localStorage); nothing is shown if it fails.
+  const API = 'https://api.github.com/repos/Skyrise-Off/disdev-item-images/releases?per_page=100';
+  // Unauthenticated calls are limited to 60 per hour per IP address: when GitHub says no, wait for its reset time.
+  const KEY = 'dd-downloads';
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } };
+  const save = (value) => { try { localStorage.setItem(KEY, JSON.stringify(value)); } catch (e) { /* no storage */ } };
+  async function downloadCounts() {
+    const cached = load();
+    if (cached && Date.now() < cached.next) return cached.counts;
+    const response = await fetch(API, { headers: { Accept: 'application/vnd.github+json' } });
+    if (!response.ok) {
+      const reset = Number(response.headers.get('x-ratelimit-reset')) * 1000;
+      save({ counts: cached ? cached.counts : null, next: Math.max(reset || 0, Date.now() + 3600e3) });
+      return cached ? cached.counts : null;
+    }
+    const counts = {};
+    for (const release of await response.json()) for (const asset of release.assets) counts[asset.name] = (counts[asset.name] || 0) + asset.download_count;
+    save({ counts, next: Date.now() + 3600e3 });
+    return counts;
+  }
+  const number = new Intl.NumberFormat(document.documentElement.lang || 'en');
+  downloadCounts().then((counts) => {
+    if (!counts) return;
+    grid.querySelectorAll('.item-count').forEach((el) => {
+      // Icon and full-size picture together.
+      const found = el.dataset.assets.split(' ').filter((a) => a in counts);
+      if (!found.length) return;
+      const n = found.reduce((sum, a) => sum + counts[a], 0);
+      el.textContent = `↓ ${number.format(n)}`;
+      el.title = `${number.format(n)} ${t.downloads}`;
+      el.hidden = false;
+    });
+  }).catch(() => {});
 })();

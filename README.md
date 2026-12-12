@@ -10,6 +10,8 @@
 [![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
 [![Patreon](https://img.shields.io/badge/Patreon-support-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
 
+[![Release](https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/releases)
 [![Stars](https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/stargazers)
 [![Forks](https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/forks)
 [![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/watchers)
@@ -21,7 +23,7 @@
 
 **Free item icons for FiveM inventories. Find, download, drop in.**
 
-[Browse the icons](https://skyrise-off.github.io/disdev-item-images/) · [Quick start](#quick-start) · [Gallery](#gallery) · [License](#license) · [Discord](https://discord.gg/DrSNm7w7tP) · [Patreon](https://www.patreon.com/disdevoff)
+[Browse the icons](https://skyrise-off.github.io/disdev-item-images/) · [Download all](https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip) · [Quick start](#quick-start) · [Gallery](#gallery) · [License](#license) · [Discord](https://discord.gg/DrSNm7w7tP) · [Patreon](https://www.patreon.com/disdevoff)
 
 </div>
 
@@ -46,7 +48,7 @@
 4. Restart the inventory.
 
 > [!TIP]
-> Need everything? [Download the whole repository](https://github.com/Skyrise-Off/disdev-item-images/archive/refs/heads/main.zip) (about 200 MB, full-size pictures included).
+> Need everything? Download [every icon in one zip](https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip) (about 11 MB) or [every full-size picture](https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-sources.zip) from the [latest release](https://github.com/Skyrise-Off/disdev-item-images/releases/latest).
 
 ## Gallery
 
@@ -76,6 +78,7 @@ languages/<code>/                      website pages, one folder per language (g
 assets/                                website styles, scripts, icons and artwork
 tools/build.js                         builds the website pages and this README, then checks every link
 tools/i18n.js                          website texts in every language
+tools/release.js                       prepares the files of a GitHub release (dist/)
 ```
 
 Adding an icon: drop it in `images/<category>/` (and its full-size picture in `sources/`), then run:
@@ -93,6 +96,10 @@ Item images by DisDev (https://discord.gg/DrSNm7w7tP), CC BY 4.0
 ```
 
 The vehicle brand logos on some keys are fictional brands from Grand Theft Auto V. They belong to Rockstar Games and are not covered by the CC BY 4.0 license.
+
+## Contributing
+
+New icons are welcome: read [CONTRIBUTING.md](CONTRIBUTING.md) (format, names, categories). Each release is listed in the [changelog](CHANGELOG.md). Everyone follows our [code of conduct](CODE_OF_CONDUCT.md).
 
 ## Help
 
