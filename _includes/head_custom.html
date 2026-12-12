@@ -5,7 +5,7 @@
     if (localStorage.getItem("dd-theme") === "light") {
       document.documentElement.classList.add("theme-light");
       var css = document.querySelector('link[rel="stylesheet"][href*="just-the-docs-default"]');
-      if (css) css.href = css.href.replace(/just-the-docs-[a-z]+\.css/, "just-the-docs-light.css");
+      if (css) css.href = css.href.replace(/just-the-docs-[a-z]+\.css/, "just-the-docs-dd-light.css");
     }
   } catch (e) {}
 </script>

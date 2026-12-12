@@ -11,7 +11,7 @@
   toggles.forEach((t) => t.addEventListener('click', () => {
     const light = !root.classList.contains('theme-light');
     root.classList.toggle('theme-light', light);
-    window.jtd.setTheme(light ? 'light' : 'dark');
+    window.jtd.setTheme(light ? 'dd-light' : 'dd-dark');
     try { localStorage.setItem('dd-theme', light ? 'light' : 'dark'); } catch (e) { /* private mode */ }
     sync();
   }));
