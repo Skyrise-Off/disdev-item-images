@@ -1,12 +1,12 @@
 {%- comment -%}
 Card grid used for the navigation pages.
 Usage: {% include cards.html items=page.cards %}
-Each item: title, url (site path), image (site path of an item icon), text.
+Each item: title, url (site path), image (site path), fit ("art" for a category illustration, item icon otherwise), text.
 {%- endcomment -%}
 <div class="dd-cards">
 {%- for item in include.items -%}
 <a class="dd-card" href="{{ item.url | relative_url }}">
-<span class="dd-card-media"><img src="{{ item.image | relative_url }}" alt="" loading="lazy"></span>
+<span class="dd-card-media{% if item.fit == 'art' %} dd-card-media--art{% endif %}"><img src="{{ item.image | relative_url }}" alt="" loading="lazy"></span>
 <span class="dd-card-body"><span class="dd-card-title">{{ item.title }}</span>
 {%- if item.text -%}<span class="dd-card-text">{{ item.text }}</span>{%- endif -%}
 </span>

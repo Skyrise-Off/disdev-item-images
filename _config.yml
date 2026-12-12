@@ -26,3 +26,4 @@ exclude:
   - tools/
   - README.md
   - LICENSE
+  - assets/art/README.md

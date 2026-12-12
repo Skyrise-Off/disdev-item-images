@@ -34,3 +34,7 @@
   .item-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .item-card { padding: 8px; }
 }
+
+// Artwork (assets/art/): category illustrations fill the card, banner on the home page
+.dd-card-media--art img { width: 100%; height: 100%; object-fit: cover; }
+.home-banner { display: block; width: 100%; height: auto; margin-bottom: 1rem; border-radius: 12px; }

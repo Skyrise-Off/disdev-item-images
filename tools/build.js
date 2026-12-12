@@ -71,6 +71,12 @@ const T = {
   },
 };
 
+// Artwork slots: drop the files in assets/art/ and run the build again. Missing files fall back to item icons.
+// banner.png: 1920 x 640 (3:1). categories/<slug>.png: 1280 x 800 (16:10), one per top category.
+const ART = 'assets/art';
+const art = (rel) => (fs.existsSync(path.join(root, ART, rel)) ? `${ART}/${rel}` : null);
+const categoryArt = (cat) => art(`categories/${cat.slug}.png`);
+
 const pngs = (dir) => {
   const full = path.join(root, 'images', dir);
   return fs.existsSync(full) ? fs.readdirSync(full).filter((f) => f.endsWith('.png')).sort() : [];
@@ -84,7 +90,7 @@ function cardsYaml(lang, items, parentSlugs) {
   return items.map((c) => [
     `  - title: ${yaml(c[lang])}`,
     `    url: ${url(lang, ...parentSlugs, c.slug)}`,
-    `    image: /images/${iconOf(c)}`,
+    categoryArt(c) ? `    image: /${categoryArt(c)}\n    fit: art` : `    image: /images/${iconOf(c)}`,
     `    text: ${yaml(`${c[lang === 'fr' ? 'textFr' : 'textEn']} · ${count(c)} ${T[lang].items}`)}`,
   ].join('\n')).join('\n');
 }
@@ -152,7 +158,7 @@ function pages(lang) {
     permalink: url(lang),
     ...common([]),
     cards: '\n' + cardsYaml(lang, CATEGORIES, []),
-  }) + `
+  }) + `${art('banner.png') ? `\n![DisDev Item Images]({{ '/${art('banner.png')}' | relative_url }}){: .home-banner }\n` : ''}
 # DisDev Item Images
 {: .fs-9 }
 
@@ -202,9 +208,10 @@ function readme() {
   });
   const hero = ['vehicules/cles/voitures/vehicle_key_pegassi.png', 'drogues/weed/ddg_weed_bag.png', 'braquages/disdev_jewel_diamond.png', 'outils-gangs/ddg_hack_key.png', 'tablettes/disdev_tablet_lemon.png', 'balistique/disdev_casing_9mm.png', 'drogues/coke/ddg_coke_brick.png', 'braquages/disdev_jewel_watch.png']
     .map((f) => `<img src="images/${f}" width="84" alt="${path.basename(f, '.png')}">`).join('');
+  const top = art('banner.png') ? `<img src="${art('banner.png')}" alt="DisDev Item Images: free item icons for FiveM inventories" width="100%">` : hero;
   return `<div align="center">
 
-${hero}
+${top}
 
 # DisDev Item Images
 
