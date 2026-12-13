@@ -21,9 +21,15 @@ Thanks for helping. Small and focused changes are the easiest to accept.
    | `images/keys/<car, motorcycle, boat, aircraft, generic>/` | Vehicle keys and generic keys |
    | `images/drugs/<weed, cocaine, meth, lab-supplies>/` | Drugs, from the seed to the baggy, and lab supplies |
    | `images/packaging/` | Baggies, wrap, tarps, boxes |
-   | `images/tools/` | Tools |
-   | `images/electronics/` | Tablets, phones, hacking devices |
-   | `images/valuables/` | Cash, jewels, watches |
+   | `images/tools/` | Tools, repair kits, jerry cans |
+   | `images/electronics/` | Phones, radios, tablets, hacking devices |
+   | `images/valuables/` | Cash, gold, jewels, watches |
+   | `images/food-drink/` | Food and drinks |
+   | `images/medical/` | Bandages, medkits, medicine |
+   | `images/documents/` | ID cards, licenses, wallets |
+   | `images/fishing-mining/` | Fishing and mining gear and what they bring in |
+   | `images/restraints/` | Handcuffs, zip ties, rope |
+   | `images/tobacco/` | Cigarettes, lighters |
    | `images/ammo-forensics/` | Casings, evidence |
 
 5. **Rights:** only send images you made or have the right to share under [CC BY 4.0](LICENSE).

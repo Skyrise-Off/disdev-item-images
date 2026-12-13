@@ -29,19 +29,49 @@ cards:
     url: /pl/tools/
     image: /assets/art/categories/tools.webp
     fit: art
-    text: "Wiertarka i zestaw wytrychów · 2 przedmiotów"
+    text: "Wiertarka, zestaw wytrychów, zestaw naprawczy i kanister · 4 przedmiotów"
   - title: "Elektronika"
     icon: electronics
     url: /pl/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Tablety i urządzenia hakerskie · 10 przedmiotów"
+    text: "Telefony, radia, tablety i urządzenia hakerskie · 12 przedmiotów"
   - title: "Pieniądze i kosztowności"
     icon: valuables
     url: /pl/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Torba na gotówkę, diament, biżuteria i zegarek · 5 przedmiotów"
+    text: "Gotówka, sztabka złota, torba na gotówkę, diament, biżuteria i zegarek · 7 przedmiotów"
+  - title: "Jedzenie i napoje"
+    icon: food-drink
+    url: /pl/food-drink/
+    image: /images/food-drink/burger.png
+    text: "Burger, kanapka, pączek, woda, napój gazowany i kawa · 6 przedmiotów"
+  - title: "Medyczne"
+    icon: medical
+    url: /pl/medical/
+    image: /images/medical/medikit.png
+    text: "Bandaż, apteczka i środki przeciwbólowe · 3 przedmiotów"
+  - title: "Dokumenty"
+    icon: documents
+    url: /pl/documents/
+    image: /images/documents/id_card.png
+    text: "Dowód osobisty, prawo jazdy i portfel · 3 przedmiotów"
+  - title: "Wędkarstwo i górnictwo"
+    icon: fishing-mining
+    url: /pl/fishing-mining/
+    image: /images/fishing-mining/fishingrod.png
+    text: "Wędka, ryba, kilof i kamień · 4 przedmiotów"
+  - title: "Krępowanie"
+    icon: restraints
+    url: /pl/restraints/
+    image: /images/restraints/handcuffs.png
+    text: "Kajdanki, opaski zaciskowe i lina · 3 przedmiotów"
+  - title: "Tytoń"
+    icon: tobacco
+    url: /pl/tobacco/
+    image: /images/tobacco/cigarette_pack.png
+    text: "Paczka papierosów i zapalniczka · 2 przedmiotów"
   - title: "Amunicja i kryminalistyka"
     icon: ammo-forensics
     url: /pl/ammo-forensics/
@@ -62,7 +92,7 @@ Darmowe ikony przedmiotów do ekwipunków FiveM.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**155** ikon do **ox_inventory**, **qb-inventory** i każdego ekwipunku FiveM. PNG 256 × 256, przezroczyste tło, nazwa pliku = nazwa przedmiotu. Za darmo na licencji CC BY 4.0.
+**182** ikon do **ox_inventory**, **qb-inventory** i każdego ekwipunku FiveM. PNG 256 × 256, przezroczyste tło, nazwa pliku = nazwa przedmiotu. Za darmo na licencji CC BY 4.0.
 
 Wybierz kategorię lub [przeglądaj wszystkie przedmioty]({{ '/pl/all/' | relative_url }}). Kliknij ikonę, aby ją powiększyć, pobrać lub skopiować definicję przedmiotu dla ox_inventory, QBCore lub ESX.
 

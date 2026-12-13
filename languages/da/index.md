@@ -29,19 +29,49 @@ cards:
     url: /da/tools/
     image: /assets/art/categories/tools.webp
     fit: art
-    text: "Boremaskine og dirkesæt · 2 genstande"
+    text: "Boremaskine, dirkesæt, reparationssæt og benzindunk · 4 genstande"
   - title: "Elektronik"
     icon: electronics
     url: /da/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Tablets og hackingenheder · 10 genstande"
+    text: "Telefoner, radioer, tablets og hackingenheder · 12 genstande"
   - title: "Penge og værdigenstande"
     icon: valuables
     url: /da/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Pengetaske, diamant, smykker og ur · 5 genstande"
+    text: "Kontanter, guldbarre, pengetaske, diamant, smykker og ur · 7 genstande"
+  - title: "Mad og drikke"
+    icon: food-drink
+    url: /da/food-drink/
+    image: /images/food-drink/burger.png
+    text: "Burger, sandwich, donut, vand, sodavand og kaffe · 6 genstande"
+  - title: "Medicinsk"
+    icon: medical
+    url: /da/medical/
+    image: /images/medical/medikit.png
+    text: "Bandage, førstehjælpskasse og smertestillende · 3 genstande"
+  - title: "Dokumenter"
+    icon: documents
+    url: /da/documents/
+    image: /images/documents/id_card.png
+    text: "ID-kort, kørekort og pung · 3 genstande"
+  - title: "Fiskeri og minedrift"
+    icon: fishing-mining
+    url: /da/fishing-mining/
+    image: /images/fishing-mining/fishingrod.png
+    text: "Fiskestang, fisk, hakke og sten · 4 genstande"
+  - title: "Fastholdelse"
+    icon: restraints
+    url: /da/restraints/
+    image: /images/restraints/handcuffs.png
+    text: "Håndjern, strips og reb · 3 genstande"
+  - title: "Tobak"
+    icon: tobacco
+    url: /da/tobacco/
+    image: /images/tobacco/cigarette_pack.png
+    text: "Cigaretpakke og lighter · 2 genstande"
   - title: "Ammunition og kriminalteknik"
     icon: ammo-forensics
     url: /da/ammo-forensics/
@@ -62,7 +92,7 @@ Gratis genstandsikoner til FiveM-inventarer.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**155** ikoner til **ox_inventory**, **qb-inventory** og alle FiveM-inventarer. PNG 256 × 256, gennemsigtig baggrund, filnavn = genstandens navn. Gratis under CC BY 4.0.
+**182** ikoner til **ox_inventory**, **qb-inventory** og alle FiveM-inventarer. PNG 256 × 256, gennemsigtig baggrund, filnavn = genstandens navn. Gratis under CC BY 4.0.
 
 Vælg en kategori eller [se alle genstande]({{ '/da/all/' | relative_url }}). Klik på et ikon for at se det stort, hente det eller kopiere genstandens definition til ox_inventory, QBCore eller ESX.
 

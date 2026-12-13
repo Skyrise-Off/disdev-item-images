@@ -6,8 +6,20 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-13
+
 ### Added
 
+- 27 everyday icons useful to most servers, each with its full-size picture. Names follow the default item lists of ox_inventory, ESX and QBCore where one exists, so most icons work without renaming.
+- Six new categories: food and drink (6), medical (3), documents (3), fishing and mining (4), restraints (3), tobacco (2).
+- Food and drink: `burger`, `sandwich`, `donut`, `water`, `soda`, `coffee`.
+- Medical: `bandage`, `medikit`, `painkillers`.
+- Documents: `id_card`, `driver_license`, `wallet`.
+- Fishing and mining: `fishingrod`, `fish`, `pickaxe`, `stone`.
+- Restraints: `handcuffs`, `zipties`, `rope`.
+- Tobacco: `cigarette_pack`, `lighter`.
+- Tools: `repairkit`, `jerry_can`. Electronics: `phone`, `radio`. Money and valuables: `money` (the cash item of ox_inventory), `goldbar`.
+- Other common names, for a quick rename: `water_bottle` (QBCore) for `water`, `sprunk` (ox_inventory) or `kurkakola` (QBCore) for `soda`, `firstaid` (QBCore) for `medikit`, `identification` (ox_inventory) for `id_card`, `fixkit` (ox_inventory) for `repairkit`.
 - External links of the website open in a new tab (`rel="noopener noreferrer"`), the header links to GitHub, Discord and Patreon included.
 - Patreon button in the website header, next to Discord, and in the footer. Header and footer links now come from the constants of `tools/lib/catalog.js` (`_data/links.yml`).
 
@@ -22,5 +34,6 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 - Website in 14 languages: live filter, categories, large preview, downloads and item definitions for ox_inventory, QBCore and ESX, dark and light themes.
 - Release downloads: every icon in one zip, every full-size picture in another.
 
-[Unreleased]: https://github.com/Skyrise-Off/disdev-item-images/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/disdev-item-images/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/Skyrise-Off/disdev-item-images/releases/tag/v1.0.0

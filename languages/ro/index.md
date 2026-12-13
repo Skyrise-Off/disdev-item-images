@@ -29,19 +29,49 @@ cards:
     url: /ro/tools/
     image: /assets/art/categories/tools.webp
     fit: art
-    text: "Bormașină și set de șperacle · 2 obiecte"
+    text: "Bormașină, set de șperacle, trusă de reparații și canistră · 4 obiecte"
   - title: "Electronice"
     icon: electronics
     url: /ro/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Tablete și dispozitive de hacking · 10 obiecte"
+    text: "Telefoane, stații radio, tablete și dispozitive de hacking · 12 obiecte"
   - title: "Bani și obiecte de valoare"
     icon: valuables
     url: /ro/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Geantă de bani, diamant, bijuterii și ceas · 5 obiecte"
+    text: "Numerar, lingou de aur, geantă de bani, diamant, bijuterii și ceas · 7 obiecte"
+  - title: "Mâncare și băutură"
+    icon: food-drink
+    url: /ro/food-drink/
+    image: /images/food-drink/burger.png
+    text: "Burger, sandviș, gogoașă, apă, suc și cafea · 6 obiecte"
+  - title: "Medical"
+    icon: medical
+    url: /ro/medical/
+    image: /images/medical/medikit.png
+    text: "Bandaj, trusă medicală și analgezice · 3 obiecte"
+  - title: "Documente"
+    icon: documents
+    url: /ro/documents/
+    image: /images/documents/id_card.png
+    text: "Carte de identitate, permis de conducere și portofel · 3 obiecte"
+  - title: "Pescuit și minerit"
+    icon: fishing-mining
+    url: /ro/fishing-mining/
+    image: /images/fishing-mining/fishingrod.png
+    text: "Undiță, pește, târnăcop și piatră · 4 obiecte"
+  - title: "Imobilizare"
+    icon: restraints
+    url: /ro/restraints/
+    image: /images/restraints/handcuffs.png
+    text: "Cătușe, coliere de plastic și frânghie · 3 obiecte"
+  - title: "Tutun"
+    icon: tobacco
+    url: /ro/tobacco/
+    image: /images/tobacco/cigarette_pack.png
+    text: "Pachet de țigări și brichetă · 2 obiecte"
   - title: "Muniție și criminalistică"
     icon: ammo-forensics
     url: /ro/ammo-forensics/
@@ -62,7 +92,7 @@ Iconițe gratuite de obiecte pentru inventarele FiveM.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**155** iconițe pentru **ox_inventory**, **qb-inventory** și orice inventar FiveM. PNG 256 × 256, fundal transparent, numele fișierului = numele obiectului. Gratuite sub licența CC BY 4.0.
+**182** iconițe pentru **ox_inventory**, **qb-inventory** și orice inventar FiveM. PNG 256 × 256, fundal transparent, numele fișierului = numele obiectului. Gratuite sub licența CC BY 4.0.
 
 Alege o categorie sau [vezi toate obiectele]({{ '/ro/all/' | relative_url }}). Apasă pe o iconiță pentru a o vedea mare, a o descărca sau a copia definiția obiectului pentru ox_inventory, QBCore sau ESX.
 

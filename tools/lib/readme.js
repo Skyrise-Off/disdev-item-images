@@ -40,7 +40,7 @@ ${n} item icons, free for every FiveM server. They work with **ox_inventory**, *
 - **Ready for the inventory.** 256 × 256 PNG, transparent background, one file per item.
 - **Familiar names.** \`weed_baggy.png\`, \`coke_brick.png\`, \`power_drill.png\`, \`car_key_pegassi.png\`: the file name is the item name.
 - **Full size included.** Most icons come with their original picture in a \`sources/\` folder, to crop or edit.
-- **Sorted by what they are.** Keys, drugs, packaging, tools, electronics, valuables, ammo and forensics.
+- **Sorted by what they are.** Keys, drugs, packaging, tools, electronics, valuables, food and drink, medical, documents, fishing and mining, restraints, tobacco, ammo and forensics.
 - **A website to find them fast.** Live filter, categories, large preview, one-click download, and item definitions ready to paste for ox_inventory, QBCore and ESX: [${SITE.replace('https://', '')}](${SITE})
 - **Free for paid servers too.** CC BY 4.0: credit DisDev and you are done.
 
@@ -54,7 +54,7 @@ ${n} item icons, free for every FiveM server. They work with **ox_inventory**, *
 4. Restart the inventory.
 
 > [!TIP]
-> Need everything? Download [every icon in one zip](${ZIP_ICONS}) (about 11 MB) or [every full-size picture](${ZIP_SOURCES}) from the [latest release](${REPO}/releases/latest).
+> Need everything? Download [every icon in one zip](${ZIP_ICONS}) (about 12 MB) or [every full-size picture](${ZIP_SOURCES}) from the [latest release](${REPO}/releases/latest).
 
 ## Gallery
 

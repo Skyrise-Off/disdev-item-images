@@ -29,19 +29,49 @@ cards:
     url: /hu/tools/
     image: /assets/art/categories/tools.webp
     fit: art
-    text: "Akkus fúró és zárnyitó készlet · 2 tárgy"
+    text: "Akkus fúró, zárnyitó készlet, javítókészlet és benzineskanna · 4 tárgy"
   - title: "Elektronika"
     icon: electronics
     url: /hu/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Tabletek és hackereszközök · 10 tárgy"
+    text: "Telefonok, rádiók, tabletek és hackereszközök · 12 tárgy"
   - title: "Pénz és értéktárgyak"
     icon: valuables
     url: /hu/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Pénzes táska, gyémánt, ékszerek és óra · 5 tárgy"
+    text: "Készpénz, aranyrúd, pénzes táska, gyémánt, ékszerek és óra · 7 tárgy"
+  - title: "Étel és ital"
+    icon: food-drink
+    url: /hu/food-drink/
+    image: /images/food-drink/burger.png
+    text: "Hamburger, szendvics, fánk, víz, üdítő és kávé · 6 tárgy"
+  - title: "Egészségügy"
+    icon: medical
+    url: /hu/medical/
+    image: /images/medical/medikit.png
+    text: "Kötszer, elsősegélydoboz és fájdalomcsillapító · 3 tárgy"
+  - title: "Iratok"
+    icon: documents
+    url: /hu/documents/
+    image: /images/documents/id_card.png
+    text: "Személyi igazolvány, jogosítvány és pénztárca · 3 tárgy"
+  - title: "Horgászat és bányászat"
+    icon: fishing-mining
+    url: /hu/fishing-mining/
+    image: /images/fishing-mining/fishingrod.png
+    text: "Horgászbot, hal, csákány és kő · 4 tárgy"
+  - title: "Bilincsek"
+    icon: restraints
+    url: /hu/restraints/
+    image: /images/restraints/handcuffs.png
+    text: "Bilincs, gyorskötöző és kötél · 3 tárgy"
+  - title: "Dohány"
+    icon: tobacco
+    url: /hu/tobacco/
+    image: /images/tobacco/cigarette_pack.png
+    text: "Cigarettásdoboz és öngyújtó · 2 tárgy"
   - title: "Lőszer és bűnügyi labor"
     icon: ammo-forensics
     url: /hu/ammo-forensics/
@@ -62,7 +92,7 @@ Ingyenes tárgyikonok FiveM-inventárokhoz.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**155** ikon az **ox_inventory**, a **qb-inventory** és bármely FiveM-inventár számára. PNG 256 × 256, átlátszó háttér, fájlnév = tárgynév. Ingyenes, CC BY 4.0 licenc alatt.
+**182** ikon az **ox_inventory**, a **qb-inventory** és bármely FiveM-inventár számára. PNG 256 × 256, átlátszó háttér, fájlnév = tárgynév. Ingyenes, CC BY 4.0 licenc alatt.
 
 Válassz kategóriát, vagy [nézd meg az összes tárgyat]({{ '/hu/all/' | relative_url }}). Kattints egy ikonra a nagyításhoz, letöltéshez vagy a tárgydefiníció másolásához (ox_inventory, QBCore, ESX).
 

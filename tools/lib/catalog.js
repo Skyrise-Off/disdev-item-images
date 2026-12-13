@@ -40,6 +40,12 @@ const CATEGORIES = [
   { slug: 'tools', icon: 'power_drill' },
   { slug: 'electronics', icon: 'tablet_yellow' },
   { slug: 'valuables', icon: 'diamond' },
+  { slug: 'food-drink', icon: 'burger' },
+  { slug: 'medical', icon: 'medikit' },
+  { slug: 'documents', icon: 'id_card' },
+  { slug: 'fishing-mining', icon: 'fishingrod' },
+  { slug: 'restraints', icon: 'handcuffs' },
+  { slug: 'tobacco', icon: 'cigarette_pack' },
   { slug: 'ammo-forensics', icon: 'casing_9mm' },
 ];
 
