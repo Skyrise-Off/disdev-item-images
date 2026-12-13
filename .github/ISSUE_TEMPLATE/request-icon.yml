@@ -14,7 +14,7 @@ body:
     id: category
     attributes:
       label: Category
-      options: ['Keys', 'Drugs', 'Packaging', 'Tools', 'Electronics', 'Money and valuables', 'Food and drink', 'Medical', 'Documents', 'Fishing and mining', 'Restraints', 'Tobacco', 'Ammo and forensics', 'Something new']
+      options: ['Keys', 'Drugs', 'Packaging', 'Tools', 'Electronics', 'Money and valuables', 'Food and drink', 'Medical', 'Documents', 'Fishing and mining', 'Restraints', 'Tobacco', 'Ammo and forensics', 'GTA brands', 'Something new']
     validations:
       required: true
   - type: textarea

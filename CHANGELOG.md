@@ -6,6 +6,23 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-13
+
+### Changed
+
+- **New license: CC0 1.0 Universal (public domain).** The images, the website and the tools of this repository move from CC BY 4.0 to CC0 1.0: use, edit and share them, in free or paid servers and scripts, with no credit required (a credit is still welcome). Icons downloaded from earlier releases may also be used under CC0.
+- Trademark notice in the README, the website footer (14 languages) and the release notes: CC0 covers only our own work; the fictional GTA V brand names and logos on some icons belong to Rockstar Games and Take-Two Interactive, are not covered by CC0, and using them is the user's responsibility.
+- CONTRIBUTING and the pull request template: contributors agree to release their images under CC0 1.0.
+
+### Added
+
+- New category **GTA brands** (27 icons, each with its full-size picture): items of the fictional brands of GTA V with their logos.
+- Fast food (8): `burgershot_burger`, `burgershot_fries`, `burgershot_drink`, `cluckinbell_bucket`, `up_n_atom_burger`, `pizza_this_pizza`, `taco_bomb_taco`, `bean_machine_coffee`.
+- Drinks (9): `ecola`, `sprunk` (the default soda item of ox_inventory), `raine_water`, `junk_energy`, `pisswasser`, `logger_beer`, `cherenkov_vodka`, `richards_whiskey`, `bleuterd_champagne`.
+- Snacks (4): `meteorite_bar`, `egochaser`, `ps_qs_candy`, `phat_chips`.
+- Cigarettes (2): `redwood_cigarettes`, `debonaire_cigarettes`.
+- Goods (4): `crowex_watch`, `ifruit_phone`, `fleeca_card`, `maze_bank_card`.
+
 ## [1.1.0] - 2026-12-13
 
 ### Added
@@ -34,6 +51,7 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 - Website in 14 languages: live filter, categories, large preview, downloads and item definitions for ox_inventory, QBCore and ESX, dark and light themes.
 - Release downloads: every icon in one zip, every full-size picture in another.
 
-[Unreleased]: https://github.com/Skyrise-Off/disdev-item-images/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/disdev-item-images/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/Skyrise-Off/disdev-item-images/releases/tag/v1.0.0

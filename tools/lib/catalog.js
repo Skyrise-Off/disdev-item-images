@@ -47,6 +47,8 @@ const CATEGORIES = [
   { slug: 'restraints', icon: 'handcuffs' },
   { slug: 'tobacco', icon: 'cigarette_pack' },
   { slug: 'ammo-forensics', icon: 'casing_9mm' },
+  // Fictional GTA V brands: the brand names and logos belong to Rockstar Games (trademark notice in README.md).
+  { slug: 'brands', icon: 'brand-food/burgershot_burger', children: ['brand-food', 'brand-drinks', 'brand-snacks', 'brand-tobacco', 'brand-goods'].map((slug) => ({ slug })) },
 ];
 
 const LANGS = require('../i18n');

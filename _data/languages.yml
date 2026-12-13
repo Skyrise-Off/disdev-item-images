@@ -5,95 +5,95 @@
   language: "Language"
   back_to_top: "Back to top"
   theme: "Switch between dark and light theme"
-  footer: "Images by <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC BY 4.0. Generated with AI (ChatGPT) and edited by DisDev. GTA brand logos belong to Rockstar Games. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive."
+  footer: "Images by <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC0 1.0 (public domain), credit welcome but not required. Generated with AI (ChatGPT) and edited by DisDev. GTA brand names and logos belong to Rockstar Games and Take-Two Interactive and are not covered by CC0; using them is your responsibility. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive."
 - code: fr
   name: "Français"
   prefix: /fr/
   language: "Langue"
   back_to_top: "Haut de page"
   theme: "Basculer entre thème sombre et clair"
-  footer: "Images par <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, licence CC BY 4.0. Générées avec l'IA (ChatGPT) et retouchées par DisDev. Les logos des marques GTA appartiennent à Rockstar Games. Non affilié à Rockstar Games ni à Take-Two Interactive."
+  footer: "Images par <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC0 1.0 (domaine public), crédit apprécié mais pas obligatoire. Générées avec l'IA (ChatGPT) et retouchées par DisDev. Les noms et logos des marques GTA appartiennent à Rockstar Games et Take-Two Interactive et ne sont pas couverts par CC0 ; leur utilisation est sous votre responsabilité. Non affilié à Rockstar Games ni à Take-Two Interactive."
 - code: de
   name: "Deutsch"
   prefix: /de/
   language: "Sprache"
   back_to_top: "Nach oben"
   theme: "Zwischen dunklem und hellem Design wechseln"
-  footer: "Bilder von <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC BY 4.0. Mit KI (ChatGPT) erstellt und von DisDev bearbeitet. GTA-Markenlogos gehören Rockstar Games. Nicht mit Rockstar Games oder Take-Two Interactive verbunden oder von ihnen unterstützt."
+  footer: "Bilder von <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC0 1.0 (gemeinfrei), Namensnennung willkommen, aber nicht nötig. Mit KI (ChatGPT) erstellt und von DisDev bearbeitet. GTA-Markennamen und -logos gehören Rockstar Games und Take-Two Interactive und fallen nicht unter CC0; die Nutzung erfolgt auf eigene Verantwortung. Nicht mit Rockstar Games oder Take-Two Interactive verbunden oder von ihnen unterstützt."
 - code: es
   name: "Español"
   prefix: /es/
   language: "Idioma"
   back_to_top: "Volver arriba"
   theme: "Cambiar entre tema oscuro y claro"
-  footer: "Imágenes de <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC BY 4.0. Generadas con IA (ChatGPT) y editadas por DisDev. Los logos de marcas de GTA pertenecen a Rockstar Games. Sin afiliación ni respaldo de Rockstar Games o Take-Two Interactive."
+  footer: "Imágenes de <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC0 1.0 (dominio público), se agradece el crédito pero no es obligatorio. Generadas con IA (ChatGPT) y editadas por DisDev. Los nombres y logos de marcas de GTA pertenecen a Rockstar Games y Take-Two Interactive y no están cubiertos por CC0; su uso es tu responsabilidad. Sin afiliación ni respaldo de Rockstar Games o Take-Two Interactive."
 - code: pt-br
   name: "Português (Brasil)"
   prefix: /pt-br/
   language: "Idioma"
   back_to_top: "Voltar ao topo"
   theme: "Alternar entre tema escuro e claro"
-  footer: "Imagens por <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC BY 4.0. Geradas com IA (ChatGPT) e editadas pela DisDev. Os logos de marcas do GTA pertencem à Rockstar Games. Sem afiliação ou endosso da Rockstar Games ou da Take-Two Interactive."
+  footer: "Imagens por <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC0 1.0 (domínio público), crédito bem-vindo, mas não obrigatório. Geradas com IA (ChatGPT) e editadas pela DisDev. Os nomes e logos de marcas do GTA pertencem à Rockstar Games e à Take-Two Interactive e não são cobertos pela CC0; o uso é de sua responsabilidade. Sem afiliação ou endosso da Rockstar Games ou da Take-Two Interactive."
 - code: nl
   name: "Nederlands"
   prefix: /nl/
   language: "Taal"
   back_to_top: "Naar boven"
   theme: "Wisselen tussen donker en licht thema"
-  footer: "Afbeeldingen door <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC BY 4.0. Gemaakt met AI (ChatGPT) en bewerkt door DisDev. GTA-merklogo’s zijn eigendom van Rockstar Games. Niet verbonden met of goedgekeurd door Rockstar Games of Take-Two Interactive."
+  footer: "Afbeeldingen door <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC0 1.0 (publiek domein), naamsvermelding gewaardeerd maar niet verplicht. Gemaakt met AI (ChatGPT) en bewerkt door DisDev. GTA-merknamen en -logo’s zijn eigendom van Rockstar Games en Take-Two Interactive en vallen niet onder CC0; gebruik is je eigen verantwoordelijkheid. Niet verbonden met of goedgekeurd door Rockstar Games of Take-Two Interactive."
 - code: pl
   name: "Polski"
   prefix: /pl/
   language: "Język"
   back_to_top: "Do góry"
   theme: "Przełącz motyw ciemny lub jasny"
-  footer: "Obrazy: <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC BY 4.0. Wygenerowane przez AI (ChatGPT) i edytowane przez DisDev. Logo marek GTA należą do Rockstar Games. Brak powiązań z Rockstar Games i Take-Two Interactive ani ich poparcia."
+  footer: "Obrazy: <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC0 1.0 (domena publiczna), podanie autora mile widziane, ale nieobowiązkowe. Wygenerowane przez AI (ChatGPT) i edytowane przez DisDev. Nazwy i logo marek GTA należą do Rockstar Games i Take-Two Interactive i nie są objęte CC0; używasz ich na własną odpowiedzialność. Brak powiązań z Rockstar Games i Take-Two Interactive ani ich poparcia."
 - code: tr
   name: "Türkçe"
   prefix: /tr/
   language: "Dil"
   back_to_top: "Başa dön"
   theme: "Koyu ve açık tema arasında geç"
-  footer: "Görseller: <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC BY 4.0. Yapay zekâ (ChatGPT) ile üretildi ve DisDev tarafından düzenlendi. GTA marka logoları Rockstar Games’e aittir. Rockstar Games veya Take-Two Interactive ile bağlantılı değildir ve onlar tarafından desteklenmez."
+  footer: "Görseller: <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC0 1.0 (kamu malı), atıf memnuniyetle karşılanır ama zorunlu değildir. Yapay zekâ (ChatGPT) ile üretildi ve DisDev tarafından düzenlendi. GTA marka adları ve logoları Rockstar Games ve Take-Two Interactive’e aittir ve CC0 kapsamında değildir; kullanım sorumluluğu size aittir. Rockstar Games veya Take-Two Interactive ile bağlantılı değildir ve onlar tarafından desteklenmez."
 - code: it
   name: "Italiano"
   prefix: /it/
   language: "Lingua"
   back_to_top: "Torna su"
   theme: "Passa dal tema scuro a quello chiaro"
-  footer: "Immagini di <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC BY 4.0. Generate con l’IA (ChatGPT) e modificate da DisDev. I loghi dei marchi GTA appartengono a Rockstar Games. Non affiliato né approvato da Rockstar Games o Take-Two Interactive."
+  footer: "Immagini di <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC0 1.0 (pubblico dominio), attribuzione gradita ma non obbligatoria. Generate con l’IA (ChatGPT) e modificate da DisDev. I nomi e i loghi dei marchi GTA appartengono a Rockstar Games e Take-Two Interactive e non sono coperti da CC0; il loro uso è sotto la tua responsabilità. Non affiliato né approvato da Rockstar Games o Take-Two Interactive."
 - code: cs
   name: "Čeština"
   prefix: /cs/
   language: "Jazyk"
   back_to_top: "Nahoru"
   theme: "Přepnout tmavý a světlý motiv"
-  footer: "Obrázky od <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC BY 4.0. Vytvořeno pomocí AI (ChatGPT) a upraveno studiem DisDev. Loga značek GTA patří společnosti Rockstar Games. Bez vazby na Rockstar Games ani Take-Two Interactive a bez jejich podpory."
+  footer: "Obrázky od <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC0 1.0 (volné dílo), uvedení autora vítáno, ale není povinné. Vytvořeno pomocí AI (ChatGPT) a upraveno studiem DisDev. Názvy a loga značek GTA patří společnostem Rockstar Games a Take-Two Interactive a nevztahuje se na ně CC0; jejich použití je na vaši odpovědnost. Bez vazby na Rockstar Games ani Take-Two Interactive a bez jejich podpory."
 - code: sv
   name: "Svenska"
   prefix: /sv/
   language: "Språk"
   back_to_top: "Till toppen"
   theme: "Växla mellan mörkt och ljust tema"
-  footer: "Bilder av <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC BY 4.0. Skapade med AI (ChatGPT) och redigerade av DisDev. GTA:s varumärkeslogotyper tillhör Rockstar Games. Inte anslutet till eller godkänt av Rockstar Games eller Take-Two Interactive."
+  footer: "Bilder av <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC0 1.0 (allmän egendom), namngivning uppskattas men krävs inte. Skapade med AI (ChatGPT) och redigerade av DisDev. GTA:s varumärkesnamn och logotyper tillhör Rockstar Games och Take-Two Interactive och omfattas inte av CC0; användningen sker på eget ansvar. Inte anslutet till eller godkänt av Rockstar Games eller Take-Two Interactive."
 - code: da
   name: "Dansk"
   prefix: /da/
   language: "Sprog"
   back_to_top: "Til toppen"
   theme: "Skift mellem mørkt og lyst tema"
-  footer: "Billeder af <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC BY 4.0. Lavet med AI (ChatGPT) og redigeret af DisDev. GTA-mærkelogoer tilhører Rockstar Games. Ikke tilknyttet eller godkendt af Rockstar Games eller Take-Two Interactive."
+  footer: "Billeder af <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC0 1.0 (public domain), kreditering er velkommen, men ikke påkrævet. Lavet med AI (ChatGPT) og redigeret af DisDev. GTA-mærkenavne og -logoer tilhører Rockstar Games og Take-Two Interactive og er ikke omfattet af CC0; brugen sker på eget ansvar. Ikke tilknyttet eller godkendt af Rockstar Games eller Take-Two Interactive."
 - code: ro
   name: "Română"
   prefix: /ro/
   language: "Limbă"
   back_to_top: "Sus"
   theme: "Comută între tema întunecată și cea luminoasă"
-  footer: "Imagini de <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC BY 4.0. Generate cu AI (ChatGPT) și editate de DisDev. Logourile mărcilor GTA aparțin Rockstar Games. Fără afiliere sau aprobare din partea Rockstar Games sau Take-Two Interactive."
+  footer: "Imagini de <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC0 1.0 (domeniu public), atribuirea e binevenită, dar nu obligatorie. Generate cu AI (ChatGPT) și editate de DisDev. Numele și logourile mărcilor GTA aparțin Rockstar Games și Take-Two Interactive și nu sunt acoperite de CC0; folosirea lor este responsabilitatea ta. Fără afiliere sau aprobare din partea Rockstar Games sau Take-Two Interactive."
 - code: hu
   name: "Magyar"
   prefix: /hu/
   language: "Nyelv"
   back_to_top: "Vissza a tetejére"
   theme: "Váltás sötét és világos téma között"
-  footer: "Képek: <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC BY 4.0. MI-vel (ChatGPT) készült, a DisDev szerkesztette. A GTA márkalogók a Rockstar Games tulajdonai. Nem kapcsolódik a Rockstar Games-hez vagy a Take-Two Interactive-hoz, és nem ők támogatják."
+  footer: "Képek: <a href=\"https://discord.gg/DrSNm7w7tP\">DisDev</a>, CC0 1.0 (közkincs), a forrásmegjelölést szívesen vesszük, de nem kötelező. MI-vel (ChatGPT) készült, a DisDev szerkesztette. A GTA márkanevek és -logók a Rockstar Games és a Take-Two Interactive tulajdonai, nem tartoznak a CC0 alá; használatuk a saját felelősséged. Nem kapcsolódik a Rockstar Games-hez vagy a Take-Two Interactive-hoz, és nem ők támogatják."

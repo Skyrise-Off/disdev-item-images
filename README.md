@@ -4,8 +4,8 @@
 
 # DisDev Item Images
 
-[![Icons](https://img.shields.io/badge/icons-182-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/all/)
-[![License](https://img.shields.io/badge/license-CC%20BY%204.0-7C3AED?style=for-the-badge)](LICENSE)
+[![Icons](https://img.shields.io/badge/icons-209-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/all/)
+[![License](https://img.shields.io/badge/license-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
 [![Website](https://img.shields.io/badge/website-browse-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/)
 [![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
 [![Patreon](https://img.shields.io/badge/Patreon-support-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
@@ -29,14 +29,14 @@
 
 ## What it is
 
-182 item icons, free for every FiveM server. They work with **ox_inventory**, **qb-inventory** and any inventory that shows PNG pictures.
+209 item icons, free for every FiveM server. They work with **ox_inventory**, **qb-inventory** and any inventory that shows PNG pictures.
 
 - **Ready for the inventory.** 256 × 256 PNG, transparent background, one file per item.
 - **Familiar names.** `weed_baggy.png`, `coke_brick.png`, `power_drill.png`, `car_key_pegassi.png`: the file name is the item name.
 - **Full size included.** Most icons come with their original picture in a `sources/` folder, to crop or edit.
-- **Sorted by what they are.** Keys, drugs, packaging, tools, electronics, valuables, food and drink, medical, documents, fishing and mining, restraints, tobacco, ammo and forensics.
+- **Sorted by what they are.** Keys, drugs, packaging, tools, electronics, valuables, food and drink, medical, documents, fishing and mining, restraints, tobacco, ammo and forensics, and GTA brands (food, drinks, snacks, tobacco and goods of the game's fictional brands).
 - **A website to find them fast.** Live filter, categories, large preview, one-click download, and item definitions ready to paste for ox_inventory, QBCore and ESX: [skyrise-off.github.io/disdev-item-images/](https://skyrise-off.github.io/disdev-item-images/)
-- **Free for paid servers too.** CC BY 4.0: credit DisDev and you are done.
+- **Free for paid servers too.** CC0 1.0 (public domain): no credit required.
 
 ## Quick start
 
@@ -48,7 +48,7 @@
 4. Restart the inventory.
 
 > [!TIP]
-> Need everything? Download [every icon in one zip](https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip) (about 12 MB) or [every full-size picture](https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-sources.zip) from the [latest release](https://github.com/Skyrise-Off/disdev-item-images/releases/latest).
+> Need everything? Download [every icon in one zip](https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip) (about 14 MB) or [every full-size picture](https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-sources.zip) from the [latest release](https://github.com/Skyrise-Off/disdev-item-images/releases/latest).
 
 ## Gallery
 
@@ -74,6 +74,11 @@
 | [**Restraints**](https://skyrise-off.github.io/disdev-item-images/restraints/) | 3 | <img src="images/restraints/handcuffs.png" width="56" alt="handcuffs"> <img src="images/restraints/rope.png" width="56" alt="rope"> <img src="images/restraints/zipties.png" width="56" alt="zipties"> |
 | [**Tobacco**](https://skyrise-off.github.io/disdev-item-images/tobacco/) | 2 | <img src="images/tobacco/cigarette_pack.png" width="56" alt="cigarette_pack"> <img src="images/tobacco/lighter.png" width="56" alt="lighter"> |
 | [**Ammo and forensics**](https://skyrise-off.github.io/disdev-item-images/ammo-forensics/) | 10 | <img src="images/ammo-forensics/bullet_casing.png" width="56" alt="bullet_casing"> <img src="images/ammo-forensics/casing_45acp.png" width="56" alt="casing_45acp"> <img src="images/ammo-forensics/casing_50ae.png" width="56" alt="casing_50ae"> <img src="images/ammo-forensics/casing_50bmg.png" width="56" alt="casing_50bmg"> <img src="images/ammo-forensics/casing_556.png" width="56" alt="casing_556"> |
+| [**GTA brands: Fast food**](https://skyrise-off.github.io/disdev-item-images/brands/brand-food/) | 8 | <img src="images/brands/brand-food/bean_machine_coffee.png" width="56" alt="bean_machine_coffee"> <img src="images/brands/brand-food/burgershot_burger.png" width="56" alt="burgershot_burger"> <img src="images/brands/brand-food/burgershot_drink.png" width="56" alt="burgershot_drink"> <img src="images/brands/brand-food/burgershot_fries.png" width="56" alt="burgershot_fries"> <img src="images/brands/brand-food/cluckinbell_bucket.png" width="56" alt="cluckinbell_bucket"> |
+| [**GTA brands: Drinks**](https://skyrise-off.github.io/disdev-item-images/brands/brand-drinks/) | 9 | <img src="images/brands/brand-drinks/bleuterd_champagne.png" width="56" alt="bleuterd_champagne"> <img src="images/brands/brand-drinks/cherenkov_vodka.png" width="56" alt="cherenkov_vodka"> <img src="images/brands/brand-drinks/ecola.png" width="56" alt="ecola"> <img src="images/brands/brand-drinks/junk_energy.png" width="56" alt="junk_energy"> <img src="images/brands/brand-drinks/logger_beer.png" width="56" alt="logger_beer"> |
+| [**GTA brands: Snacks**](https://skyrise-off.github.io/disdev-item-images/brands/brand-snacks/) | 4 | <img src="images/brands/brand-snacks/egochaser.png" width="56" alt="egochaser"> <img src="images/brands/brand-snacks/meteorite_bar.png" width="56" alt="meteorite_bar"> <img src="images/brands/brand-snacks/phat_chips.png" width="56" alt="phat_chips"> <img src="images/brands/brand-snacks/ps_qs_candy.png" width="56" alt="ps_qs_candy"> |
+| [**GTA brands: Cigarettes**](https://skyrise-off.github.io/disdev-item-images/brands/brand-tobacco/) | 2 | <img src="images/brands/brand-tobacco/debonaire_cigarettes.png" width="56" alt="debonaire_cigarettes"> <img src="images/brands/brand-tobacco/redwood_cigarettes.png" width="56" alt="redwood_cigarettes"> |
+| [**GTA brands: Goods**](https://skyrise-off.github.io/disdev-item-images/brands/brand-goods/) | 4 | <img src="images/brands/brand-goods/crowex_watch.png" width="56" alt="crowex_watch"> <img src="images/brands/brand-goods/fleeca_card.png" width="56" alt="fleeca_card"> <img src="images/brands/brand-goods/ifruit_phone.png" width="56" alt="ifruit_phone"> <img src="images/brands/brand-goods/maze_bank_card.png" width="56" alt="maze_bank_card"> |
 
 ## Repository layout
 
@@ -96,13 +101,14 @@ node tools/build.js
 
 ## License
 
-The images are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Use, edit and share them, in free or paid servers and scripts, as long as you credit DisDev:
+Our work in this repository (images, website and tools) is released under [CC0 1.0 Universal](LICENSE): public domain. Use, edit and share it, in free or paid servers and scripts, with no credit required. A credit is always welcome:
 
 ```text
-Item images by DisDev (https://discord.gg/DrSNm7w7tP), CC BY 4.0
+Item images by DisDev (https://discord.gg/DrSNm7w7tP)
 ```
 
-The vehicle brand logos on some keys are fictional brands from Grand Theft Auto V. They belong to Rockstar Games and are not covered by the CC BY 4.0 license.
+> [!IMPORTANT]
+> **Trademark notice.** CC0 covers only our own work. The fictional brand names and logos from Grand Theft Auto V shown on some icons (vehicle keys and the GTA brands category: Burger Shot, eCola, Sprunk and others) belong to Rockstar Games and Take-Two Interactive. They are not covered by CC0 and no right to them is granted. This project is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Using these icons is your own responsibility.
 
 ## Contributing
 
@@ -119,7 +125,7 @@ If these icons are useful to you, a star helps others find them. You can also su
 
 ## Credits
 
-- Images © 2026 [DisDev](https://discord.gg/DrSNm7w7tP), CC BY 4.0. Generated with AI (ChatGPT) and edited by DisDev. Banner and category illustrations also generated with AI (ChatGPT).
+- Images by [DisDev](https://discord.gg/DrSNm7w7tP), CC0 1.0 (GTA brand names and logos excepted, see above). Generated with AI (ChatGPT) and edited by DisDev. Banner and category illustrations also generated with AI (ChatGPT).
 - Website: [Just the Docs](https://github.com/just-the-docs/just-the-docs) theme (MIT).
 - Icons: [Lucide](https://lucide.dev) (ISC) and [Simple Icons](https://simpleicons.org) (CC0 1.0) for the Discord, GitHub and Patreon logos.
 

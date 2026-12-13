@@ -8,7 +8,7 @@ Thanks for helping. Small and focused changes are the easiest to accept.
 
 ## Proposing an icon
 
-1. **Format:** PNG, 256 x 256 px, transparent background, the object centred with a little margin. No text, no watermark, no real brand.
+1. **Format:** PNG, 256 x 256 px, transparent background, the object centred with a little margin. No text, no watermark, no real brand. Logos of fictional GTA V brands only on vehicle keys and in `images/brands/`.
 2. **Full size (optional):** the original picture, same file name, in the `sources/` folder next to the icon.
 3. **Name:** the file name is the item name, in `snake_case`, in English, without a script or studio prefix.
    - Name what the item is: `weed_baggy`, `power_drill`, `casing_9mm`.
@@ -31,8 +31,9 @@ Thanks for helping. Small and focused changes are the easiest to accept.
    | `images/restraints/` | Handcuffs, zip ties, rope |
    | `images/tobacco/` | Cigarettes, lighters |
    | `images/ammo-forensics/` | Casings, evidence |
+   | `images/brands/<brand-food, brand-drinks, brand-snacks, brand-tobacco, brand-goods>/` | Items of the fictional GTA V brands (Burger Shot, eCola…), named `<brand>_<item>` or by the brand's item name (`ecola`, `sprunk`) |
 
-5. **Rights:** only send images you made or have the right to share under [CC BY 4.0](LICENSE).
+5. **Rights:** only send images you made or have the right to share. By contributing, you agree to release your images under [CC0 1.0](LICENSE) (public domain), like the rest of the project. Never real-world brands; fictional GTA V brand logos stay the property of Rockstar Games (see the trademark notice in the README).
 6. **Previews (maintainers):** `node tools/previews.js` makes the large lightbox previews from the full-size pictures (needs `playwright-core` and Chrome). Without a preview the website shows the 256 px icon.
 7. **Build:** run `node tools/build.js` (Node 18 or later). It rebuilds the website pages and the README, then checks every link. It must end with `0 problem(s)`.
 
