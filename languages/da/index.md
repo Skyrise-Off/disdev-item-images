@@ -35,18 +35,18 @@ cards:
     url: /da/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Telefoner, radioer, tablets og hackingenheder · 12 genstande"
+    text: "Telefoner, radioer, tablets og hackingenheder · 13 genstande"
   - title: "Penge og værdigenstande"
     icon: valuables
     url: /da/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Kontanter, guldbarre, pengetaske, diamant, smykker og ur · 7 genstande"
+    text: "Kontanter, guldbarre, pengetaske, diamant, smykker og ur · 10 genstande"
   - title: "Mad og drikke"
     icon: food-drink
     url: /da/food-drink/
     image: /images/food-drink/burger.png
-    text: "Burger, sandwich, donut, vand, sodavand og kaffe · 6 genstande"
+    text: "Burger, sandwich, donut, vand, sodavand og kaffe · 27 genstande"
   - title: "Medicinsk"
     icon: medical
     url: /da/medical/
@@ -71,18 +71,13 @@ cards:
     icon: tobacco
     url: /da/tobacco/
     image: /images/tobacco/cigarette_pack.png
-    text: "Cigaretpakke og lighter · 2 genstande"
+    text: "Cigaretpakke og lighter · 4 genstande"
   - title: "Ammunition og kriminalteknik"
     icon: ammo-forensics
     url: /da/ammo-forensics/
     image: /assets/art/categories/ammo-forensics.webp
     fit: art
     text: "Patronhylstre efter kaliber og bevispose · 10 genstande"
-  - title: "GTA-mærker"
-    icon: brands
-    url: /da/brands/
-    image: /images/brands/brand-food/burgershot_burger.png
-    text: "Mad, drikke, snacks, cigaretter og varer fra de fiktive mærker i GTA V · 27 genstande"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

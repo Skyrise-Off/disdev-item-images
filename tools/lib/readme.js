@@ -40,7 +40,7 @@ ${n} item icons, free for every FiveM server. They work with **ox_inventory**, *
 - **Ready for the inventory.** 256 × 256 PNG, transparent background, one file per item.
 - **Familiar names.** \`weed_baggy.png\`, \`coke_brick.png\`, \`power_drill.png\`, \`car_key_pegassi.png\`: the file name is the item name.
 - **Full size included.** Most icons come with their original picture in a \`sources/\` folder, to crop or edit.
-- **Sorted by what they are.** Keys, drugs, packaging, tools, electronics, valuables, food and drink, medical, documents, fishing and mining, restraints, tobacco, ammo and forensics, and GTA brands (food, drinks, snacks, tobacco and goods of the game's fictional brands).
+- **Sorted by what they are.** Keys, drugs, packaging, tools, electronics, valuables, food and drink, medical, documents, fishing and mining, restraints, tobacco, ammo and forensics. GTA brand items (Burger Shot, eCola, Sprunk, Redwood…) sit in the category of what they are.
 - **A website to find them fast.** Live filter, categories, large preview, one-click download, and item definitions ready to paste for ox_inventory, QBCore and ESX: [${SITE.replace('https://', '')}](${SITE})
 - **Free for paid servers too.** CC0 1.0 (public domain): no credit required.
 
@@ -90,7 +90,7 @@ Item images by DisDev (${DISCORD})
 \`\`\`
 
 > [!IMPORTANT]
-> **Trademark notice.** CC0 covers only our own work. The fictional brand names and logos from Grand Theft Auto V shown on some icons (vehicle keys and the GTA brands category: Burger Shot, eCola, Sprunk and others) belong to Rockstar Games and Take-Two Interactive. They are not covered by CC0 and no right to them is granted. This project is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Using these icons is your own responsibility.
+> **Trademark notice.** CC0 covers only our own work. The fictional brand names and logos from Grand Theft Auto V shown on some icons (vehicle keys and the items of GTA brands: Burger Shot, eCola, Sprunk and others) belong to Rockstar Games and Take-Two Interactive. They are not covered by CC0 and no right to them is granted. This project is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Using these icons is your own responsibility.
 
 ## Contributing
 

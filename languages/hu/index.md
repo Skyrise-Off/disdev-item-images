@@ -35,18 +35,18 @@ cards:
     url: /hu/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Telefonok, rádiók, tabletek és hackereszközök · 12 tárgy"
+    text: "Telefonok, rádiók, tabletek és hackereszközök · 13 tárgy"
   - title: "Pénz és értéktárgyak"
     icon: valuables
     url: /hu/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Készpénz, aranyrúd, pénzes táska, gyémánt, ékszerek és óra · 7 tárgy"
+    text: "Készpénz, aranyrúd, pénzes táska, gyémánt, ékszerek és óra · 10 tárgy"
   - title: "Étel és ital"
     icon: food-drink
     url: /hu/food-drink/
     image: /images/food-drink/burger.png
-    text: "Hamburger, szendvics, fánk, víz, üdítő és kávé · 6 tárgy"
+    text: "Hamburger, szendvics, fánk, víz, üdítő és kávé · 27 tárgy"
   - title: "Egészségügy"
     icon: medical
     url: /hu/medical/
@@ -71,18 +71,13 @@ cards:
     icon: tobacco
     url: /hu/tobacco/
     image: /images/tobacco/cigarette_pack.png
-    text: "Cigarettásdoboz és öngyújtó · 2 tárgy"
+    text: "Cigarettásdoboz és öngyújtó · 4 tárgy"
   - title: "Lőszer és bűnügyi labor"
     icon: ammo-forensics
     url: /hu/ammo-forensics/
     image: /assets/art/categories/ammo-forensics.webp
     fit: art
     text: "Hüvelyek kaliber szerint és bizonyítéktasak · 10 tárgy"
-  - title: "GTA-márkák"
-    icon: brands
-    url: /hu/brands/
-    image: /images/brands/brand-food/burgershot_burger.png
-    text: "A GTA V kitalált márkáinak ételei, italai, nassolnivalói, cigarettái és termékei · 27 tárgy"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

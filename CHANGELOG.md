@@ -16,12 +16,11 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ### Added
 
-- New category **GTA brands** (27 icons, each with its full-size picture): items of the fictional brands of GTA V with their logos.
-- Fast food (8): `burgershot_burger`, `burgershot_fries`, `burgershot_drink`, `cluckinbell_bucket`, `up_n_atom_burger`, `pizza_this_pizza`, `taco_bomb_taco`, `bean_machine_coffee`.
-- Drinks (9): `ecola`, `sprunk` (the default soda item of ox_inventory), `raine_water`, `junk_energy`, `pisswasser`, `logger_beer`, `cherenkov_vodka`, `richards_whiskey`, `bleuterd_champagne`.
-- Snacks (4): `meteorite_bar`, `egochaser`, `ps_qs_candy`, `phat_chips`.
-- Cigarettes (2): `redwood_cigarettes`, `debonaire_cigarettes`.
-- Goods (4): `crowex_watch`, `ifruit_phone`, `fleeca_card`, `maze_bank_card`.
+- 27 icons of the fictional GTA V brands, each with its full-size picture, sorted by what the object is (there is no separate brand category):
+- Food and drink (21): `burgershot_burger`, `burgershot_fries`, `burgershot_drink`, `cluckinbell_bucket`, `up_n_atom_burger`, `pizza_this_pizza`, `taco_bomb_taco`, `bean_machine_coffee`, `ecola`, `sprunk` (the default soda item of ox_inventory), `raine_water`, `junk_energy`, `pisswasser`, `logger_beer`, `cherenkov_vodka`, `richards_whiskey`, `bleuterd_champagne`, `meteorite_bar`, `egochaser`, `ps_qs_candy`, `phat_chips`.
+- Tobacco (2): `redwood_cigarettes`, `debonaire_cigarettes`.
+- Money and valuables (3): `crowex_watch`, `fleeca_card`, `maze_bank_card`.
+- Electronics (1): `ifruit_phone`.
 
 ## [1.1.0] - 2026-12-13
 

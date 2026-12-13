@@ -35,18 +35,18 @@ cards:
     url: /tr/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Telefonlar, telsizler, tabletler ve hack cihazları · 12 eşya"
+    text: "Telefonlar, telsizler, tabletler ve hack cihazları · 13 eşya"
   - title: "Para ve değerli eşyalar"
     icon: valuables
     url: /tr/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Nakit, külçe altın, para çantası, elmas, mücevher ve saat · 7 eşya"
+    text: "Nakit, külçe altın, para çantası, elmas, mücevher ve saat · 10 eşya"
   - title: "Yiyecek ve içecek"
     icon: food-drink
     url: /tr/food-drink/
     image: /images/food-drink/burger.png
-    text: "Burger, sandviç, donut, su, gazoz ve kahve · 6 eşya"
+    text: "Burger, sandviç, donut, su, gazoz ve kahve · 27 eşya"
   - title: "Tıbbi"
     icon: medical
     url: /tr/medical/
@@ -71,18 +71,13 @@ cards:
     icon: tobacco
     url: /tr/tobacco/
     image: /images/tobacco/cigarette_pack.png
-    text: "Sigara paketi ve çakmak · 2 eşya"
+    text: "Sigara paketi ve çakmak · 4 eşya"
   - title: "Mühimmat ve adli"
     icon: ammo-forensics
     url: /tr/ammo-forensics/
     image: /assets/art/categories/ammo-forensics.webp
     fit: art
     text: "Kalibreye göre kovanlar ve delil torbası · 10 eşya"
-  - title: "GTA markaları"
-    icon: brands
-    url: /tr/brands/
-    image: /images/brands/brand-food/burgershot_burger.png
-    text: "GTA V’in kurgusal markalarına ait yiyecek, içecek, atıştırmalık, sigara ve ürünler · 27 eşya"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -61,7 +61,7 @@ Browse them on the website: https://skyrise-off.github.io/disdev-item-images/
 Images by DisDev, [CC0 1.0](https://github.com/Skyrise-Off/disdev-item-images/blob/main/LICENSE) (public domain): use them in free or paid servers and scripts, no credit required (a credit is welcome).
 Generated with AI (ChatGPT) and edited by DisDev.
 
-**Trademark notice:** CC0 covers only our own work. The fictional brand names and logos from Grand Theft Auto V on some icons (vehicle keys and the GTA brands category) belong to Rockstar Games and Take-Two Interactive and are not covered by CC0. Using them is your own responsibility.
+**Trademark notice:** CC0 covers only our own work. The fictional brand names and logos from Grand Theft Auto V on some icons (vehicle keys and the items of GTA brands) belong to Rockstar Games and Take-Two Interactive and are not covered by CC0. Using them is your own responsibility.
 Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
 `);
 const count = fs.readdirSync(assets).length;

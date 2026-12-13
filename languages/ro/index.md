@@ -35,18 +35,18 @@ cards:
     url: /ro/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Telefoane, stații radio, tablete și dispozitive de hacking · 12 obiecte"
+    text: "Telefoane, stații radio, tablete și dispozitive de hacking · 13 obiecte"
   - title: "Bani și obiecte de valoare"
     icon: valuables
     url: /ro/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Numerar, lingou de aur, geantă de bani, diamant, bijuterii și ceas · 7 obiecte"
+    text: "Numerar, lingou de aur, geantă de bani, diamant, bijuterii și ceas · 10 obiecte"
   - title: "Mâncare și băutură"
     icon: food-drink
     url: /ro/food-drink/
     image: /images/food-drink/burger.png
-    text: "Burger, sandviș, gogoașă, apă, suc și cafea · 6 obiecte"
+    text: "Burger, sandviș, gogoașă, apă, suc și cafea · 27 obiecte"
   - title: "Medical"
     icon: medical
     url: /ro/medical/
@@ -71,18 +71,13 @@ cards:
     icon: tobacco
     url: /ro/tobacco/
     image: /images/tobacco/cigarette_pack.png
-    text: "Pachet de țigări și brichetă · 2 obiecte"
+    text: "Pachet de țigări și brichetă · 4 obiecte"
   - title: "Muniție și criminalistică"
     icon: ammo-forensics
     url: /ro/ammo-forensics/
     image: /assets/art/categories/ammo-forensics.webp
     fit: art
     text: "Tuburi de cartuș după calibru și pungă de probe · 10 obiecte"
-  - title: "Mărci GTA"
-    icon: brands
-    url: /ro/brands/
-    image: /images/brands/brand-food/burgershot_burger.png
-    text: "Mâncare, băuturi, gustări, țigări și produse ale mărcilor fictive din GTA V · 27 obiecte"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -35,18 +35,18 @@ cards:
     url: /de/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Handys, Funkgeräte, Tablets und Hacking-Geräte · 12 Items"
+    text: "Handys, Funkgeräte, Tablets und Hacking-Geräte · 13 Items"
   - title: "Geld und Wertsachen"
     icon: valuables
     url: /de/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Bargeld, Goldbarren, Geldtasche, Diamant, Schmuck und Uhr · 7 Items"
+    text: "Bargeld, Goldbarren, Geldtasche, Diamant, Schmuck und Uhr · 10 Items"
   - title: "Essen und Trinken"
     icon: food-drink
     url: /de/food-drink/
     image: /images/food-drink/burger.png
-    text: "Burger, Sandwich, Donut, Wasser, Limo und Kaffee · 6 Items"
+    text: "Burger, Sandwich, Donut, Wasser, Limo und Kaffee · 27 Items"
   - title: "Medizin"
     icon: medical
     url: /de/medical/
@@ -71,18 +71,13 @@ cards:
     icon: tobacco
     url: /de/tobacco/
     image: /images/tobacco/cigarette_pack.png
-    text: "Zigarettenschachtel und Feuerzeug · 2 Items"
+    text: "Zigarettenschachtel und Feuerzeug · 4 Items"
   - title: "Munition und Spurensicherung"
     icon: ammo-forensics
     url: /de/ammo-forensics/
     image: /assets/art/categories/ammo-forensics.webp
     fit: art
     text: "Patronenhülsen nach Kaliber und Beweisbeutel · 10 Items"
-  - title: "GTA-Marken"
-    icon: brands
-    url: /de/brands/
-    image: /images/brands/brand-food/burgershot_burger.png
-    text: "Essen, Getränke, Snacks, Zigaretten und Waren der fiktiven Marken aus GTA V · 27 Items"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -35,18 +35,18 @@ cards:
     url: /nl/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Telefoons, portofoons, tablets en hackapparaten · 12 items"
+    text: "Telefoons, portofoons, tablets en hackapparaten · 13 items"
   - title: "Geld en waardevolle spullen"
     icon: valuables
     url: /nl/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Contant geld, goudstaaf, geldtas, diamant, sieraden en horloge · 7 items"
+    text: "Contant geld, goudstaaf, geldtas, diamant, sieraden en horloge · 10 items"
   - title: "Eten en drinken"
     icon: food-drink
     url: /nl/food-drink/
     image: /images/food-drink/burger.png
-    text: "Burger, sandwich, donut, water, frisdrank en koffie · 6 items"
+    text: "Burger, sandwich, donut, water, frisdrank en koffie · 27 items"
   - title: "Medisch"
     icon: medical
     url: /nl/medical/
@@ -71,18 +71,13 @@ cards:
     icon: tobacco
     url: /nl/tobacco/
     image: /images/tobacco/cigarette_pack.png
-    text: "Pakje sigaretten en aansteker · 2 items"
+    text: "Pakje sigaretten en aansteker · 4 items"
   - title: "Munitie en forensisch"
     icon: ammo-forensics
     url: /nl/ammo-forensics/
     image: /assets/art/categories/ammo-forensics.webp
     fit: art
     text: "Hulzen per kaliber en bewijszak · 10 items"
-  - title: "GTA-merken"
-    icon: brands
-    url: /nl/brands/
-    image: /images/brands/brand-food/burgershot_burger.png
-    text: "Eten, drinken, snacks, sigaretten en spullen van de fictieve merken uit GTA V · 27 items"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

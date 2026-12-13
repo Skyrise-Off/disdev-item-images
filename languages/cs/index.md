@@ -35,18 +35,18 @@ cards:
     url: /cs/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Telefony, vysílačky, tablety a hackerská zařízení · 12 předmětů"
+    text: "Telefony, vysílačky, tablety a hackerská zařízení · 13 předmětů"
   - title: "Peníze a cennosti"
     icon: valuables
     url: /cs/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Hotovost, zlatý slitek, taška s penězi, diamant, šperky a hodinky · 7 předmětů"
+    text: "Hotovost, zlatý slitek, taška s penězi, diamant, šperky a hodinky · 10 předmětů"
   - title: "Jídlo a pití"
     icon: food-drink
     url: /cs/food-drink/
     image: /images/food-drink/burger.png
-    text: "Burger, sendvič, donut, voda, limonáda a káva · 6 předmětů"
+    text: "Burger, sendvič, donut, voda, limonáda a káva · 27 předmětů"
   - title: "Zdravotnické"
     icon: medical
     url: /cs/medical/
@@ -71,18 +71,13 @@ cards:
     icon: tobacco
     url: /cs/tobacco/
     image: /images/tobacco/cigarette_pack.png
-    text: "Krabička cigaret a zapalovač · 2 předmětů"
+    text: "Krabička cigaret a zapalovač · 4 předmětů"
   - title: "Střelivo a kriminalistika"
     icon: ammo-forensics
     url: /cs/ammo-forensics/
     image: /assets/art/categories/ammo-forensics.webp
     fit: art
     text: "Nábojnice podle ráže a sáček na důkazy · 10 předmětů"
-  - title: "Značky z GTA"
-    icon: brands
-    url: /cs/brands/
-    image: /images/brands/brand-food/burgershot_burger.png
-    text: "Jídlo, pití, sladkosti, cigarety a zboží fiktivních značek z GTA V · 27 předmětů"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

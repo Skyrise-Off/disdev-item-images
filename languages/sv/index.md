@@ -35,18 +35,18 @@ cards:
     url: /sv/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Telefoner, radioapparater, surfplattor och hackningsenheter · 12 föremål"
+    text: "Telefoner, radioapparater, surfplattor och hackningsenheter · 13 föremål"
   - title: "Pengar och värdesaker"
     icon: valuables
     url: /sv/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Kontanter, guldtacka, pengaväska, diamant, smycken och klocka · 7 föremål"
+    text: "Kontanter, guldtacka, pengaväska, diamant, smycken och klocka · 10 föremål"
   - title: "Mat och dryck"
     icon: food-drink
     url: /sv/food-drink/
     image: /images/food-drink/burger.png
-    text: "Hamburgare, smörgås, munk, vatten, läsk och kaffe · 6 föremål"
+    text: "Hamburgare, smörgås, munk, vatten, läsk och kaffe · 27 föremål"
   - title: "Sjukvård"
     icon: medical
     url: /sv/medical/
@@ -71,18 +71,13 @@ cards:
     icon: tobacco
     url: /sv/tobacco/
     image: /images/tobacco/cigarette_pack.png
-    text: "Cigarettpaket och tändare · 2 föremål"
+    text: "Cigarettpaket och tändare · 4 föremål"
   - title: "Ammunition och kriminalteknik"
     icon: ammo-forensics
     url: /sv/ammo-forensics/
     image: /assets/art/categories/ammo-forensics.webp
     fit: art
     text: "Hylsor per kaliber och bevispåse · 10 föremål"
-  - title: "GTA-märken"
-    icon: brands
-    url: /sv/brands/
-    image: /images/brands/brand-food/burgershot_burger.png
-    text: "Mat, dryck, snacks, cigaretter och varor från de påhittade märkena i GTA V · 27 föremål"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

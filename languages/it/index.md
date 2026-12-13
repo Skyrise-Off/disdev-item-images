@@ -35,18 +35,18 @@ cards:
     url: /it/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Telefoni, radio, tablet e dispositivi di hacking · 12 oggetti"
+    text: "Telefoni, radio, tablet e dispositivi di hacking · 13 oggetti"
   - title: "Denaro e oggetti di valore"
     icon: valuables
     url: /it/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Contanti, lingotto d'oro, borsa di contanti, diamante, gioielli e orologio · 7 oggetti"
+    text: "Contanti, lingotto d'oro, borsa di contanti, diamante, gioielli e orologio · 10 oggetti"
   - title: "Cibo e bevande"
     icon: food-drink
     url: /it/food-drink/
     image: /images/food-drink/burger.png
-    text: "Hamburger, panino, ciambella, acqua, bibita e caffè · 6 oggetti"
+    text: "Hamburger, panino, ciambella, acqua, bibita e caffè · 27 oggetti"
   - title: "Medico"
     icon: medical
     url: /it/medical/
@@ -71,18 +71,13 @@ cards:
     icon: tobacco
     url: /it/tobacco/
     image: /images/tobacco/cigarette_pack.png
-    text: "Pacchetto di sigarette e accendino · 2 oggetti"
+    text: "Pacchetto di sigarette e accendino · 4 oggetti"
   - title: "Munizioni e scientifica"
     icon: ammo-forensics
     url: /it/ammo-forensics/
     image: /assets/art/categories/ammo-forensics.webp
     fit: art
     text: "Bossoli per calibro e busta per prove · 10 oggetti"
-  - title: "Marchi GTA"
-    icon: brands
-    url: /it/brands/
-    image: /images/brands/brand-food/burgershot_burger.png
-    text: "Cibo, bevande, snack, sigarette e oggetti dei marchi immaginari di GTA V · 27 oggetti"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

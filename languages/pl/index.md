@@ -35,18 +35,18 @@ cards:
     url: /pl/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Telefony, radia, tablety i urządzenia hakerskie · 12 przedmiotów"
+    text: "Telefony, radia, tablety i urządzenia hakerskie · 13 przedmiotów"
   - title: "Pieniądze i kosztowności"
     icon: valuables
     url: /pl/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Gotówka, sztabka złota, torba na gotówkę, diament, biżuteria i zegarek · 7 przedmiotów"
+    text: "Gotówka, sztabka złota, torba na gotówkę, diament, biżuteria i zegarek · 10 przedmiotów"
   - title: "Jedzenie i napoje"
     icon: food-drink
     url: /pl/food-drink/
     image: /images/food-drink/burger.png
-    text: "Burger, kanapka, pączek, woda, napój gazowany i kawa · 6 przedmiotów"
+    text: "Burger, kanapka, pączek, woda, napój gazowany i kawa · 27 przedmiotów"
   - title: "Medyczne"
     icon: medical
     url: /pl/medical/
@@ -71,18 +71,13 @@ cards:
     icon: tobacco
     url: /pl/tobacco/
     image: /images/tobacco/cigarette_pack.png
-    text: "Paczka papierosów i zapalniczka · 2 przedmiotów"
+    text: "Paczka papierosów i zapalniczka · 4 przedmiotów"
   - title: "Amunicja i kryminalistyka"
     icon: ammo-forensics
     url: /pl/ammo-forensics/
     image: /assets/art/categories/ammo-forensics.webp
     fit: art
     text: "Łuski według kalibru i worek na dowody · 10 przedmiotów"
-  - title: "Marki z GTA"
-    icon: brands
-    url: /pl/brands/
-    image: /images/brands/brand-food/burgershot_burger.png
-    text: "Jedzenie, napoje, przekąski, papierosy i towary fikcyjnych marek z GTA V · 27 przedmiotów"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

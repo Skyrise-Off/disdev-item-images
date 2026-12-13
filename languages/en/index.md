@@ -34,18 +34,18 @@ cards:
     url: /electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Phones, radios, tablets and hacking devices · 12 items"
+    text: "Phones, radios, tablets and hacking devices · 13 items"
   - title: "Money and valuables"
     icon: valuables
     url: /valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Cash, gold bar, cash bag, diamond, jewelry and watch · 7 items"
+    text: "Cash, gold bar, cash bag, diamond, jewelry and watch · 10 items"
   - title: "Food and drink"
     icon: food-drink
     url: /food-drink/
     image: /images/food-drink/burger.png
-    text: "Burger, sandwich, donut, water, soda and coffee · 6 items"
+    text: "Burger, sandwich, donut, water, soda and coffee · 27 items"
   - title: "Medical"
     icon: medical
     url: /medical/
@@ -70,18 +70,13 @@ cards:
     icon: tobacco
     url: /tobacco/
     image: /images/tobacco/cigarette_pack.png
-    text: "Cigarette pack and lighter · 2 items"
+    text: "Cigarette pack and lighter · 4 items"
   - title: "Ammo and forensics"
     icon: ammo-forensics
     url: /ammo-forensics/
     image: /assets/art/categories/ammo-forensics.webp
     fit: art
     text: "Bullet casings by calibre and evidence bag · 10 items"
-  - title: "GTA brands"
-    icon: brands
-    url: /brands/
-    image: /images/brands/brand-food/burgershot_burger.png
-    text: "Food, drinks, snacks, cigarettes and goods of the fictional brands of GTA V · 27 items"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

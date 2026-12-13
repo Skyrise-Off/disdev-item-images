@@ -35,18 +35,18 @@ cards:
     url: /fr/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Téléphones, radios, tablettes et appareils de piratage · 12 objets"
+    text: "Téléphones, radios, tablettes et appareils de piratage · 13 objets"
   - title: "Argent et objets de valeur"
     icon: valuables
     url: /fr/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Billets, lingot d'or, sac de billets, diamant, bijoux et montre · 7 objets"
+    text: "Billets, lingot d'or, sac de billets, diamant, bijoux et montre · 10 objets"
   - title: "Nourriture et boissons"
     icon: food-drink
     url: /fr/food-drink/
     image: /images/food-drink/burger.png
-    text: "Burger, sandwich, donut, eau, soda et café · 6 objets"
+    text: "Burger, sandwich, donut, eau, soda et café · 27 objets"
   - title: "Médical"
     icon: medical
     url: /fr/medical/
@@ -71,18 +71,13 @@ cards:
     icon: tobacco
     url: /fr/tobacco/
     image: /images/tobacco/cigarette_pack.png
-    text: "Paquet de cigarettes et briquet · 2 objets"
+    text: "Paquet de cigarettes et briquet · 4 objets"
   - title: "Munitions et police scientifique"
     icon: ammo-forensics
     url: /fr/ammo-forensics/
     image: /assets/art/categories/ammo-forensics.webp
     fit: art
     text: "Douilles par calibre et sachet de preuve · 10 objets"
-  - title: "Marques GTA"
-    icon: brands
-    url: /fr/brands/
-    image: /images/brands/brand-food/burgershot_burger.png
-    text: "Nourriture, boissons, snacks, cigarettes et objets des marques fictives de GTA V · 27 objets"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
