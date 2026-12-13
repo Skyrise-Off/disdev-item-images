@@ -115,7 +115,7 @@ If these icons are useful to you, a star helps others find them. You can also su
 
 - Images © 2026 [DisDev](https://discord.gg/DrSNm7w7tP), CC BY 4.0. Generated with AI (ChatGPT) and edited by DisDev. Banner and category illustrations also generated with AI (ChatGPT).
 - Website: [Just the Docs](https://github.com/just-the-docs/just-the-docs) theme (MIT).
-- Icons: [Lucide](https://lucide.dev) (ISC) and [Simple Icons](https://simpleicons.org) (CC0 1.0) for the Discord and GitHub logos.
+- Icons: [Lucide](https://lucide.dev) (ISC) and [Simple Icons](https://simpleicons.org) (CC0 1.0) for the Discord, GitHub and Patreon logos.
 
 <div align="center">
 <sub>Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.</sub>
