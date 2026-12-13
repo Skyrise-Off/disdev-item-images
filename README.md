@@ -12,9 +12,9 @@
 
 [![Release](https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/releases)
-[![Stars](https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/stargazers)
+[![Stars](https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images)
 [![Forks](https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/forks)
-[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/watchers)
+[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images)
 [![Last commit](https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/commits/main)
 [![Commit activity](https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity)
 [![Repository size](https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images)

@@ -20,9 +20,9 @@ const assetUrl = (file) => RELEASE + file;
 const STATS = [
   ['Release', `https://img.shields.io/github/v/release/${GH}?${BADGE}`, `${REPO}/releases/latest`],
   ['Downloads', `https://img.shields.io/github/downloads/${GH}/total?${BADGE}`, `${REPO}/releases`],
-  ['Stars', `https://img.shields.io/github/stars/${GH}?${BADGE}`, `${REPO}/stargazers`],
+  ['Stars', `https://img.shields.io/github/stars/${GH}?${BADGE}`, REPO],
   ['Forks', `https://img.shields.io/github/forks/${GH}?${BADGE}`, `${REPO}/forks`],
-  ['Watchers', `https://img.shields.io/github/watchers/${GH}?${BADGE}`, `${REPO}/watchers`],
+  ['Watchers', `https://img.shields.io/github/watchers/${GH}?${BADGE}`, REPO],
   ['Last commit', `https://img.shields.io/github/last-commit/${GH}?${BADGE}`, `${REPO}/commits/main`],
   ['Commit activity', `https://img.shields.io/github/commit-activity/m/${GH}?${BADGE}`, `${REPO}/graphs/commit-activity`],
   ['Repository size', `https://img.shields.io/github/repo-size/${GH}?${BADGE}`, REPO],
