@@ -29,13 +29,13 @@ cards:
     url: /pl/tools/
     image: /assets/art/categories/tools.webp
     fit: art
-    text: "Wiertarka, zestaw wytrychów, zestaw naprawczy i kanister · 4 przedmiotów"
+    text: "Wiertarka, zestaw wytrychów, zestaw naprawczy i kanister · 5 przedmiotów"
   - title: "Elektronika"
     icon: electronics
     url: /pl/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Telefony, radia, tablety i urządzenia hakerskie · 13 przedmiotów"
+    text: "Telefony, radia, tablety i urządzenia hakerskie · 14 przedmiotów"
   - title: "Pieniądze i kosztowności"
     icon: valuables
     url: /pl/valuables/
@@ -51,7 +51,7 @@ cards:
     icon: medical
     url: /pl/medical/
     image: /images/medical/medikit.png
-    text: "Bandaż, apteczka i środki przeciwbólowe · 3 przedmiotów"
+    text: "Bandaż, apteczka i środki przeciwbólowe · 4 przedmiotów"
   - title: "Dokumenty"
     icon: documents
     url: /pl/documents/
@@ -92,7 +92,7 @@ Darmowe ikony przedmiotów do ekwipunków FiveM.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**209** ikon do **ox_inventory**, **qb-inventory** i każdego ekwipunku FiveM. PNG 256 × 256, przezroczyste tło, nazwa pliku = nazwa przedmiotu. Za darmo na licencji CC0 1.0 (domena publiczna), bez obowiązku podawania autora.
+**212** ikon do **ox_inventory**, **qb-inventory** i każdego ekwipunku FiveM. PNG 256 × 256, przezroczyste tło, nazwa pliku = nazwa przedmiotu. Za darmo na licencji CC0 1.0 (domena publiczna), bez obowiązku podawania autora.
 
 Wybierz kategorię lub [przeglądaj wszystkie przedmioty]({{ '/pl/all/' | relative_url }}). Kliknij ikonę, aby ją powiększyć, pobrać lub skopiować definicję przedmiotu dla ox_inventory, QBCore lub ESX.
 

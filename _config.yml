@@ -29,6 +29,7 @@ exclude:
   - LICENSE
   - .github/
   - assets/art/README.md
+  - docs/
   # Full-size pictures (about 200 MB) are linked from raw GitHub, not copied into the website.
   - images/*/sources
   - images/*/*/sources

@@ -29,13 +29,13 @@ cards:
     url: /da/tools/
     image: /assets/art/categories/tools.webp
     fit: art
-    text: "Boremaskine, dirkesæt, reparationssæt og benzindunk · 4 genstande"
+    text: "Boremaskine, dirkesæt, reparationssæt og benzindunk · 5 genstande"
   - title: "Elektronik"
     icon: electronics
     url: /da/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Telefoner, radioer, tablets og hackingenheder · 13 genstande"
+    text: "Telefoner, radioer, tablets og hackingenheder · 14 genstande"
   - title: "Penge og værdigenstande"
     icon: valuables
     url: /da/valuables/
@@ -51,7 +51,7 @@ cards:
     icon: medical
     url: /da/medical/
     image: /images/medical/medikit.png
-    text: "Bandage, førstehjælpskasse og smertestillende · 3 genstande"
+    text: "Bandage, førstehjælpskasse og smertestillende · 4 genstande"
   - title: "Dokumenter"
     icon: documents
     url: /da/documents/
@@ -92,7 +92,7 @@ Gratis genstandsikoner til FiveM-inventarer.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**209** ikoner til **ox_inventory**, **qb-inventory** og alle FiveM-inventarer. PNG 256 × 256, gennemsigtig baggrund, filnavn = genstandens navn. Gratis under CC0 1.0 (public domain), ingen kreditering påkrævet.
+**212** ikoner til **ox_inventory**, **qb-inventory** og alle FiveM-inventarer. PNG 256 × 256, gennemsigtig baggrund, filnavn = genstandens navn. Gratis under CC0 1.0 (public domain), ingen kreditering påkrævet.
 
 Vælg en kategori eller [se alle genstande]({{ '/da/all/' | relative_url }}). Klik på et ikon for at se det stort, hente det eller kopiere genstandens definition til ox_inventory, QBCore eller ESX.
 

@@ -6,6 +6,10 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+### Added
+
+- 3 icons, each with its full-size picture: `armor_vest` (tools), `first_aid_kit` (medical), `binoculars` (electronics).
+
 ## [1.2.0] - 2026-12-13
 
 ### Changed
