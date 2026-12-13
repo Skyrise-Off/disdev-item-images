@@ -32,7 +32,7 @@ function languagePages(lang) {
 ${t.tagline}.
 {: .fs-6 .fw-300 }
 
-<p class="repo-stats">${STATS.filter((s) => s[3] !== 'readme').map(([label, img, link]) => `<a href="${link}" target="_blank" rel="noopener"><img src="${img.replace(/&/g, '&amp;')}" alt="${label}" height="20" loading="lazy"></a>`).join('')}</p>
+<p class="repo-stats">${STATS.filter((s) => s[3] !== 'readme').map(([label, img, link]) => `<a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${img.replace(/&/g, '&amp;')}" alt="${label}" height="20" loading="lazy"></a>`).join('')}</p>
 
 ${fill(t.intro)}
 

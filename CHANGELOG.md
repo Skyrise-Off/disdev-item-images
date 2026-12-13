@@ -8,6 +8,7 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ### Added
 
+- External links of the website open in a new tab (`rel="noopener noreferrer"`), the header links to GitHub, Discord and Patreon included.
 - Patreon button in the website header, next to Discord, and in the footer. Header and footer links now come from the constants of `tools/lib/catalog.js` (`_data/links.yml`).
 
 ## [1.0.0] - 2026-12-12
