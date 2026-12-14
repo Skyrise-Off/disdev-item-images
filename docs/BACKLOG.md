@@ -16,26 +16,26 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 | `spirits_crate` | drink | Wooden crate of spirits bottles |
 | `tools_crate` | tools | Crate of hand tools |
 | `electronic_kit` | electronics | Electronics repair kit (the generator asked for a reference image twice, try another wording) |
-| `compass` | tools | Brass compass |
-| `map` | documents | Folded paper map, no text |
-| `binder` | documents | Ring binder, plain |
-| `tackle_box` | fishing | Open tackle box |
-| `fishing_lure` | fishing | Fishing lure |
-| `crab` | fishing | Cooked crab |
-| `lobster` | fishing | Lobster |
-| `deer_antlers` | fishing | Deer antlers |
-| `feathers` | fishing | Bundle of feathers |
-| `thermometer` | medical | Medical thermometer |
-| `inhaler` | medical | Asthma inhaler, plain |
-| `splint` | medical | Arm splint |
-| `eye_drops` | medical | Eye drops bottle, plain |
-| `aluminum_bar` | mining | Aluminium bar |
-| `diamond_raw` | mining | Rough uncut diamond |
-| `baguette` | food | Baguette |
-| `cheese` | food | Wedge of cheese |
-| `egg_carton` | food | Carton of eggs |
-| `lemonade` | drink | Glass of lemonade |
-| `tea` | drink | Cup of tea |
+| `bandana` | packaging | Folded plain bandana |
+| `sleeping_bag` | packaging | Rolled sleeping bag |
+| `tent` | packaging | Small folded camping tent bag |
+| `rope_coil` | restraints | Coil of nylon rope |
+| `chain` | tools | Heavy steel chain |
+| `hose` | tools | Garden hose coil |
+| `paint_roller` | tools | Paint roller |
+| `paint_bucket` | tools | Bucket of paint, plain |
+| `saw` | tools | Hand saw |
+| `wire_cutters` | tools | Wire cutters |
+| `tape_measure` | tools | Tape measure |
+| `welding_mask` | tools | Welding mask |
+| `pill_blister` | medical | Blister pack of pills, plain |
+| `bandaid_box` | medical | Box of adhesive plasters, plain |
+| `hot_dog_bun` | food | Plain bun |
+| `apple_pie` | food | Slice of apple pie |
+| `salad` | food | Bowl of salad |
+| `orange` | food | Orange |
+| `milkshake` | drink | Milkshake glass |
+| `cocktail` | drink | Cocktail glass |
 
 ## Rules for every icon
 

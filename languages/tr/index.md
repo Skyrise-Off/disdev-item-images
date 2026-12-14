@@ -29,7 +29,7 @@ cards:
     url: /tr/tools/
     image: /assets/art/categories/tools.webp
     fit: art
-    text: "Şarjlı matkap, maymuncuk seti, tamir kiti ve benzin bidonu · 34 eşya"
+    text: "Şarjlı matkap, maymuncuk seti, tamir kiti ve benzin bidonu · 35 eşya"
   - title: "Elektronik"
     icon: electronics
     url: /tr/electronics/
@@ -46,32 +46,32 @@ cards:
     icon: food
     url: /tr/food/
     image: /images/food/burger.png
-    text: "Burger, sandviç, meyve, atıştırmalık ve et · 21 eşya"
+    text: "Burger, sandviç, meyve, atıştırmalık ve et · 24 eşya"
   - title: "İçecek"
     icon: drink
     url: /tr/drink/
     image: /images/drink/sprunk.png
-    text: "Su, gazoz, kahve, meyve suyu, bira, şarap ve sert içki · 20 eşya"
+    text: "Su, gazoz, kahve, meyve suyu, bira, şarap ve sert içki · 22 eşya"
   - title: "Tıbbi"
     icon: medical
     url: /tr/medical/
     image: /images/medical/medikit.png
-    text: "Bandaj, ilk yardım çantası ve ağrı kesici · 17 eşya"
+    text: "Bandaj, ilk yardım çantası ve ağrı kesici · 21 eşya"
   - title: "Belgeler"
     icon: documents
     url: /tr/documents/
     image: /images/documents/id_card.png
-    text: "Kimlik kartı, ehliyet ve cüzdan · 10 eşya"
+    text: "Kimlik kartı, ehliyet ve cüzdan · 12 eşya"
   - title: "Balıkçılık ve avcılık"
     icon: fishing
     url: /tr/fishing/
     image: /images/fishing/fishingrod.png
-    text: "Olta, balık, ağ ve yem · 5 eşya"
+    text: "Olta, balık, ağ ve yem · 11 eşya"
   - title: "Madencilik ve hammadde"
     icon: mining
     url: /tr/mining/
     image: /images/mining/pickaxe.png
-    text: "Kazma, cevher, kömür, metal külçe, odun ve taş · 15 eşya"
+    text: "Kazma, cevher, kömür, metal külçe, odun ve taş · 17 eşya"
   - title: "Kelepçeleme"
     icon: restraints
     url: /tr/restraints/
@@ -102,7 +102,7 @@ FiveM envanterleri için ücretsiz eşya ikonları.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**ox_inventory**, **qb-inventory** ve tüm FiveM envanterleri için **326** ikon. PNG 256 × 256, şeffaf arka plan, dosya adı = eşya adı. CC0 1.0 (kamu malı) ile ücretsiz, atıf gerekmez.
+**ox_inventory**, **qb-inventory** ve tüm FiveM envanterleri için **346** ikon. PNG 256 × 256, şeffaf arka plan, dosya adı = eşya adı. CC0 1.0 (kamu malı) ile ücretsiz, atıf gerekmez.
 
 Bir kategori seçin veya [tüm eşyalara göz atın]({{ '/tr/all/' | relative_url }}). Büyük görmek, indirmek ya da ox_inventory, QBCore veya ESX için eşya tanımını kopyalamak için bir ikona tıklayın.
 

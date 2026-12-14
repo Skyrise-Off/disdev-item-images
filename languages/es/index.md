@@ -29,7 +29,7 @@ cards:
     url: /es/tools/
     image: /assets/art/categories/tools.webp
     fit: art
-    text: "Taladro, juego de ganzúas, kit de reparación y bidón de gasolina · 34 objetos"
+    text: "Taladro, juego de ganzúas, kit de reparación y bidón de gasolina · 35 objetos"
   - title: "Electrónica"
     icon: electronics
     url: /es/electronics/
@@ -46,32 +46,32 @@ cards:
     icon: food
     url: /es/food/
     image: /images/food/burger.png
-    text: "Hamburguesas, sándwiches, fruta, aperitivos y carne · 21 objetos"
+    text: "Hamburguesas, sándwiches, fruta, aperitivos y carne · 24 objetos"
   - title: "Bebidas"
     icon: drink
     url: /es/drink/
     image: /images/drink/sprunk.png
-    text: "Agua, refresco, café, zumo, cerveza, vino y licores · 20 objetos"
+    text: "Agua, refresco, café, zumo, cerveza, vino y licores · 22 objetos"
   - title: "Médico"
     icon: medical
     url: /es/medical/
     image: /images/medical/medikit.png
-    text: "Venda, botiquín y analgésicos · 17 objetos"
+    text: "Venda, botiquín y analgésicos · 21 objetos"
   - title: "Documentos"
     icon: documents
     url: /es/documents/
     image: /images/documents/id_card.png
-    text: "DNI, carné de conducir y cartera · 10 objetos"
+    text: "DNI, carné de conducir y cartera · 12 objetos"
   - title: "Pesca y caza"
     icon: fishing
     url: /es/fishing/
     image: /images/fishing/fishingrod.png
-    text: "Caña de pescar, peces, redes y cebo · 5 objetos"
+    text: "Caña de pescar, peces, redes y cebo · 11 objetos"
   - title: "Minería y materiales"
     icon: mining
     url: /es/mining/
     image: /images/mining/pickaxe.png
-    text: "Pico, minerales, carbón, lingotes, madera y piedra · 15 objetos"
+    text: "Pico, minerales, carbón, lingotes, madera y piedra · 17 objetos"
   - title: "Inmovilización"
     icon: restraints
     url: /es/restraints/
@@ -102,7 +102,7 @@ Iconos de objetos gratis para inventarios de FiveM.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**326** iconos para **ox_inventory**, **qb-inventory** y cualquier inventario de FiveM. PNG 256 × 256, fondo transparente, nombre del archivo = nombre del objeto. Gratis con licencia CC0 1.0 (dominio público), sin atribución obligatoria.
+**346** iconos para **ox_inventory**, **qb-inventory** y cualquier inventario de FiveM. PNG 256 × 256, fondo transparente, nombre del archivo = nombre del objeto. Gratis con licencia CC0 1.0 (dominio público), sin atribución obligatoria.
 
 Elige una categoría o [mira todos los objetos]({{ '/es/all/' | relative_url }}). Haz clic en un icono para verlo en grande, descargarlo o copiar su definición para ox_inventory, QBCore o ESX.
 

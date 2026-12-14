@@ -6,6 +6,19 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+## [2.4.0] - 2026-12-14
+
+### Added
+
+- 20 icons, each with its full-size picture:
+- Fishing and hunting (6): `fishing_lure`, `tackle_box`, `crab`, `lobster`, `feathers`, `deer_antlers`.
+- Medical (4): `thermometer`, `inhaler`, `eye_drops`, `splint`.
+- Food (3): `baguette`, `cheese`, `egg_carton`.
+- Documents (2): `binder`, `map`.
+- Mining (2): `aluminum_bar`, `diamond_raw`.
+- Drink (2): `lemonade`, `tea`.
+- Tools (1): `compass`.
+
 ## [2.3.0] - 2026-12-14
 
 ### Added
