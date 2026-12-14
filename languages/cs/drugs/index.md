@@ -6,7 +6,7 @@ cards:
     icon: weed
     url: /cs/drugs/weed/
     image: /images/drugs/weed/joint.png
-    text: "Semena, palice, cihly a sáčky · 6 předmětů"
+    text: "Semena, palice, cihly a sáčky · 7 předmětů"
   - title: "Kokain"
     icon: cocaine
     url: /cs/drugs/cocaine/

@@ -6,7 +6,7 @@ cards:
     icon: weed
     url: /it/drugs/weed/
     image: /images/drugs/weed/joint.png
-    text: "Semi, cime, panetti e bustine · 6 oggetti"
+    text: "Semi, cime, panetti e bustine · 7 oggetti"
   - title: "Cocaina"
     icon: cocaine
     url: /it/drugs/cocaine/

@@ -6,7 +6,7 @@ cards:
     icon: weed
     url: /hu/drugs/weed/
     image: /images/drugs/weed/joint.png
-    text: "Magok, virágok, tömbök és zacskók · 6 tárgy"
+    text: "Magok, virágok, tömbök és zacskók · 7 tárgy"
   - title: "Kokain"
     icon: cocaine
     url: /hu/drugs/cocaine/

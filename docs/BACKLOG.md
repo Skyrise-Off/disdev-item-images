@@ -13,10 +13,8 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 
 | File name | Category | Object |
 |---|---|---|
-| `laptop` | electronics | Closed grey laptop |
 | `rifle_ammo` | ammo-forensics | Box of rifle ammunition |
 | `smg_ammo` | ammo-forensics | Box of submachine gun ammunition |
-| `rolling_paper` | drugs/weed | Pack of rolling papers |
 
 ## Priority 2: food, drink and medical
 
@@ -26,7 +24,6 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 | `orange_juice` | food-drink | Juice carton |
 | `epinephrine_pen` | medical | Auto-injector |
 | `blood_bag` | medical | Blood bag |
-| `tourniquet` | medical | Tourniquet |
 | `crutch` | medical | Crutch |
 | `defibrillator` | medical | Portable defibrillator |
 
@@ -34,18 +31,13 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 
 | File name | Category | Object |
 |---|---|---|
-| `scrap_metal` | fishing-mining | Pile of scrap metal |
-| `copper_bar` | fishing-mining | Copper ingot |
-| `iron_bar` | fishing-mining | Iron ingot |
 | `gold_pan` | fishing-mining | Panning pan |
 | `fishing_net` | fishing-mining | Fishing net |
 | `fishing_bait` | fishing-mining | Tub of bait |
-| `wood_log` | fishing-mining | Cut log |
 | `wood_plank` | fishing-mining | Plank |
 | `cloth` | packaging | Roll of fabric |
 | `glass_pane` | packaging | Sheet of glass |
 | `rubber` | packaging | Block of rubber |
-| `plastic_sheet` | packaging | Plastic sheet |
 | `hunting_knife` | tools | Hunting knife |
 | `animal_pelt` | fishing-mining | Animal pelt |
 | `raw_meat` | food-drink | Raw game meat |
@@ -54,14 +46,10 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 
 | File name | Category | Object |
 |---|---|---|
-| `car_battery` | tools | Car battery |
-| `spare_tire` | tools | Tyre |
 | `toolbox` | tools | Red metal toolbox |
-| `spray_can` | tools | Spray paint can |
 | `spark_plug` | tools | Spark plug |
 | `brake_pads` | tools | Brake pad set |
 | `nitrous_bottle` | tools | Nitrous bottle |
-| `gps_device` | electronics | Handheld GPS |
 | `camera` | electronics | Compact camera |
 | `microphone` | electronics | Handheld microphone |
 | `radio_scanner` | electronics | Radio scanner |
@@ -72,7 +60,6 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 | `sticky_note` | documents | Sticky note |
 | `weapon_license` | documents | Firearm license card |
 | `sunglasses` | valuables | Sunglasses |
-| `backpack` | packaging | Backpack |
 | `gloves` | packaging | Pair of work gloves |
 | `balaclava` | packaging | Black balaclava |
 | `thermite` | tools | Thermite charge |

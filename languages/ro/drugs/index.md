@@ -6,7 +6,7 @@ cards:
     icon: weed
     url: /ro/drugs/weed/
     image: /images/drugs/weed/joint.png
-    text: "Semințe, muguri, cărămizi și punguțe · 6 obiecte"
+    text: "Semințe, muguri, cărămizi și punguțe · 7 obiecte"
   - title: "Cocaină"
     icon: cocaine
     url: /ro/drugs/cocaine/

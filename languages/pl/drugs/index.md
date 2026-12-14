@@ -6,7 +6,7 @@ cards:
     icon: weed
     url: /pl/drugs/weed/
     image: /images/drugs/weed/joint.png
-    text: "Nasiona, susz, kostki i woreczki · 6 przedmiotów"
+    text: "Nasiona, susz, kostki i woreczki · 7 przedmiotów"
   - title: "Kokaina"
     icon: cocaine
     url: /pl/drugs/cocaine/

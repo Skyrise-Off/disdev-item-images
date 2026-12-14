@@ -6,7 +6,7 @@ cards:
     icon: weed
     url: /sv/drugs/weed/
     image: /images/drugs/weed/joint.png
-    text: "Frön, toppar, block och påsar · 6 föremål"
+    text: "Frön, toppar, block och påsar · 7 föremål"
   - title: "Kokain"
     icon: cocaine
     url: /sv/drugs/cocaine/

@@ -6,6 +6,18 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-14
+
+### Added
+
+- 13 icons, each with its full-size picture:
+- Tools (3): `car_battery`, `spare_tire`, `spray_can`.
+- Fishing and mining (4): `scrap_metal`, `wood_log`, `copper_bar`, `iron_bar`.
+- Electronics (2): `laptop`, `gps_device`.
+- Packaging (2): `backpack`, `plastic_sheet`.
+- Medical (1): `tourniquet`.
+- Drugs, weed (1): `rolling_paper`.
+
 ## [1.4.0] - 2026-12-14
 
 ### Added

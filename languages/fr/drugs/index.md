@@ -6,7 +6,7 @@ cards:
     icon: weed
     url: /fr/drugs/weed/
     image: /images/drugs/weed/joint.png
-    text: "Graines, têtes, briques et sachets · 6 objets"
+    text: "Graines, têtes, briques et sachets · 7 objets"
   - title: "Cocaïne"
     icon: cocaine
     url: /fr/drugs/cocaine/

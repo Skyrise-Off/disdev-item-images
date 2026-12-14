@@ -6,7 +6,7 @@ cards:
     icon: weed
     url: /de/drugs/weed/
     image: /images/drugs/weed/joint.png
-    text: "Samen, Blüten, Blöcke und Tütchen · 6 Items"
+    text: "Samen, Blüten, Blöcke und Tütchen · 7 Items"
   - title: "Kokain"
     icon: cocaine
     url: /de/drugs/cocaine/
