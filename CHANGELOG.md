@@ -6,6 +6,18 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+## [2.2.0] - 2026-12-14
+
+### Added
+
+- 20 icons, each with its full-size picture:
+- Tools (11): `diving_gear`, `cleaningkit`, `harness`, `breaching_charge`, `cutting_torch`, `angle_grinder`, `bolt_cutters`, `fire_extinguisher`, `traffic_cone`, `padlock`, `lantern`.
+- Electronics (2): `keycard`, `megaphone`.
+- Money and valuables (1): `markedbills`.
+- Medical (2): `walking_cane`, `stethoscope`.
+- Documents (2): `clipboard`, `police_badge`.
+- Packaging (2): `umbrella`, `briefcase`.
+
 ## [2.1.0] - 2026-12-14
 
 ### Added

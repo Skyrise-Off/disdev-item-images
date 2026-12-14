@@ -23,25 +23,25 @@ cards:
     url: /nl/packaging/
     image: /assets/art/categories/packaging.webp
     fit: art
-    text: "Zakjes, rekfolie, dekzeil en dozen · 13 items"
+    text: "Zakjes, rekfolie, dekzeil en dozen · 15 items"
   - title: "Gereedschap"
     icon: tools
     url: /nl/tools/
     image: /assets/art/categories/tools.webp
     fit: art
-    text: "Accuboormachine, lockpickset, reparatieset en jerrycan · 19 items"
+    text: "Accuboormachine, lockpickset, reparatieset en jerrycan · 30 items"
   - title: "Elektronica"
     icon: electronics
     url: /nl/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Telefoons, portofoons, tablets en hackapparaten · 20 items"
+    text: "Telefoons, portofoons, tablets en hackapparaten · 22 items"
   - title: "Geld en waardevolle spullen"
     icon: valuables
     url: /nl/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Contant geld, goudstaaf, geldtas, diamant, sieraden en horloge · 13 items"
+    text: "Contant geld, goudstaaf, geldtas, diamant, sieraden en horloge · 14 items"
   - title: "Eten"
     icon: food
     url: /nl/food/
@@ -56,12 +56,12 @@ cards:
     icon: medical
     url: /nl/medical/
     image: /images/medical/medikit.png
-    text: "Verband, EHBO-koffer en pijnstillers · 12 items"
+    text: "Verband, EHBO-koffer en pijnstillers · 14 items"
   - title: "Documenten"
     icon: documents
     url: /nl/documents/
     image: /images/documents/id_card.png
-    text: "Identiteitskaart, rijbewijs en portemonnee · 8 items"
+    text: "Identiteitskaart, rijbewijs en portemonnee · 10 items"
   - title: "Vissen en jagen"
     icon: fishing
     url: /nl/fishing/
@@ -102,7 +102,7 @@ Gratis item-iconen voor FiveM-inventarissen.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**286** iconen voor **ox_inventory**, **qb-inventory** en elke FiveM-inventaris. PNG 256 × 256, transparante achtergrond, bestandsnaam = itemnaam. Gratis onder CC0 1.0 (publiek domein), geen naamsvermelding nodig.
+**306** iconen voor **ox_inventory**, **qb-inventory** en elke FiveM-inventaris. PNG 256 × 256, transparante achtergrond, bestandsnaam = itemnaam. Gratis onder CC0 1.0 (publiek domein), geen naamsvermelding nodig.
 
 Kies een categorie of [bekijk alle items]({{ '/nl/all/' | relative_url }}). Klik op een icoon om het groot te zien, te downloaden of de itemdefinitie voor ox_inventory, QBCore of ESX te kopiëren.
 

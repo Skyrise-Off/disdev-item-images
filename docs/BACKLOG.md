@@ -13,13 +13,30 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 
 | File name | Category | Object |
 |---|---|---|
-| `keycard` | electronics | Security access card on a lanyard |
-| `diving_gear` | tools | Scuba tank and mask |
-| `markedbills` | valuables | Banded stack of marked bills |
-| `cleaningkit` | tools | Car cleaning kit (bucket, sponge, spray) |
-| `walking_cane` | medical | Walking cane |
-| `harness` | tools | Racing seat harness |
-| `umbrella` | packaging | Closed black umbrella |
+| `car_parts_box` | packaging | Cardboard box of car parts |
+| `cigarette_carton` | tobacco | Carton of cigarette packs, plain |
+| `clothes_box` | packaging | Cardboard box of folded clothes |
+| `electronics_box` | packaging | Cardboard box of consumer electronics, plain |
+| `spirits_crate` | drink | Wooden crate of spirits bottles |
+| `tools_crate` | tools | Crate of hand tools |
+| `watch_box` | valuables | Open watch gift box with a watch |
+| `tire` | tools | Car tyre |
+| `electronic_kit` | electronics | Electronics repair kit |
+| `silver_bar` | mining | Silver bar |
+| `steel_bar` | mining | Steel bar |
+| `gas_mask` | tools | Gas mask |
+| `night_vision_goggles` | electronics | Night vision goggles |
+| `pliers` | tools | Pliers |
+| `axe` | tools | Woodcutting axe |
+| `stretcher` | medical | Folding stretcher |
+| `surgical_mask` | medical | Surgical mask |
+| `ice_pack` | medical | Instant ice pack |
+| `toasted_sandwich` | food | Toasted sandwich |
+| `grape_juice` | drink | Bottle of grape juice |
+| `energy_bar` | food | Plain energy bar |
+| `emerald` | valuables | Cut emerald |
+| `ruby` | valuables | Cut ruby |
+| `sapphire` | valuables | Cut sapphire |
 
 ## Rules for every icon
 
@@ -27,4 +44,4 @@ Same as `CONTRIBUTING.md`: 256 x 256 PNG, real transparent background, one objec
 
 ## Skipped
 
-The image generator refused these, so they stay open for a hand-made version: `shotgun_ammo`, `rifle_ammo` (boxes of ammunition for long guns), `thermite` (thermite charge), `suppressor`, `weapon_scope` (weapon accessories).
+The image generator refused these, so they stay open for a hand-made version: `shotgun_ammo`, `rifle_ammo` (boxes of ammunition for long guns), `thermite` (thermite charge), `suppressor`, `weapon_scope` (weapon accessories), `spike_strip` (police tyre spikes).
