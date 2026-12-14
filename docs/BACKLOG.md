@@ -50,13 +50,11 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 | `spark_plug` | tools | Spark plug |
 | `brake_pads` | tools | Brake pad set |
 | `nitrous_bottle` | tools | Nitrous bottle |
-| `camera` | electronics | Compact camera |
 | `microphone` | electronics | Handheld microphone |
 | `radio_scanner` | electronics | Radio scanner |
 | `usb_stick` | electronics | Plain USB flash drive |
 | `lottery_ticket` | documents | Scratch ticket |
 | `passport` | documents | Passport booklet |
-| `notebook` | documents | Notebook |
 | `sticky_note` | documents | Sticky note |
 | `weapon_license` | documents | Firearm license card |
 | `sunglasses` | valuables | Sunglasses |
