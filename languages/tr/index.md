@@ -29,7 +29,7 @@ cards_everyday:
       - /images/clothing/bandana.png
       - /images/clothing/hard_hat.png
       - /images/clothing/safety_vest.png
-    text: "Bandana · 3 eşya"
+    text: "Bandana, koruyucu baret ve güvenlik yeleği · 3 eşya"
   - title: "Yiyecek"
     icon: food
     url: /tr/food/

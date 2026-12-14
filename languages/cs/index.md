@@ -29,7 +29,7 @@ cards_everyday:
       - /images/clothing/bandana.png
       - /images/clothing/hard_hat.png
       - /images/clothing/safety_vest.png
-    text: "Bandana · 3 předmětů"
+    text: "Bandana, ochranná přilba a bezpečnostní vesta · 3 předmětů"
   - title: "Jídlo"
     icon: food
     url: /cs/food/

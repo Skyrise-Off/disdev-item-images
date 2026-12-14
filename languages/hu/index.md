@@ -29,7 +29,7 @@ cards_everyday:
       - /images/clothing/bandana.png
       - /images/clothing/hard_hat.png
       - /images/clothing/safety_vest.png
-    text: "Bandana · 3 tárgy"
+    text: "Bandana, védősisak és láthatósági mellény · 3 tárgy"
   - title: "Étel"
     icon: food
     url: /hu/food/

@@ -13,7 +13,7 @@ search_exclude: true
 
 # Roupas
 
-Bandana · 3 itens. Clique em um ícone para vê-lo grande. **Baixar PNG** dá o ícone de inventário 256 × 256, **Tamanho original** a imagem original.
+Bandana, capacete de obra e colete de segurança · 3 itens. Clique em um ícone para vê-lo grande. **Baixar PNG** dá o ícone de inventário 256 × 256, **Tamanho original** a imagem original.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrar por nome…" aria-label="Filtrar por nome…"></div>
 

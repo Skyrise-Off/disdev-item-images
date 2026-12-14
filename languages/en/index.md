@@ -28,7 +28,7 @@ cards_everyday:
       - /images/clothing/bandana.png
       - /images/clothing/hard_hat.png
       - /images/clothing/safety_vest.png
-    text: "Bandana · 3 items"
+    text: "Bandana, hard hat and safety vest · 3 items"
   - title: "Food"
     icon: food
     url: /food/

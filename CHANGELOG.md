@@ -11,8 +11,13 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 - French README (`README.fr.md`), generated with the English one by `node tools/build.js`.
 - README: direct link to any icon (`releases/latest/download/<item>.png`).
 
+### Fixed
+
+- Translations: the Clothing description lists the hard hat and the safety vest in every language (it only said "Bandana"); the search field and the theme credit in the sidebar are translated (they were English in every language).
+
 ### Changed
 
+- `tools/check-i18n.js` runs with `node tools/build.js` and fails on a missing text, a category, sub-group or filter label without translation, a text left in English, a missing page or a README.fr.md paragraph left in English.
 - Build tools: `tools/lib/pages.js` split into short functions (same pages, byte for byte), `tools/lib/readme.js` holds the texts of each language in one table.
 
 ### Removed

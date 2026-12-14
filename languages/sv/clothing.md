@@ -13,7 +13,7 @@ search_exclude: true
 
 # Kläder
 
-Bandana · 3 föremål. Klicka på en ikon för att se den stor. **Ladda ner PNG** ger inventarieikonen 256 × 256, **Full storlek** originalbilden.
+Bandana, skyddshjälm och varselväst · 3 föremål. Klicka på en ikon för att se den stor. **Ladda ner PNG** ger inventarieikonen 256 × 256, **Full storlek** originalbilden.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrera på namn…" aria-label="Filtrera på namn…"></div>
 

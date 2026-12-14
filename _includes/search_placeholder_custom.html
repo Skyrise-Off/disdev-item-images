@@ -1,0 +1,1 @@
+{%- assign current = site.data.languages | where: "code", page.lang | first -%}{%- unless current -%}{%- assign current = site.data.languages | first -%}{%- endunless -%}{{ current.search }}

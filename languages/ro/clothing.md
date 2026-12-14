@@ -13,7 +13,7 @@ search_exclude: true
 
 # Haine
 
-Bandana · 3 obiecte. Apasă pe o iconiță pentru a o vedea mare. **Descarcă PNG** oferă iconița de inventar 256 × 256, **Mărime completă** imaginea originală.
+Bandana, cască de protecție și vestă de siguranță · 3 obiecte. Apasă pe o iconiță pentru a o vedea mare. **Descarcă PNG** oferă iconița de inventar 256 × 256, **Mărime completă** imaginea originală.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrează după nume…" aria-label="Filtrează după nume…"></div>
 

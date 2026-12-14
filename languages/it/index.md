@@ -29,7 +29,7 @@ cards_everyday:
       - /images/clothing/bandana.png
       - /images/clothing/hard_hat.png
       - /images/clothing/safety_vest.png
-    text: "Bandana · 3 oggetti"
+    text: "Bandana, casco da cantiere e giubbotto di sicurezza · 3 oggetti"
   - title: "Cibo"
     icon: food
     url: /it/food/

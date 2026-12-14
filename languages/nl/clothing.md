@@ -13,7 +13,7 @@ search_exclude: true
 
 # Kleding
 
-Bandana · 3 items. Klik op een icoon om het groot te zien. **PNG downloaden** geeft het inventaricoon van 256 × 256, **Volledige grootte** de originele afbeelding.
+Bandana, bouwhelm en veiligheidsvest · 3 items. Klik op een icoon om het groot te zien. **PNG downloaden** geeft het inventaricoon van 256 × 256, **Volledige grootte** de originele afbeelding.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filteren op naam…" aria-label="Filteren op naam…"></div>
 

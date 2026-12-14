@@ -244,4 +244,4 @@ ${c.credits.map((line) => `- ${fill(line)}`).join('\n')}
 /** Every generated README: [file name, content]. */
 const readmes = () => Object.keys(COPY).map((lang) => [COPY[lang].file, readme(lang)]);
 
-module.exports = { readme, readmes };
+module.exports = { readme, readmes, COPY };

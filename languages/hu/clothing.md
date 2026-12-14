@@ -13,7 +13,7 @@ search_exclude: true
 
 # Ruházat
 
-Bandana · 3 tárgy. Kattints egy ikonra a nagyításhoz. **PNG letöltése**: a 256 × 256-os inventárikon, **Teljes méret**: az eredeti kép.
+Bandana, védősisak és láthatósági mellény · 3 tárgy. Kattints egy ikonra a nagyításhoz. **PNG letöltése**: a 256 × 256-os inventárikon, **Teljes méret**: az eredeti kép.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Szűrés név szerint…" aria-label="Szűrés név szerint…"></div>
 

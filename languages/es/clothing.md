@@ -13,7 +13,7 @@ search_exclude: true
 
 # Ropa
 
-Bandana · 3 objetos. Haz clic en un icono para verlo en grande. **Descargar PNG** da el icono de inventario 256 × 256, **Tamaño completo** la imagen original.
+Bandana, casco de obra y chaleco de seguridad · 3 objetos. Haz clic en un icono para verlo en grande. **Descargar PNG** da el icono de inventario 256 × 256, **Tamaño completo** la imagen original.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrar por nombre…" aria-label="Filtrar por nombre…"></div>
 

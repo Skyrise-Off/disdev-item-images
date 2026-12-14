@@ -13,7 +13,7 @@ search_exclude: true
 
 # Abbigliamento
 
-Bandana · 3 oggetti. Clicca su un’icona per vederla in grande. **Scarica PNG** dà l’icona d’inventario 256 × 256, **Dimensione originale** l’immagine originale.
+Bandana, casco da cantiere e giubbotto di sicurezza · 3 oggetti. Clicca su un’icona per vederla in grande. **Scarica PNG** dà l’icona d’inventario 256 × 256, **Dimensione originale** l’immagine originale.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtra per nome…" aria-label="Filtra per nome…"></div>
 

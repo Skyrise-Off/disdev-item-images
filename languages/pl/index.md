@@ -29,7 +29,7 @@ cards_everyday:
       - /images/clothing/bandana.png
       - /images/clothing/hard_hat.png
       - /images/clothing/safety_vest.png
-    text: "Bandana · 3 przedmiotów"
+    text: "Bandana, kask ochronny i kamizelka odblaskowa · 3 przedmiotów"
   - title: "Jedzenie"
     icon: food
     url: /pl/food/

@@ -29,7 +29,7 @@ cards_everyday:
       - /images/clothing/bandana.png
       - /images/clothing/hard_hat.png
       - /images/clothing/safety_vest.png
-    text: "Bandana · 3 genstande"
+    text: "Bandana, sikkerhedshjelm og sikkerhedsvest · 3 genstande"
   - title: "Mad"
     icon: food
     url: /da/food/

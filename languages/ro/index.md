@@ -29,7 +29,7 @@ cards_everyday:
       - /images/clothing/bandana.png
       - /images/clothing/hard_hat.png
       - /images/clothing/safety_vest.png
-    text: "Bandana · 3 obiecte"
+    text: "Bandana, cască de protecție și vestă de siguranță · 3 obiecte"
   - title: "Mâncare"
     icon: food
     url: /ro/food/

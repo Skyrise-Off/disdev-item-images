@@ -13,7 +13,7 @@ search_exclude: true
 
 # Tøj
 
-Bandana · 3 genstande. Klik på et ikon for at se det stort. **Hent PNG** giver inventarikonet i 256 × 256, **Fuld størrelse** det originale billede.
+Bandana, sikkerhedshjelm og sikkerhedsvest · 3 genstande. Klik på et ikon for at se det stort. **Hent PNG** giver inventarikonet i 256 × 256, **Fuld størrelse** det originale billede.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrér efter navn…" aria-label="Filtrér efter navn…"></div>
 

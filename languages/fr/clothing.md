@@ -13,7 +13,7 @@ search_exclude: true
 
 # Vêtements
 
-Bandana · 3 objets. Cliquez sur une icône pour l'agrandir. **Télécharger PNG** : l'icône 256 × 256 pour l'inventaire. **Grand format** : l'image d'origine.
+Bandana, casque de chantier et gilet de sécurité · 3 objets. Cliquez sur une icône pour l'agrandir. **Télécharger PNG** : l'icône 256 × 256 pour l'inventaire. **Grand format** : l'image d'origine.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrer par nom…" aria-label="Filtrer par nom…"></div>
 

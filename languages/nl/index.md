@@ -29,7 +29,7 @@ cards_everyday:
       - /images/clothing/bandana.png
       - /images/clothing/hard_hat.png
       - /images/clothing/safety_vest.png
-    text: "Bandana · 3 items"
+    text: "Bandana, bouwhelm en veiligheidsvest · 3 items"
   - title: "Eten"
     icon: food
     url: /nl/food/

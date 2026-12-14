@@ -13,7 +13,7 @@ search_exclude: true
 
 # Giysiler
 
-Bandana · 3 eşya. Büyük görmek için bir ikona tıklayın. **PNG indir** 256 × 256 envanter ikonunu, **Tam boyut** orijinal resmi verir.
+Bandana, koruyucu baret ve güvenlik yeleği · 3 eşya. Büyük görmek için bir ikona tıklayın. **PNG indir** 256 × 256 envanter ikonunu, **Tam boyut** orijinal resmi verir.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Ada göre filtrele…" aria-label="Ada göre filtrele…"></div>
 

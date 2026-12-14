@@ -29,7 +29,7 @@ cards_everyday:
       - /images/clothing/bandana.png
       - /images/clothing/hard_hat.png
       - /images/clothing/safety_vest.png
-    text: "Bandana · 3 objetos"
+    text: "Bandana, casco de obra y chaleco de seguridad · 3 objetos"
   - title: "Comida"
     icon: food
     url: /es/food/

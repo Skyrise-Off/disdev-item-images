@@ -13,7 +13,7 @@ search_exclude: true
 
 # Odzież
 
-Bandana · 3 przedmiotów. Kliknij ikonę, aby ją powiększyć. **Pobierz PNG** daje ikonę ekwipunku 256 × 256, **Pełny rozmiar** oryginalny obraz.
+Bandana, kask ochronny i kamizelka odblaskowa · 3 przedmiotów. Kliknij ikonę, aby ją powiększyć. **Pobierz PNG** daje ikonę ekwipunku 256 × 256, **Pełny rozmiar** oryginalny obraz.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtruj po nazwie…" aria-label="Filtruj po nazwie…"></div>
 

@@ -13,7 +13,7 @@ search_exclude: true
 
 # Oblečení
 
-Bandana · 3 předmětů. Klikněte na ikonu pro zvětšení. **Stáhnout PNG** dává ikonu inventáře 256 × 256, **Plná velikost** původní obrázek.
+Bandana, ochranná přilba a bezpečnostní vesta · 3 předmětů. Klikněte na ikonu pro zvětšení. **Stáhnout PNG** dává ikonu inventáře 256 × 256, **Plná velikost** původní obrázek.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrovat podle názvu…" aria-label="Filtrovat podle názvu…"></div>
 

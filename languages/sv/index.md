@@ -29,7 +29,7 @@ cards_everyday:
       - /images/clothing/bandana.png
       - /images/clothing/hard_hat.png
       - /images/clothing/safety_vest.png
-    text: "Bandana · 3 föremål"
+    text: "Bandana, skyddshjälm och varselväst · 3 föremål"
   - title: "Mat"
     icon: food
     url: /sv/food/

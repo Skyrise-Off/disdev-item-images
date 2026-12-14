@@ -13,7 +13,7 @@ search_exclude: true
 
 # Kleidung
 
-Bandana · 3 Items. Klicke auf ein Icon, um es groß zu sehen. **PNG herunterladen** liefert das Inventar-Icon 256 × 256, **Originalgröße** das Originalbild.
+Bandana, Schutzhelm und Warnweste · 3 Items. Klicke auf ein Icon, um es groß zu sehen. **PNG herunterladen** liefert das Inventar-Icon 256 × 256, **Originalgröße** das Originalbild.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Nach Namen filtern…" aria-label="Nach Namen filtern…"></div>
 
