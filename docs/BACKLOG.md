@@ -13,10 +13,6 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 
 | File name | Category | Brand and object | Logo check |
 |---|---|---|---|
-| `patriot_beer` | drink | Patriot Beer: Beer bottle (done, waiting for release) | [wiki](https://gta.fandom.com/wiki/Patriot_Beer) |
-| `benedict_beer` | drink | Benedict Light Beer: Beer bottle (done, waiting for release) | [wiki](https://gta.fandom.com/wiki/Benedict_Light_Beer) |
-| `dusche_gold_beer` | drink | Dusche Gold: Beer bottle (done, waiting for release) | [wiki](https://gta.fandom.com/wiki/Dusche_Gold) |
-| `stronzo_beer` | drink | Stronzo: Beer bottle (done, waiting for release) | [wiki](https://gta.fandom.com/wiki/Stronzo) |
 | `jakeys_lager` | drink | Jakey's Lager: Lager bottle | [wiki](https://gta.fandom.com/wiki/Jakey's_Lager) |
 | `barracho_beer` | drink | Cerveza Barracho: Beer bottle | [wiki](https://gta.fandom.com/wiki/Cerveza_Barracho) |
 | `am_beer` | drink | A.M. Beer: Beer bottle | [wiki](https://gta.fandom.com/wiki/A.M._Beer) |
@@ -30,9 +26,6 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 | `pm_tea` | drink | PM Tea: Iced tea bottle | [wiki](https://gta.fandom.com/wiki/PM_Tea) |
 | `orang_o_tang` | drink | Orang-O-Tang: Orange juice carton | [wiki](https://gta.fandom.com/wiki/Orang-O-Tang) |
 | `hercules_power_fuel` | drink | Hercules Power Fuel: Energy drink can | [wiki](https://gta.fandom.com/wiki/Hercules_Power_Fuel) |
-| `wigwam_burger` | food | Wigwam Burger: Burger in wrapper (done, waiting for release) | [wiki](https://gta.fandom.com/wiki/Wigwam_Burger) |
-| `cluckinbell_fries` | food | Cluckin' Bell: Fries carton (done, waiting for release) | [wiki](https://gta.fandom.com/wiki/Cluckin'_Bell_(HD_Universe)) |
-| `up_n_atom_fries` | food | Up-n-Atom Burger: Fries carton (done, waiting for release) | [wiki](https://gta.fandom.com/wiki/Up-n-Atom_Burger) |
 | `rusty_browns_donut_box` | food | Rusty Brown's Ring Donuts: Donut box | [wiki](https://gta.fandom.com/wiki/Rusty_Brown's_Ring_Donuts_(HD_Universe)) |
 | `dickies_bagel` | food | Dickies Bagels: Bagel in paper bag | [wiki](https://gta.fandom.com/wiki/Dickies_Bagels) |
 | `lucky_plucker_bucket` | food | Lucky Plucker: Chicken bucket | [wiki](https://gta.fandom.com/wiki/Lucky_Plucker) |

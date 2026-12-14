@@ -33,7 +33,7 @@ const SUBGROUPS = {
     ['jewelry', ['diamond_ring', 'gold_chain', 'pearl_necklace', 'crowex_watch', 'watch_silver', 'watch_box', 'watch_crate', 'sunglasses']],
   ],
   food: [
-    ['meals', ['burger', 'burgershot_burger', 'burgershot_fries', 'cluckinbell_bucket', 'hot_dog', 'pizza_this_pizza', 'taco_bomb_taco', 'up_n_atom_burger', 'sandwich', 'toasted_sandwich']],
+    ['meals', ['wigwam_burger', 'cluckinbell_fries', 'up_n_atom_fries', 'burger', 'burgershot_burger', 'burgershot_fries', 'cluckinbell_bucket', 'hot_dog', 'pizza_this_pizza', 'taco_bomb_taco', 'up_n_atom_burger', 'sandwich', 'toasted_sandwich']],
     ['snacks', ['donut', 'egochaser', 'energy_bar', 'meteorite_bar', 'phat_chips', 'ps_qs_candy']],
     ['fresh', ['apple', 'banana', 'orange', 'salad', 'raw_meat', 'steak', 'tomato', 'potato', 'carrot']],
     ['bakery', ['baguette', 'bread', 'cheese', 'egg_carton', 'apple_pie']],
@@ -42,7 +42,7 @@ const SUBGROUPS = {
     ['soft', ['water', 'raine_water', 'soda', 'ecola', 'sprunk', 'lemonade', 'junk_energy', 'burgershot_drink']],
     ['juice', ['grape_juice', 'orange_juice', 'milk', 'milkshake']],
     ['hot', ['coffee', 'bean_machine_coffee', 'tea']],
-    ['alcohol', ['beer_bottle', 'logger_beer', 'pisswasser', 'bleuterd_champagne', 'cherenkov_vodka', 'richards_whiskey', 'whiskey_bottle', 'wine_bottle', 'spirits_crate', 'cocktail']],
+    ['alcohol', ['patriot_beer', 'benedict_beer', 'dusche_gold_beer', 'stronzo_beer', 'beer_bottle', 'logger_beer', 'pisswasser', 'bleuterd_champagne', 'cherenkov_vodka', 'richards_whiskey', 'whiskey_bottle', 'wine_bottle', 'spirits_crate', 'cocktail']],
   ],
   medical: [
     ['firstaid', ['bandage', 'bandaid_box', 'gauze', 'first_aid_kit', 'medikit', 'tourniquet', 'splint', 'ice_pack']],

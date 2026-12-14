@@ -37,7 +37,7 @@ cards_everyday:
       - /images/food/burger.png
       - /images/food/apple.png
       - /images/food/donut.png
-    text: "Pasti e fast food / Snack e dolci / Cibo fresco / Panetteria e latticini · 30 oggetti"
+    text: "Pasti e fast food / Snack e dolci / Cibo fresco / Panetteria e latticini · 33 oggetti"
   - title: "Bevande"
     icon: drink
     url: /it/drink/
@@ -45,7 +45,7 @@ cards_everyday:
       - /images/drink/sprunk.png
       - /images/drink/coffee.png
       - /images/drink/wine_bottle.png
-    text: "Acqua e bibite / Succhi e latte / Bevande calde / Alcolici · 25 oggetti"
+    text: "Acqua e bibite / Succhi e latte / Bevande calde / Alcolici · 29 oggetti"
   - title: "Tabacco"
     icon: tobacco
     url: /it/tobacco/
@@ -150,7 +150,7 @@ Icone di oggetti gratuite per gli inventari FiveM.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**390** icone per **ox_inventory**, **qb-inventory** e qualsiasi inventario FiveM. PNG 256 × 256, sfondo trasparente, nome del file = nome dell’oggetto. Gratis con licenza CC0 1.0 (pubblico dominio), senza obbligo di attribuzione.
+**397** icone per **ox_inventory**, **qb-inventory** e qualsiasi inventario FiveM. PNG 256 × 256, sfondo trasparente, nome del file = nome dell’oggetto. Gratis con licenza CC0 1.0 (pubblico dominio), senza obbligo di attribuzione.
 
 Scegli una categoria o [sfoglia tutti gli oggetti]({{ '/it/all/' | relative_url }}). Clicca su un’icona per vederla in grande, scaricarla o copiare la definizione dell’oggetto per ox_inventory, QBCore o ESX.
 

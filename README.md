@@ -4,7 +4,7 @@
 
 # DisDev Item Images
 
-[![Icons](https://img.shields.io/badge/icons-390-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/all/)
+[![Icons](https://img.shields.io/badge/icons-397-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/all/)
 [![License](https://img.shields.io/badge/license-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
 [![Website](https://img.shields.io/badge/website-browse-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/)
 [![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
@@ -29,7 +29,7 @@
 
 ## What it is
 
-390 item icons, free for every FiveM server. They work with **ox_inventory**, **qb-inventory** and any inventory that shows PNG pictures.
+397 item icons, free for every FiveM server. They work with **ox_inventory**, **qb-inventory** and any inventory that shows PNG pictures.
 
 - **Ready for the inventory.** 256 × 256 PNG, transparent background, one file per item.
 - **Familiar names.** `weed_baggy.png`, `coke_brick.png`, `power_drill.png`, `car_key_pegassi.png`: the file name is the item name.
@@ -61,8 +61,8 @@
 | [**Keys: Generic keys**](https://skyrise-off.github.io/disdev-item-images/keys/generic/) | 24 | <img src="images/keys/generic/car_key_blue_rim.png" width="56" alt="car_key_blue_rim"> <img src="images/keys/generic/car_key_classic_red.png" width="56" alt="car_key_classic_red"> <img src="images/keys/generic/car_key_flip_black.png" width="56" alt="car_key_flip_black"> <img src="images/keys/generic/car_key_flip_chrome.png" width="56" alt="car_key_flip_chrome"> <img src="images/keys/generic/car_key_flip_green_tag.png" width="56" alt="car_key_flip_green_tag"> |
 | [**Documents**](https://skyrise-off.github.io/disdev-item-images/documents/) | 13 | <img src="images/documents/binder.png" width="56" alt="binder"> <img src="images/documents/clipboard.png" width="56" alt="clipboard"> <img src="images/documents/driver_license.png" width="56" alt="driver_license"> <img src="images/documents/id_card.png" width="56" alt="id_card"> <img src="images/documents/lottery_ticket.png" width="56" alt="lottery_ticket"> |
 | [**Clothing**](https://skyrise-off.github.io/disdev-item-images/clothing/) | 3 | <img src="images/clothing/bandana.png" width="56" alt="bandana"> <img src="images/clothing/hard_hat.png" width="56" alt="hard_hat"> <img src="images/clothing/safety_vest.png" width="56" alt="safety_vest"> |
-| [**Food**](https://skyrise-off.github.io/disdev-item-images/food/) | 30 | <img src="images/food/apple.png" width="56" alt="apple"> <img src="images/food/apple_pie.png" width="56" alt="apple_pie"> <img src="images/food/baguette.png" width="56" alt="baguette"> <img src="images/food/banana.png" width="56" alt="banana"> <img src="images/food/bread.png" width="56" alt="bread"> |
-| [**Drinks**](https://skyrise-off.github.io/disdev-item-images/drink/) | 25 | <img src="images/drink/bean_machine_coffee.png" width="56" alt="bean_machine_coffee"> <img src="images/drink/beer_bottle.png" width="56" alt="beer_bottle"> <img src="images/drink/bleuterd_champagne.png" width="56" alt="bleuterd_champagne"> <img src="images/drink/burgershot_drink.png" width="56" alt="burgershot_drink"> <img src="images/drink/cherenkov_vodka.png" width="56" alt="cherenkov_vodka"> |
+| [**Food**](https://skyrise-off.github.io/disdev-item-images/food/) | 33 | <img src="images/food/apple.png" width="56" alt="apple"> <img src="images/food/apple_pie.png" width="56" alt="apple_pie"> <img src="images/food/baguette.png" width="56" alt="baguette"> <img src="images/food/banana.png" width="56" alt="banana"> <img src="images/food/bread.png" width="56" alt="bread"> |
+| [**Drinks**](https://skyrise-off.github.io/disdev-item-images/drink/) | 29 | <img src="images/drink/bean_machine_coffee.png" width="56" alt="bean_machine_coffee"> <img src="images/drink/beer_bottle.png" width="56" alt="beer_bottle"> <img src="images/drink/benedict_beer.png" width="56" alt="benedict_beer"> <img src="images/drink/bleuterd_champagne.png" width="56" alt="bleuterd_champagne"> <img src="images/drink/burgershot_drink.png" width="56" alt="burgershot_drink"> |
 | [**Tobacco**](https://skyrise-off.github.io/disdev-item-images/tobacco/) | 5 | <img src="images/tobacco/cigarette_carton.png" width="56" alt="cigarette_carton"> <img src="images/tobacco/cigarette_pack.png" width="56" alt="cigarette_pack"> <img src="images/tobacco/debonaire_cigarettes.png" width="56" alt="debonaire_cigarettes"> <img src="images/tobacco/lighter.png" width="56" alt="lighter"> <img src="images/tobacco/redwood_cigarettes.png" width="56" alt="redwood_cigarettes"> |
 | [**Medical**](https://skyrise-off.github.io/disdev-item-images/medical/) | 27 | <img src="images/medical/bandage.png" width="56" alt="bandage"> <img src="images/medical/bandaid_box.png" width="56" alt="bandaid_box"> <img src="images/medical/blood_bag.png" width="56" alt="blood_bag"> <img src="images/medical/crutch.png" width="56" alt="crutch"> <img src="images/medical/defibrillator.png" width="56" alt="defibrillator"> |
 | [**Tools**](https://skyrise-off.github.io/disdev-item-images/tools/) | 53 | <img src="images/tools/angle_grinder.png" width="56" alt="angle_grinder"> <img src="images/tools/armor_vest.png" width="56" alt="armor_vest"> <img src="images/tools/axe.png" width="56" alt="axe"> <img src="images/tools/bolt_cutters.png" width="56" alt="bolt_cutters"> <img src="images/tools/brake_disc.png" width="56" alt="brake_disc"> |
