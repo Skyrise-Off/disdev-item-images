@@ -9,37 +9,17 @@ Icons we want to add next, most used first. Names follow ox_inventory, ESX and Q
 
 Want one of these faster, or one that is missing? [Request an icon](https://github.com/Skyrise-Off/disdev-item-images/issues/new?template=request-icon.yml).
 
-## Priority 3: crafting, mining, fishing, hunting
+## Next: common job and server items
 
 | File name | Category | Object |
 |---|---|---|
-| `glass_pane` | packaging | Sheet of glass |
-| `rubber` | packaging | Block of rubber |
-| `hunting_knife` | tools | Hunting knife |
-| `animal_pelt` | fishing | Animal pelt |
-| `raw_meat` | food | Raw game meat |
-
-## Priority 4: vehicles, electronics, documents, clothing
-
-| File name | Category | Object |
-|---|---|---|
-| `toolbox` | tools | Red metal toolbox |
-| `spark_plug` | tools | Spark plug |
-| `brake_pads` | tools | Brake pad set |
-| `nitrous_bottle` | tools | Nitrous bottle |
-| `microphone` | electronics | Handheld microphone |
-| `radio_scanner` | electronics | Radio scanner |
-| `usb_stick` | electronics | Plain USB flash drive |
-| `lottery_ticket` | documents | Scratch ticket |
-| `passport` | documents | Passport booklet |
-| `sticky_note` | documents | Sticky note |
-| `weapon_license` | documents | Firearm license card |
-| `sunglasses` | valuables | Sunglasses |
-| `gloves` | packaging | Pair of work gloves |
-| `balaclava` | packaging | Black balaclava |
-| `thermite` | tools | Thermite charge |
-| `suppressor` | ammo-forensics | Generic suppressor |
-| `weapon_scope` | ammo-forensics | Rifle scope |
+| `keycard` | electronics | Security access card on a lanyard |
+| `diving_gear` | tools | Scuba tank and mask |
+| `markedbills` | valuables | Banded stack of marked bills |
+| `cleaningkit` | tools | Car cleaning kit (bucket, sponge, spray) |
+| `walking_cane` | medical | Walking cane |
+| `harness` | tools | Racing seat harness |
+| `umbrella` | packaging | Closed black umbrella |
 
 ## Rules for every icon
 
@@ -47,4 +27,4 @@ Same as `CONTRIBUTING.md`: 256 x 256 PNG, real transparent background, one objec
 
 ## Skipped
 
-The image generator refused these, so they stay open for a hand-made version: `shotgun_ammo`, `rifle_ammo` (boxes of ammunition for long guns).
+The image generator refused these, so they stay open for a hand-made version: `shotgun_ammo`, `rifle_ammo` (boxes of ammunition for long guns), `thermite` (thermite charge), `suppressor`, `weapon_scope` (weapon accessories).

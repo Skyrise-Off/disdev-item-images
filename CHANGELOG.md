@@ -6,6 +6,19 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-12-14
+
+### Added
+
+- 19 icons, each with its full-size picture:
+- Tools (5): `hunting_knife`, `toolbox`, `spark_plug`, `brake_pads`, `nitrous_bottle`.
+- Electronics (3): `microphone`, `radio_scanner`, `usb_stick`.
+- Documents (4): `lottery_ticket`, `passport`, `sticky_note`, `weapon_license`.
+- Packaging (4): `glass_pane`, `rubber`, `gloves`, `balaclava`.
+- Fishing and hunting (1): `animal_pelt`.
+- Food (1): `raw_meat`.
+- Money and valuables (1): `sunglasses`.
+
 ## [2.0.0] - 2026-12-14
 
 ### Changed (breaking: image paths)

@@ -23,30 +23,30 @@ cards:
     url: /sv/packaging/
     image: /assets/art/categories/packaging.webp
     fit: art
-    text: "Påsar, sträckfilm, presenning och lådor · 9 föremål"
+    text: "Påsar, sträckfilm, presenning och lådor · 13 föremål"
   - title: "Verktyg"
     icon: tools
     url: /sv/tools/
     image: /assets/art/categories/tools.webp
     fit: art
-    text: "Borrmaskin, dyrkset, reparationssats och bensindunk · 14 föremål"
+    text: "Borrmaskin, dyrkset, reparationssats och bensindunk · 19 föremål"
   - title: "Elektronik"
     icon: electronics
     url: /sv/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Telefoner, radioapparater, surfplattor och hackningsenheter · 17 föremål"
+    text: "Telefoner, radioapparater, surfplattor och hackningsenheter · 20 föremål"
   - title: "Pengar och värdesaker"
     icon: valuables
     url: /sv/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Kontanter, guldtacka, pengaväska, diamant, smycken och klocka · 12 föremål"
+    text: "Kontanter, guldtacka, pengaväska, diamant, smycken och klocka · 13 föremål"
   - title: "Mat"
     icon: food
     url: /sv/food/
     image: /images/food/burger.png
-    text: "Hamburgare, smörgåsar, frukt, snacks och kött · 18 föremål"
+    text: "Hamburgare, smörgåsar, frukt, snacks och kött · 19 föremål"
   - title: "Dryck"
     icon: drink
     url: /sv/drink/
@@ -61,12 +61,12 @@ cards:
     icon: documents
     url: /sv/documents/
     image: /images/documents/id_card.png
-    text: "ID-kort, körkort och plånbok · 4 föremål"
+    text: "ID-kort, körkort och plånbok · 8 föremål"
   - title: "Fiske och jakt"
     icon: fishing
     url: /sv/fishing/
     image: /images/fishing/fishingrod.png
-    text: "Fiskespö, fisk, nät och bete · 4 föremål"
+    text: "Fiskespö, fisk, nät och bete · 5 föremål"
   - title: "Gruvdrift och råvaror"
     icon: mining
     url: /sv/mining/
@@ -102,7 +102,7 @@ Gratis föremålsikoner för FiveM-inventarier.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**267** ikoner för **ox_inventory**, **qb-inventory** och alla FiveM-inventarier. PNG 256 × 256, transparent bakgrund, filnamn = föremålets namn. Gratis under CC0 1.0 (allmän egendom), ingen namngivning krävs.
+**286** ikoner för **ox_inventory**, **qb-inventory** och alla FiveM-inventarier. PNG 256 × 256, transparent bakgrund, filnamn = föremålets namn. Gratis under CC0 1.0 (allmän egendom), ingen namngivning krävs.
 
 Välj en kategori eller [bläddra bland alla föremål]({{ '/sv/all/' | relative_url }}). Klicka på en ikon för att se den stor, ladda ner den eller kopiera föremålsdefinitionen för ox_inventory, QBCore eller ESX.
 
