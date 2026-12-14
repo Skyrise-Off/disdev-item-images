@@ -17,9 +17,7 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
-| 2 | `advancedlockpick` | `tools` · Break-in and security | electric lockpick gun, black and chrome body, thin steel pick at the tip |  |  |
 | 32 | `battering_ram` | `tools` · Break-in and security | black steel door battering ram with two handles |  |  |
-| 33 | `grappling_hook` | `tools` · Break-in and security | black folding grappling hook with a coil of rope |  |  |
 | 37 | `sledgehammer` | `tools` · Hand tools | sledgehammer, long wooden handle, heavy black steel head |  |  |
 | 38 | `ladder` | `tools` · Paint and site work | folding aluminum step ladder |  |  |
 | 39 | `bucket` | `tools` · Paint and site work | empty galvanized steel bucket with a wire handle |  |  |
@@ -621,4 +619,4 @@ Same as `CONTRIBUTING.md`: 256 x 256 PNG, real transparent background, one objec
 
 ## Skipped
 
-The image generator refused these: `shotgun_ammo`, `rifle_ammo`, `thermite`, `suppressor`, `weapon_scope`, `spike_strip`.
+The image generator refused these: `shotgun_ammo`, `rifle_ammo`, `thermite`, `suppressor`, `weapon_scope`, `spike_strip`, `advancedlockpick` (refused as an illicit-activity tool, 14/12), `grappling_hook` (same reason, 14/12).
