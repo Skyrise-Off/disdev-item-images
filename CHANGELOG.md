@@ -131,7 +131,8 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 - Website in 14 languages: live filter, categories, large preview, downloads and item definitions for ox_inventory, QBCore and ESX, dark and light themes.
 - Release downloads: every icon in one zip, every full-size picture in another.
 
-[Unreleased]: https://github.com/Skyrise-Off/disdev-item-images/compare/v2.1.0...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/disdev-item-images/compare/v2.2.0...HEAD
+[2.2.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v2.1.0...v2.2.0
 [2.1.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v2.0.0...v2.1.0
 [2.0.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v1.5.0...v2.0.0
 [1.5.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v1.4.0...v1.5.0
