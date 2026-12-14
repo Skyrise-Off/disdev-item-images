@@ -18,11 +18,9 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
 | 2 | `advancedlockpick` | `tools` · Break-in and security | electric lockpick gun, black and chrome body, thin steel pick at the tip |  |  |
-| 30 | `slim_jim` | `tools` · Break-in and security | long thin flat steel car door opener with a hooked end, black grip |  |  |
 | 31 | `glass_cutter` | `tools` · Break-in and security | glass cutter with a brass handle and a small cutting wheel |  |  |
 | 32 | `battering_ram` | `tools` · Break-in and security | black steel door battering ram with two handles |  |  |
 | 33 | `grappling_hook` | `tools` · Break-in and security | black folding grappling hook with a coil of rope |  |  |
-| 34 | `duct_tape` | `tools` · Paint and site work | roll of silver duct tape, loose end hanging |  |  |
 | 35 | `utility_knife` | `tools` · Hand tools | yellow box cutter with the blade out |  |  |
 | 36 | `chainsaw` | `tools` · Power tools and welding | orange and black chainsaw with a steel guide bar |  |  |
 | 37 | `sledgehammer` | `tools` · Hand tools | sledgehammer, long wooden handle, heavy black steel head |  |  |
