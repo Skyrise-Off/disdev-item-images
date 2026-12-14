@@ -6,9 +6,18 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-14
+
 ### Added
 
-- 3 icons, each with its full-size picture: `armor_vest` (tools), `first_aid_kit` (medical), `binoculars` (electronics).
+- 17 everyday icons, each with its full-size picture, named after the default items of ox_inventory, ESX and QBCore where one exists:
+- Tools (7): `armor_vest`, `crowbar`, `flashlight`, `hammer`, `wrench`, `screwdriver_set`, `parachute`.
+- Medical (3): `first_aid_kit`, `syringe`, `pill_bottle`.
+- Electronics (1): `binoculars`.
+- Packaging (1): `paper_bag`.
+- Valuables (2): `gold_chain`, `casino_chips`.
+- Ammo and forensics (2): `pistol_ammo`, `evidence_bag_empty`.
+- Drugs, weed (1): `joint`.
 
 ## [1.2.0] - 2026-12-13
 

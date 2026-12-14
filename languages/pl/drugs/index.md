@@ -5,8 +5,8 @@ cards:
   - title: "Weed"
     icon: weed
     url: /pl/drugs/weed/
-    image: /images/drugs/weed/weed_baggy.png
-    text: "Nasiona, susz, kostki i woreczki · 5 przedmiotów"
+    image: /images/drugs/weed/joint.png
+    text: "Nasiona, susz, kostki i woreczki · 6 przedmiotów"
   - title: "Kokaina"
     icon: cocaine
     url: /pl/drugs/cocaine/

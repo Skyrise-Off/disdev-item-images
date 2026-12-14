@@ -17,19 +17,19 @@ cards:
     url: /ro/drugs/
     image: /assets/art/categories/drugs.webp
     fit: art
-    text: "Weed, cocaină și meth, de la sămânță la punguță · 22 obiecte"
+    text: "Weed, cocaină și meth, de la sămânță la punguță · 23 obiecte"
   - title: "Ambalaje"
     icon: packaging
     url: /ro/packaging/
     image: /assets/art/categories/packaging.webp
     fit: art
-    text: "Punguțe, folie stretch, prelată și cutii · 5 obiecte"
+    text: "Punguțe, folie stretch, prelată și cutii · 6 obiecte"
   - title: "Unelte"
     icon: tools
     url: /ro/tools/
     image: /assets/art/categories/tools.webp
     fit: art
-    text: "Bormașină, set de șperacle, trusă de reparații și canistră · 5 obiecte"
+    text: "Bormașină, set de șperacle, trusă de reparații și canistră · 11 obiecte"
   - title: "Electronice"
     icon: electronics
     url: /ro/electronics/
@@ -41,7 +41,7 @@ cards:
     url: /ro/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Numerar, lingou de aur, geantă de bani, diamant, bijuterii și ceas · 10 obiecte"
+    text: "Numerar, lingou de aur, geantă de bani, diamant, bijuterii și ceas · 12 obiecte"
   - title: "Mâncare și băutură"
     icon: food-drink
     url: /ro/food-drink/
@@ -51,7 +51,7 @@ cards:
     icon: medical
     url: /ro/medical/
     image: /images/medical/medikit.png
-    text: "Bandaj, trusă medicală și analgezice · 4 obiecte"
+    text: "Bandaj, trusă medicală și analgezice · 6 obiecte"
   - title: "Documente"
     icon: documents
     url: /ro/documents/
@@ -77,7 +77,7 @@ cards:
     url: /ro/ammo-forensics/
     image: /assets/art/categories/ammo-forensics.webp
     fit: art
-    text: "Tuburi de cartuș după calibru și pungă de probe · 10 obiecte"
+    text: "Tuburi de cartuș după calibru și pungă de probe · 12 obiecte"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
@@ -92,7 +92,7 @@ Iconițe gratuite de obiecte pentru inventarele FiveM.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**212** iconițe pentru **ox_inventory**, **qb-inventory** și orice inventar FiveM. PNG 256 × 256, fundal transparent, numele fișierului = numele obiectului. Gratuite sub licența CC0 1.0 (domeniu public), fără atribuire obligatorie.
+**226** iconițe pentru **ox_inventory**, **qb-inventory** și orice inventar FiveM. PNG 256 × 256, fundal transparent, numele fișierului = numele obiectului. Gratuite sub licența CC0 1.0 (domeniu public), fără atribuire obligatorie.
 
 Alege o categorie sau [vezi toate obiectele]({{ '/ro/all/' | relative_url }}). Apasă pe o iconiță pentru a o vedea mare, a o descărca sau a copia definiția obiectului pentru ox_inventory, QBCore sau ESX.
 

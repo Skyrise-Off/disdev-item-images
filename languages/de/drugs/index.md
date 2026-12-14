@@ -5,8 +5,8 @@ cards:
   - title: "Weed"
     icon: weed
     url: /de/drugs/weed/
-    image: /images/drugs/weed/weed_baggy.png
-    text: "Samen, Blüten, Blöcke und Tütchen · 5 Items"
+    image: /images/drugs/weed/joint.png
+    text: "Samen, Blüten, Blöcke und Tütchen · 6 Items"
   - title: "Kokain"
     icon: cocaine
     url: /de/drugs/cocaine/

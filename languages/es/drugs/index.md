@@ -5,8 +5,8 @@ cards:
   - title: "Weed"
     icon: weed
     url: /es/drugs/weed/
-    image: /images/drugs/weed/weed_baggy.png
-    text: "Semillas, cogollos, ladrillos y bolsitas · 5 objetos"
+    image: /images/drugs/weed/joint.png
+    text: "Semillas, cogollos, ladrillos y bolsitas · 6 objetos"
   - title: "Cocaína"
     icon: cocaine
     url: /es/drugs/cocaine/

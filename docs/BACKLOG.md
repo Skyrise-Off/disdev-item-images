@@ -13,22 +13,9 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 
 | File name | Category | Object |
 |---|---|---|
-| `screwdriver_set` | tools | Screwdriver set (QB `screwdriverset`) |
-| `crowbar` | tools | Crowbar |
-| `hammer` | tools | Claw hammer |
-| `wrench` | tools | Open-end wrench |
-| `flashlight` | tools | Handheld torch |
 | `laptop` | electronics | Closed grey laptop |
-| `parachute` | tools | Packed parachute backpack |
-| `paper_bag` | packaging | Brown paper bag (ox `paperbag`) |
-| `gold_chain` | valuables | Gold chain necklace (QB `goldchain`) |
-| `casino_chips` | valuables | Stack of casino chips |
-| `pistol_ammo` | ammo-forensics | Box of pistol ammunition |
 | `rifle_ammo` | ammo-forensics | Box of rifle ammunition |
-| `shotgun_ammo` | ammo-forensics | Box of shotgun shells |
 | `smg_ammo` | ammo-forensics | Box of submachine gun ammunition |
-| `evidence_bag_empty` | ammo-forensics | Empty clear evidence bag |
-| `joint` | drugs/weed | Rolled joint |
 | `rolling_paper` | drugs/weed | Pack of rolling papers |
 
 ## Priority 2: food, drink and medical
@@ -45,9 +32,7 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 | `whiskey_bottle` | food-drink | Generic whiskey bottle |
 | `milk` | food-drink | Milk carton |
 | `orange_juice` | food-drink | Juice carton |
-| `syringe` | medical | Syringe |
 | `epinephrine_pen` | medical | Auto-injector |
-| `pill_bottle` | medical | Amber pill bottle |
 | `blood_bag` | medical | Blood bag |
 | `gauze` | medical | Roll of gauze |
 | `tourniquet` | medical | Tourniquet |
@@ -111,3 +96,7 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 ## Rules for every icon
 
 Same as `CONTRIBUTING.md`: 256 x 256 PNG, real transparent background, one object, no text, no real-world brand, generic English snake_case name without prefix, full-size picture in `sources/`.
+
+## Skipped
+
+The image generator refused these, so they stay open for a hand-made version: `shotgun_ammo`, `rifle_ammo` (boxes of ammunition for long guns).

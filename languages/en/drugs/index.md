@@ -7,8 +7,8 @@ cards:
   - title: "Weed"
     icon: weed
     url: /drugs/weed/
-    image: /images/drugs/weed/weed_baggy.png
-    text: "Seeds, buds, bricks and baggies · 5 items"
+    image: /images/drugs/weed/joint.png
+    text: "Seeds, buds, bricks and baggies · 6 items"
   - title: "Cocaine"
     icon: cocaine
     url: /drugs/cocaine/

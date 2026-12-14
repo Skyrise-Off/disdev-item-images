@@ -5,8 +5,8 @@ cards:
   - title: "Weed"
     icon: weed
     url: /nl/drugs/weed/
-    image: /images/drugs/weed/weed_baggy.png
-    text: "Zaden, toppen, blokken en zakjes · 5 items"
+    image: /images/drugs/weed/joint.png
+    text: "Zaden, toppen, blokken en zakjes · 6 items"
   - title: "Cocaïne"
     icon: cocaine
     url: /nl/drugs/cocaine/

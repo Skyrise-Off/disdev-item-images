@@ -5,8 +5,8 @@ cards:
   - title: "Weed"
     icon: weed
     url: /fr/drugs/weed/
-    image: /images/drugs/weed/weed_baggy.png
-    text: "Graines, têtes, briques et sachets · 5 objets"
+    image: /images/drugs/weed/joint.png
+    text: "Graines, têtes, briques et sachets · 6 objets"
   - title: "Cocaïne"
     icon: cocaine
     url: /fr/drugs/cocaine/

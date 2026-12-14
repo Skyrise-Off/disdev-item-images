@@ -5,8 +5,8 @@ cards:
   - title: "Weed"
     icon: weed
     url: /pt-br/drugs/weed/
-    image: /images/drugs/weed/weed_baggy.png
-    text: "Sementes, buds, tijolos e saquinhos · 5 itens"
+    image: /images/drugs/weed/joint.png
+    text: "Sementes, buds, tijolos e saquinhos · 6 itens"
   - title: "Cocaína"
     icon: cocaine
     url: /pt-br/drugs/cocaine/

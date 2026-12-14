@@ -5,8 +5,8 @@ cards:
   - title: "Weed"
     icon: weed
     url: /da/drugs/weed/
-    image: /images/drugs/weed/weed_baggy.png
-    text: "Frø, toppe, blokke og poser · 5 genstande"
+    image: /images/drugs/weed/joint.png
+    text: "Frø, toppe, blokke og poser · 6 genstande"
   - title: "Kokain"
     icon: cocaine
     url: /da/drugs/cocaine/

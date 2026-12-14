@@ -5,8 +5,8 @@ cards:
   - title: "Weed"
     icon: weed
     url: /tr/drugs/weed/
-    image: /images/drugs/weed/weed_baggy.png
-    text: "Tohumlar, tomurcuklar, kalıplar ve poşetler · 5 eşya"
+    image: /images/drugs/weed/joint.png
+    text: "Tohumlar, tomurcuklar, kalıplar ve poşetler · 6 eşya"
   - title: "Kokain"
     icon: cocaine
     url: /tr/drugs/cocaine/
