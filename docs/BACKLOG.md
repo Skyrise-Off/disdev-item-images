@@ -18,14 +18,6 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
 | 2 | `advancedlockpick` | `tools` · Break-in and security | electric lockpick gun, black and chrome body, thin steel pick at the tip |  |  |
-| 22 | `coolant` | `tools` · Vehicle and mechanics | translucent plastic jug of bright green engine coolant, plain cap, no label |  |  |
-| 23 | `brake_fluid` | `tools` · Vehicle and mechanics | small white plastic bottle of brake fluid, yellow cap, no label |  |  |
-| 24 | `spray_gun` | `tools` · Vehicle and mechanics | car paint spray gun, silver metal body, clear paint cup on top |  |  |
-| 25 | `body_repair_kit` | `tools` · Vehicle and mechanics | open plastic case with a tin of body filler, spreaders and sandpaper |  |  |
-| 26 | `tow_strap` | `tools` · Vehicle and mechanics | rolled yellow tow strap with two steel hooks |  |  |
-| 27 | `wheel_clamp` | `tools` · Vehicle and mechanics | yellow steel wheel clamp with a lock |  |  |
-| 28 | `gas_bottle` | `tools` · Vehicle and mechanics | small blue refillable gas bottle with a brass valve |  |  |
-| 29 | `sandpaper` | `tools` · Vehicle and mechanics | small stack of sandpaper sheets, brown and grey grit |  |  |
 | 30 | `slim_jim` | `tools` · Break-in and security | long thin flat steel car door opener with a hooked end, black grip |  |  |
 | 31 | `glass_cutter` | `tools` · Break-in and security | glass cutter with a brass handle and a small cutting wheel |  |  |
 | 32 | `battering_ram` | `tools` · Break-in and security | black steel door battering ram with two handles |  |  |
