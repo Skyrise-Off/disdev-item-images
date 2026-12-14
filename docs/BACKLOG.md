@@ -13,25 +13,7 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 
 | File name | Category | Object |
 |---|---|---|
-| `spirits_crate` | drink | Wooden crate of spirits bottles |
-| `tools_crate` | tools | Crate of hand tools |
-| `electronic_kit` | electronics | Electronics repair kit (the generator asked for a reference image twice, try another wording) |
-| `bandana` | packaging | Folded plain bandana |
-| `sleeping_bag` | packaging | Rolled sleeping bag |
-| `tent` | packaging | Small folded camping tent bag |
-| `rope_coil` | restraints | Coil of nylon rope |
-| `chain` | tools | Heavy steel chain |
-| `hose` | tools | Garden hose coil |
-| `paint_roller` | tools | Paint roller |
-| `paint_bucket` | tools | Bucket of paint, plain |
-| `saw` | tools | Hand saw |
-| `wire_cutters` | tools | Wire cutters |
-| `tape_measure` | tools | Tape measure |
-| `welding_mask` | tools | Welding mask |
-| `pill_blister` | medical | Blister pack of pills, plain |
-| `bandaid_box` | medical | Box of adhesive plasters, plain |
-| `hot_dog_bun` | food | Plain bun |
-| `apple_pie` | food | Slice of apple pie |
+| `hot_dog_bun` | food | Plain bun (the hot dog with sausage already exists as `hot_dog`) |
 | `salad` | food | Bowl of salad |
 | `orange` | food | Orange |
 | `milkshake` | drink | Milkshake glass |

@@ -23,45 +23,45 @@ cards:
     url: /pt-br/packaging/
     image: /assets/art/categories/packaging.webp
     fit: art
-    text: "Saquinhos, filme stretch, lona e caixas · 16 itens"
+    text: "Saquinhos, filme stretch, lona e caixas · 20 itens"
   - title: "Ferramentas"
     icon: tools
     url: /pt-br/tools/
     image: /assets/art/categories/tools.webp
     fit: art
-    text: "Furadeira, kit de gazuas, kit de reparo e galão de gasolina · 35 itens"
+    text: "Furadeira, kit de gazuas, kit de reparo e galão de gasolina · 46 itens"
   - title: "Eletrônicos"
     icon: electronics
     url: /pt-br/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Celulares, rádios, tablets e dispositivos de hacking · 24 itens"
+    text: "Celulares, rádios, tablets e dispositivos de hacking · 25 itens"
   - title: "Dinheiro e valores"
     icon: valuables
     url: /pt-br/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Dinheiro, barra de ouro, bolsa de dinheiro, diamante, joias e relógio · 18 itens"
+    text: "Dinheiro, barra de ouro, bolsa de dinheiro, diamante, joias e relógio · 19 itens"
   - title: "Comida"
     icon: food
     url: /pt-br/food/
     image: /images/food/burger.png
-    text: "Hambúrgueres, sanduíches, frutas, lanches e carne · 24 itens"
+    text: "Hambúrgueres, sanduíches, frutas, lanches e carne · 25 itens"
   - title: "Bebidas"
     icon: drink
     url: /pt-br/drink/
     image: /images/drink/sprunk.png
-    text: "Água, refrigerante, café, suco, cerveja, vinho e destilados · 22 itens"
+    text: "Água, refrigerante, café, suco, cerveja, vinho e destilados · 23 itens"
   - title: "Médico"
     icon: medical
     url: /pt-br/medical/
     image: /images/medical/medikit.png
-    text: "Bandagem, kit médico e analgésicos · 21 itens"
+    text: "Bandagem, kit médico e analgésicos · 23 itens"
   - title: "Documentos"
     icon: documents
     url: /pt-br/documents/
     image: /images/documents/id_card.png
-    text: "RG, carteira de motorista e carteira · 12 itens"
+    text: "RG, carteira de motorista e carteira · 13 itens"
   - title: "Pesca e caça"
     icon: fishing
     url: /pt-br/fishing/
@@ -102,7 +102,7 @@ cards:
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**346** ícones para **ox_inventory**, **qb-inventory** e qualquer inventário de FiveM. PNG 256 × 256, fundo transparente, nome do arquivo = nome do item. Grátis sob CC0 1.0 (domínio público), sem crédito obrigatório.
+**368** ícones para **ox_inventory**, **qb-inventory** e qualquer inventário de FiveM. PNG 256 × 256, fundo transparente, nome do arquivo = nome do item. Grátis sob CC0 1.0 (domínio público), sem crédito obrigatório.
 
 Escolha uma categoria ou [veja todos os itens]({{ '/pt-br/all/' | relative_url }}). Clique em um ícone para vê-lo grande, baixá-lo ou copiar a definição do item para ox_inventory, QBCore ou ESX.
 

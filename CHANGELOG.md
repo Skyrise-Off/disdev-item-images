@@ -6,6 +6,21 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+## [2.5.0] - 2026-12-14
+
+### Added
+
+- 23 icons, each with its full-size picture:
+- Tools (11): `tools_crate`, `tent`, `rope_coil`, `chain`, `hose`, `paint_roller`, `paint_bucket`, `saw`, `wire_cutters`, `tape_measure`, `welding_mask`.
+- Packaging (3): `clothes_box`, `car_parts_box`, `sleeping_bag`.
+- Electronics (2): `electronic_kit`, `electronics_box`.
+- Medical (2): `pill_blister`, `bandaid_box`.
+- Drink (1): `spirits_crate`.
+- Documents (1): `shipping_manifest`.
+- Valuables (1): `watch_crate`.
+- Clothing (1): `bandana`.
+- Food (1): `apple_pie`.
+
 ## [2.4.0] - 2026-12-14
 
 ### Added
