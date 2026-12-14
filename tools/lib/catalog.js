@@ -32,23 +32,26 @@ const STATS = [
 ];
 
 // Category tree. The slug is the folder under images/, the page address and the icon id in assets/icons/sprite.svg.
-// icon = item shown on the category card until an illustration is added in assets/art/categories/<slug>.webp (or .png).
+// featured = the 3 icons shown side by side on the category card (path under images/<slug>/, without .png). Without it: the first 3 icons of the folder.
 const CATEGORIES = [
-  { slug: 'keys', icon: 'car/car_key_pegassi', children: ['car', 'motorcycle', 'boat', 'aircraft', 'generic'].map((slug) => ({ slug })) },
-  { slug: 'drugs', icon: 'weed/weed_baggy', children: ['weed', 'cocaine', 'meth', 'lab-supplies'].map((slug) => ({ slug })) },
-  { slug: 'packaging', icon: 'empty_baggies' },
-  { slug: 'tools', icon: 'power_drill' },
-  { slug: 'electronics', icon: 'tablet_yellow' },
-  { slug: 'valuables', icon: 'diamond' },
-  { slug: 'food', icon: 'burger' },
-  { slug: 'drink', icon: 'sprunk' },
-  { slug: 'medical', icon: 'medikit' },
-  { slug: 'documents', icon: 'id_card' },
-  { slug: 'fishing', icon: 'fishingrod' },
-  { slug: 'mining', icon: 'pickaxe' },
-  { slug: 'restraints', icon: 'handcuffs' },
-  { slug: 'tobacco', icon: 'cigarette_pack' },
-  { slug: 'ammo-forensics', icon: 'casing_9mm' },
+  // Everyday
+  { slug: 'keys', featured: ['car/car_key_pegassi', 'motorcycle/motorcycle_key_dinka', 'boat/boat_key_dinka'], children: ['car', 'motorcycle', 'boat', 'aircraft', 'generic'].map((slug) => ({ slug })) },
+  { slug: 'documents', featured: ['id_card', 'passport', 'driver_license'] },
+  { slug: 'food', featured: ['burger', 'apple', 'donut'] },
+  { slug: 'drink', featured: ['sprunk', 'coffee', 'wine_bottle'] },
+  { slug: 'tobacco', featured: ['cigarette_pack', 'lighter', 'cigarette_carton'] },
+  { slug: 'medical', featured: ['medikit', 'bandage', 'syringe'] },
+  // Jobs and tools
+  { slug: 'tools', featured: ['power_drill', 'wrench', 'crowbar'] },
+  { slug: 'electronics', featured: ['tablet_yellow', 'radio', 'hacking_device'] },
+  { slug: 'packaging', featured: ['empty_baggies', 'cardboard_box', 'briefcase'] },
+  { slug: 'fishing', featured: ['fishingrod', 'fish', 'tackle_box'] },
+  { slug: 'mining', featured: ['pickaxe', 'gold_nugget', 'iron_bar'] },
+  // Crime and police
+  { slug: 'drugs', featured: ['weed/weed_baggy', 'cocaine/coke_brick', 'meth/meth_baggy'], children: ['weed', 'cocaine', 'meth', 'lab-supplies'].map((slug) => ({ slug })) },
+  { slug: 'valuables', featured: ['diamond', 'goldbar', 'money'] },
+  { slug: 'restraints', featured: ['handcuffs', 'zipties', 'rope'] },
+  { slug: 'ammo-forensics', featured: ['pistol_ammo', 'casing_9mm', 'evidence_bag_casing'] },
 ];
 
 // Old category addresses (split in 2.0.0). Each keeps a small page that sends visitors to the new category of the item
@@ -59,9 +62,12 @@ const MOVED = [
 ];
 
 const LANGS = require('../i18n');
+const { GROUPS, SUBGROUPS } = require('./groups');
+const { label } = require('./groups-i18n');
 const T = Object.fromEntries(LANGS.map((l) => [l.code, l]));
 const name = (lang, cat) => T[lang].cat[cat.slug][0];
-const text = (lang, cat) => T[lang].cat[cat.slug][1];
+// Card and page text: generated from the sub-group labels when the category has some (so it always matches the content), else written in i18n.js.
+const text = (lang, cat) => (SUBGROUPS[cat.slug] ? SUBGROUPS[cat.slug].map(([id]) => label(lang, `${cat.slug}.${id}`)).join(' / ') : T[lang].cat[cat.slug][1]);
 
 // A top category's folder is its slug; a sub-category's folder is parent/child.
 const dirOf = (cat, parent) => (parent ? `${parent.slug}/${cat.slug}` : cat.slug);
@@ -77,11 +83,16 @@ const leaves = () => CATEGORIES.flatMap((c) => (c.children ? c.children.map((k) 
 const count = (cat, parent) => (cat.children ? cat.children.reduce((n, k) => n + pngs(dirOf(k, cat)).length, 0) : pngs(dirOf(cat, parent)).length);
 const total = () => leaves().reduce((n, [p, c]) => n + pngs(dirOf(c, p)).length, 0);
 
-/** Path under images/ of the icon shown on a category card. */
-function cardIcon(cat, parent) {
-  if (cat.children) return `${cat.slug}/${cat.icon}.png`;
+/** Paths under images/ of the 3 icons shown on a category card. */
+function cardImages(cat, parent) {
+  if (cat.featured) {
+    const paths = cat.featured.map((f) => `${cat.slug}/${f}.png`);
+    const missing = paths.filter((p) => !fs.existsSync(path.join(ROOT, 'images', p)));
+    if (missing.length) throw new Error(`featured icon not found: ${missing.join(', ')}`);
+    return paths;
+  }
   const dir = dirOf(cat, parent);
-  return `${dir}/${cat.icon ? cat.icon + '.png' : pngs(dir)[0]}`;
+  return pngs(dir).slice(0, 3).map((f) => `${dir}/${f}`);
 }
 
 /** Full-size picture of an icon: a release asset named <item>_full.png (sources are not part of the website build). */
@@ -98,4 +109,21 @@ function art(base) {
   return null;
 }
 
-module.exports = { ROOT, REPO, SITE, DISCORD, PATREON, STATS, ZIP_ICONS, ZIP_SOURCES, RELEASE, assetUrl, CATEGORIES, MOVED, LANGS, T, name, text, dirOf, pngs, leaves, count, total, cardIcon, sourceUrl, art };
+/** Sub-groups of a category with their icons: [{ id, label key, items }]; icons not listed anywhere go to "other" (with a warning). */
+function subgroups(slug) {
+  const defs = SUBGROUPS[slug];
+  if (!defs) return null;
+  const files = pngs(slug).map((f) => f.replace(/\.png$/, ''));
+  const listed = new Set(defs.flatMap(([, items]) => items));
+  const groups = defs.map(([id, items]) => ({ id, key: `${slug}.${id}`, items: items.filter((i) => files.includes(i)) }));
+  const missing = defs.flatMap(([, items]) => items).filter((i) => !files.includes(i));
+  if (missing.length) throw new Error(`groups.js: ${slug} lists icons that do not exist: ${missing.join(', ')}`);
+  const rest = files.filter((i) => !listed.has(i));
+  if (rest.length) {
+    console.warn(`WARNING: ${slug} has icons without a sub-group (shown under Other): ${rest.join(', ')}. Add them in tools/lib/groups.js.`);
+    groups.push({ id: 'other', key: 'other', items: rest });
+  }
+  return groups;
+}
+
+module.exports = { GROUPS, subgroups, groupLabel: label, ROOT, REPO, SITE, DISCORD, PATREON, STATS, ZIP_ICONS, ZIP_SOURCES, RELEASE, assetUrl, CATEGORIES, MOVED, LANGS, T, name, text, dirOf, pngs, leaves, count, total, cardImages, sourceUrl, art };

@@ -5,22 +5,34 @@ cards:
   - title: "Weed"
     icon: weed
     url: /ro/drugs/weed/
-    image: /images/drugs/weed/joint.png
+    images:
+      - /images/drugs/weed/joint.png
+      - /images/drugs/weed/rolling_paper.png
+      - /images/drugs/weed/weed_baggy.png
     text: "Semințe, muguri, cărămizi și punguțe · 7 obiecte"
   - title: "Cocaină"
     icon: cocaine
     url: /ro/drugs/cocaine/
-    image: /images/drugs/cocaine/coca_leaf.png
+    images:
+      - /images/drugs/cocaine/coca_leaf.png
+      - /images/drugs/cocaine/coca_paste.png
+      - /images/drugs/cocaine/coca_seeds.png
     text: "Frunze de coca, pastă, praf și cărămizi · 7 obiecte"
   - title: "Meth"
     icon: meth
     url: /ro/drugs/meth/
-    image: /images/drugs/meth/meth_baggy.png
+    images:
+      - /images/drugs/meth/meth_baggy.png
+      - /images/drugs/meth/meth_crystal_bag.png
+      - /images/drugs/meth/meth_pills.png
     text: "Cristale, pastile și precursor · 4 obiecte"
   - title: "Materiale de laborator"
     icon: lab-supplies
     url: /ro/drugs/lab-supplies/
-    image: /images/drugs/lab-supplies/chemical_barrel.png
+    images:
+      - /images/drugs/lab-supplies/chemical_barrel.png
+      - /images/drugs/lab-supplies/chemical_jug.png
+      - /images/drugs/lab-supplies/chemistry_case.png
     text: "Chimicale, butoaie, îngrășământ și uscător · 6 obiecte"
 permalink: /ro/drugs/
 lang: ro

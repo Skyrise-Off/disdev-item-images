@@ -1,6 +1,6 @@
 ---
 title: "Tobacco"
-nav_order: 16
+nav_order: 7
 permalink: /tobacco/
 lang: en
 path_key: "tobacco/"

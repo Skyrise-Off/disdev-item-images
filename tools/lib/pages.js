@@ -1,7 +1,7 @@
 // Website pages: one folder per language under languages/<code>/, same addresses in every language.
 const fs = require('fs');
 const path = require('path');
-const { ROOT, REPO, DISCORD, PATREON, STATS, ZIP_ICONS, CATEGORIES, MOVED, LANGS, T, name, text, dirOf, pngs, leaves, total, art } = require('./catalog');
+const { ROOT, REPO, DISCORD, PATREON, STATS, ZIP_ICONS, CATEGORIES, GROUPS, MOVED, LANGS, T, name, text, dirOf, pngs, leaves, total, art, subgroups, groupLabel } = require('./catalog');
 const { prefix, url, yaml, rel, icon, frontMatter, cardsYaml, itemCard, filterBar, grid, breadcrumb } = require('./html');
 
 const OUT = path.join(ROOT, 'languages');
@@ -24,7 +24,7 @@ function languagePages(lang) {
   let pages = 0;
   const page = (file, fields, body) => { write(lang, file, frontMatter(fields) + body); pages++; };
 
-  page('index.md', { title: yaml(t.home), nav_order: en ? 1 : undefined, permalink: url(lang), ...common([]), cards: '\n' + cardsYaml(lang, CATEGORIES, null) },
+  page('index.md', { title: yaml(t.home), nav_order: en ? 1 : undefined, permalink: url(lang), ...common([]), ...Object.fromEntries(GROUPS.map((g) => [`cards_${g.id}`, '\n' + cardsYaml(lang, g.cats.map((slug) => CATEGORIES.find((c) => c.slug === slug)), null)])) },
     `${banner ? `\n<img class="home-banner" src="${rel('/' + banner)}" alt="" width="1920" height="640" fetchpriority="high">\n` : ''}
 # DisDev Item Images
 {: .fs-9 }
@@ -40,8 +40,7 @@ ${fill(t.how)}
 
 <p class="home-actions"><a class="btn btn-primary" href="${rel(url(lang, 'all'))}">${icon('all')}${t.all}</a><a class="btn" href="${ZIP_ICONS}">${icon('download')}${t.downloadAll}</a></p>
 
-{% include cards.html items=page.cards %}
-`);
+${GROUPS.map((g) => `## ${groupLabel(lang, 'group.' + g.id)}\n{: .dd-group-title }\n\n{% include cards.html items=page.cards_${g.id} %}\n`).join('\n')}`);
 
   // All items: every card, live filter and category chips. Left out of the search index (the category pages are in it).
   const allCards = leaves().flatMap(([p, c]) => pngs(dirOf(c, p)).map((f) => itemCard(lang, dirOf(c, p), f, (p || c).slug)));
@@ -53,10 +52,13 @@ ${fill(t.how)}
     const leaf = (c, parent, file, extra) => {
       const slugs = parent ? [parent.slug, c.slug] : [c.slug];
       const dir = dirOf(c, parent);
-      const cards = pngs(dir).map((f) => itemCard(lang, dir, f, (parent || c).slug));
+      const subs = parent ? null : subgroups(c.slug);
+      const tagOf = (f) => (subs ? subs.find((s) => s.items.includes(f.slice(0, -4))).id : undefined);
+      const files = subs ? subs.flatMap((s) => s.items.map((i) => `${i}.png`)) : pngs(dir);
+      const cards = files.map((f) => itemCard(lang, dir, f, (parent || c).slug, tagOf(f)));
       const trail = parent ? [[name(lang, parent), [parent.slug]], [name(lang, c), slugs]] : [[name(lang, c), slugs]];
       page(file, fields(c, slugs, extra),
-        `\n${breadcrumb(lang, trail)}# ${name(lang, c)}\n\n${text(lang, c)} · ${cards.length} ${t.items}. ${t.leafIntro}\n\n${filterBar(lang)}\n\n${grid(lang, cards)}`);
+        `\n${breadcrumb(lang, trail)}# ${name(lang, c)}\n\n${text(lang, c)} · ${cards.length} ${t.items}. ${t.leafIntro}\n\n${filterBar(lang, subs && subs.map((s) => [`${groupLabel(lang, s.key)} (${s.items.length})`, s.id]), 'tag')}\n\n${grid(lang, cards)}`);
     };
     if (cat.children) {
       page(`${cat.slug}/index.md`, fields(cat, [cat.slug], {

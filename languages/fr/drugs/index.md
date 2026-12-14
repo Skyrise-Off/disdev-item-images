@@ -5,22 +5,34 @@ cards:
   - title: "Weed"
     icon: weed
     url: /fr/drugs/weed/
-    image: /images/drugs/weed/joint.png
+    images:
+      - /images/drugs/weed/joint.png
+      - /images/drugs/weed/rolling_paper.png
+      - /images/drugs/weed/weed_baggy.png
     text: "Graines, têtes, briques et sachets · 7 objets"
   - title: "Cocaïne"
     icon: cocaine
     url: /fr/drugs/cocaine/
-    image: /images/drugs/cocaine/coca_leaf.png
+    images:
+      - /images/drugs/cocaine/coca_leaf.png
+      - /images/drugs/cocaine/coca_paste.png
+      - /images/drugs/cocaine/coca_seeds.png
     text: "Feuilles de coca, pâte, poudre et briques · 7 objets"
   - title: "Meth"
     icon: meth
     url: /fr/drugs/meth/
-    image: /images/drugs/meth/meth_baggy.png
+    images:
+      - /images/drugs/meth/meth_baggy.png
+      - /images/drugs/meth/meth_crystal_bag.png
+      - /images/drugs/meth/meth_pills.png
     text: "Cristaux, cachets et précurseur · 4 objets"
   - title: "Matériel de labo"
     icon: lab-supplies
     url: /fr/drugs/lab-supplies/
-    image: /images/drugs/lab-supplies/chemical_barrel.png
+    images:
+      - /images/drugs/lab-supplies/chemical_barrel.png
+      - /images/drugs/lab-supplies/chemical_jug.png
+      - /images/drugs/lab-supplies/chemistry_case.png
     text: "Produits chimiques, barils, engrais et séchoir · 6 objets"
 permalink: /fr/drugs/
 lang: fr

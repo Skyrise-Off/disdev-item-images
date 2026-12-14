@@ -5,22 +5,34 @@ cards:
   - title: "Weed"
     icon: weed
     url: /de/drugs/weed/
-    image: /images/drugs/weed/joint.png
+    images:
+      - /images/drugs/weed/joint.png
+      - /images/drugs/weed/rolling_paper.png
+      - /images/drugs/weed/weed_baggy.png
     text: "Samen, Blüten, Blöcke und Tütchen · 7 Items"
   - title: "Kokain"
     icon: cocaine
     url: /de/drugs/cocaine/
-    image: /images/drugs/cocaine/coca_leaf.png
+    images:
+      - /images/drugs/cocaine/coca_leaf.png
+      - /images/drugs/cocaine/coca_paste.png
+      - /images/drugs/cocaine/coca_seeds.png
     text: "Kokablätter, Paste, Pulver und Blöcke · 7 Items"
   - title: "Meth"
     icon: meth
     url: /de/drugs/meth/
-    image: /images/drugs/meth/meth_baggy.png
+    images:
+      - /images/drugs/meth/meth_baggy.png
+      - /images/drugs/meth/meth_crystal_bag.png
+      - /images/drugs/meth/meth_pills.png
     text: "Kristalle, Pillen und Grundstoff · 4 Items"
   - title: "Laborbedarf"
     icon: lab-supplies
     url: /de/drugs/lab-supplies/
-    image: /images/drugs/lab-supplies/chemical_barrel.png
+    images:
+      - /images/drugs/lab-supplies/chemical_barrel.png
+      - /images/drugs/lab-supplies/chemical_jug.png
+      - /images/drugs/lab-supplies/chemistry_case.png
     text: "Chemikalien, Fässer, Dünger und Trockengestell · 6 Items"
 permalink: /de/drugs/
 lang: de

@@ -5,27 +5,42 @@ cards:
   - title: "Autókulcsok"
     icon: car
     url: /hu/keys/car/
-    image: /images/keys/car/car_key_albany.png
+    images:
+      - /images/keys/car/car_key_albany.png
+      - /images/keys/car/car_key_annis.png
+      - /images/keys/car/car_key_benefactor.png
     text: "Egy kulcs minden GTA-autómárkához · 56 tárgy"
   - title: "Motorkulcsok"
     icon: motorcycle
     url: /hu/keys/motorcycle/
-    image: /images/keys/motorcycle/motorcycle_key_dinka.png
+    images:
+      - /images/keys/motorcycle/motorcycle_key_dinka.png
+      - /images/keys/motorcycle/motorcycle_key_lcc.png
+      - /images/keys/motorcycle/motorcycle_key_maibatsu.png
     text: "Motorkulcsok márka szerint · 8 tárgy"
   - title: "Hajókulcsok"
     icon: boat
     url: /hu/keys/boat/
-    image: /images/keys/boat/boat_key_dinka.png
+    images:
+      - /images/keys/boat/boat_key_dinka.png
+      - /images/keys/boat/boat_key_kraken.png
+      - /images/keys/boat/boat_key_lampadati.png
     text: "Hajókulcsok úszó kulcstartóval · 8 tárgy"
   - title: "Repülőkulcsok"
     icon: aircraft
     url: /hu/keys/aircraft/
-    image: /images/keys/aircraft/aircraft_key_buckingham.png
+    images:
+      - /images/keys/aircraft/aircraft_key_buckingham.png
+      - /images/keys/aircraft/aircraft_key_eberhard.png
+      - /images/keys/aircraft/aircraft_key_mammoth.png
     text: "Repülő- és helikopterkulcsok márka szerint · 5 tárgy"
   - title: "Általános kulcsok"
     icon: generic
     url: /hu/keys/generic/
-    image: /images/keys/generic/car_key_blue_rim.png
+    images:
+      - /images/keys/generic/car_key_blue_rim.png
+      - /images/keys/generic/car_key_classic_red.png
+      - /images/keys/generic/car_key_flip_black.png
     text: "Márka nélküli kulcsok: távirányítók, bicskakulcsok, címkék, ajtókulcs · 24 tárgy"
 permalink: /hu/keys/
 lang: hu

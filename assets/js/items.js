@@ -33,11 +33,13 @@
   const chips = [...document.querySelectorAll('.item-chip')];
   const empty = document.querySelector('.item-empty');
   let category = '';
+  // Chips filter on the category ("All items" page) or on the sub-group (category pages): data-by on the chip row.
+  const by = (document.querySelector('.item-chips') || { dataset: {} }).dataset.by === 'tag' ? 'tag' : 'cat';
   function applyFilter() {
     const words = (search ? search.value : '').toLowerCase().trim().split(/[\s_]+/).filter(Boolean);
     let shown = 0;
     for (const card of cards) {
-      const ok = (!category || card.dataset.cat === category) && words.every((w) => card.dataset.name.includes(w));
+      const ok = (!category || card.dataset[by] === category) && words.every((w) => card.dataset.name.includes(w));
       card.hidden = !ok;
       if (ok) shown++;
     }

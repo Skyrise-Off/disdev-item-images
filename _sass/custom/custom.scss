@@ -20,10 +20,11 @@ $dd-shadow-hover: if($dd-light, (0 2px 4px rgba(0, 0, 0, 0.08), 0 12px 28px rgba
 .dd-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: 16px; margin: 1.5rem 0 2rem; }
 .dd-card { display: flex; flex-direction: column; padding: 8px; border: 1px solid $dd-edge; border-radius: 16px; background: $dd-surface; box-shadow: $dd-shadow; color: $body-text-color; text-decoration: none; transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease, background-color 0.15s ease; -webkit-tap-highlight-color: transparent; }
 .dd-card:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
-.dd-card-media { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 8px; background: $dd-media; }
-.dd-card-media img { width: 58%; height: 78%; object-fit: contain; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35)); }
-.dd-card-media--art { aspect-ratio: 16 / 9; }
-.dd-card-media--art img { width: 100%; height: 100%; object-fit: cover; filter: none; }
+// Three icons side by side; the media box has a fixed ratio, so every card has the same height and nothing shifts while the icons load.
+.dd-card-media { display: flex; align-items: center; justify-content: center; gap: 2%; padding: 0 3%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; background: $dd-media; }
+.dd-card-media img { flex: 0 1 31%; min-width: 0; width: 31%; height: auto; aspect-ratio: 1; object-fit: contain; filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.35)); }
+.dd-group-title { margin-top: 2rem; margin-bottom: 0; }
+.dd-group-title + .dd-cards { margin-top: 0.75rem; }
 .dd-card-body { display: flex; flex-direction: column; gap: 4px; padding: 10px 6px 6px; }
 .dd-card-title { font-weight: 600; font-size: 1rem; line-height: 1.3; color: $dd-strong; }
 .dd-card-text { font-size: 0.8rem; line-height: 1.4; color: $dd-muted; }

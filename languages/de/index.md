@@ -5,89 +5,129 @@ lang: de
 path_key: ""
 nav_exclude: true
 search_exclude: true
-cards: 
+cards_everyday: 
   - title: "Schlüssel"
     icon: keys
     url: /de/keys/
-    image: /assets/art/categories/keys.webp
-    fit: art
+    images:
+      - /images/keys/car/car_key_pegassi.png
+      - /images/keys/motorcycle/motorcycle_key_dinka.png
+      - /images/keys/boat/boat_key_dinka.png
     text: "Auto-, Motorrad-, Boots- und Flugzeugschlüssel · 101 Items"
-  - title: "Drogen"
-    icon: drugs
-    url: /de/drugs/
-    image: /assets/art/categories/drugs.webp
-    fit: art
-    text: "Weed, Kokain und Meth, vom Samen bis zum Tütchen · 24 Items"
-  - title: "Verpackung"
-    icon: packaging
-    url: /de/packaging/
-    image: /assets/art/categories/packaging.webp
-    fit: art
-    text: "Tütchen, Stretchfolie, Plane und Kartons · 20 Items"
-  - title: "Werkzeuge"
-    icon: tools
-    url: /de/tools/
-    image: /assets/art/categories/tools.webp
-    fit: art
-    text: "Akkubohrer, Dietrich-Set, Reparaturset und Benzinkanister · 46 Items"
-  - title: "Elektronik"
-    icon: electronics
-    url: /de/electronics/
-    image: /assets/art/categories/electronics.webp
-    fit: art
-    text: "Handys, Funkgeräte, Tablets und Hacking-Geräte · 25 Items"
-  - title: "Geld und Wertsachen"
-    icon: valuables
-    url: /de/valuables/
-    image: /assets/art/categories/valuables.webp
-    fit: art
-    text: "Bargeld, Goldbarren, Geldtasche, Diamant, Schmuck und Uhr · 19 Items"
-  - title: "Essen"
-    icon: food
-    url: /de/food/
-    image: /images/food/burger.png
-    text: "Burger, Sandwiches, Obst, Snacks und Fleisch · 25 Items"
-  - title: "Getränke"
-    icon: drink
-    url: /de/drink/
-    image: /images/drink/sprunk.png
-    text: "Wasser, Limo, Kaffee, Saft, Bier, Wein und Spirituosen · 23 Items"
-  - title: "Medizin"
-    icon: medical
-    url: /de/medical/
-    image: /images/medical/medikit.png
-    text: "Verband, Erste-Hilfe-Koffer und Schmerzmittel · 23 Items"
   - title: "Dokumente"
     icon: documents
     url: /de/documents/
-    image: /images/documents/id_card.png
-    text: "Personalausweis, Führerschein und Geldbörse · 13 Items"
-  - title: "Angeln und Jagd"
-    icon: fishing
-    url: /de/fishing/
-    image: /images/fishing/fishingrod.png
-    text: "Angelrute, Fisch, Netze und Köder · 11 Items"
-  - title: "Bergbau und Rohstoffe"
-    icon: mining
-    url: /de/mining/
-    image: /images/mining/pickaxe.png
-    text: "Spitzhacke, Erze, Kohle, Metallbarren, Holz und Gestein · 17 Items"
-  - title: "Fesseln"
-    icon: restraints
-    url: /de/restraints/
-    image: /images/restraints/handcuffs.png
-    text: "Handschellen, Kabelbinder und Seil · 3 Items"
+    images:
+      - /images/documents/id_card.png
+      - /images/documents/passport.png
+      - /images/documents/driver_license.png
+    text: "Ausweise und Lizenzen / Papier und Notizen · 13 Items"
+  - title: "Essen"
+    icon: food
+    url: /de/food/
+    images:
+      - /images/food/burger.png
+      - /images/food/apple.png
+      - /images/food/donut.png
+    text: "Gerichte und Fast Food / Snacks und Süßigkeiten / Frische Lebensmittel / Backwaren und Milchprodukte · 27 Items"
+  - title: "Getränke"
+    icon: drink
+    url: /de/drink/
+    images:
+      - /images/drink/sprunk.png
+      - /images/drink/coffee.png
+      - /images/drink/wine_bottle.png
+    text: "Wasser und Softdrinks / Saft und Milch / Heißgetränke / Alkohol · 25 Items"
   - title: "Tabak"
     icon: tobacco
     url: /de/tobacco/
-    image: /images/tobacco/cigarette_pack.png
+    images:
+      - /images/tobacco/cigarette_pack.png
+      - /images/tobacco/lighter.png
+      - /images/tobacco/cigarette_carton.png
     text: "Zigarettenschachtel und Feuerzeug · 5 Items"
+  - title: "Medizin"
+    icon: medical
+    url: /de/medical/
+    images:
+      - /images/medical/medikit.png
+      - /images/medical/bandage.png
+      - /images/medical/syringe.png
+    text: "Erste Hilfe / Medikamente / Ausrüstung und Mobilität · 23 Items"
+cards_jobs: 
+  - title: "Werkzeuge"
+    icon: tools
+    url: /de/tools/
+    images:
+      - /images/tools/power_drill.png
+      - /images/tools/wrench.png
+      - /images/tools/crowbar.png
+    text: "Handwerkzeug / Elektrowerkzeug und Schweißen / Fahrzeug und Mechanik / Einbruch und Sicherheit / Farbe und Baustelle / Schutz und Outdoor · 46 Items"
+  - title: "Elektronik"
+    icon: electronics
+    url: /de/electronics/
+    images:
+      - /images/electronics/tablet_yellow.png
+      - /images/electronics/radio.png
+      - /images/electronics/hacking_device.png
+    text: "Telefone, Tablets und Laptop / Funk und Audio / Hacking und Zugang / Kameras und Navigation · 25 Items"
+  - title: "Verpackung"
+    icon: packaging
+    url: /de/packaging/
+    images:
+      - /images/packaging/empty_baggies.png
+      - /images/packaging/cardboard_box.png
+      - /images/packaging/briefcase.png
+    text: "Kisten und Kartons / Taschen und Koffer / Verpackungsmaterial / Kleidung und Ausrüstung · 20 Items"
+  - title: "Angeln und Jagd"
+    icon: fishing
+    url: /de/fishing/
+    images:
+      - /images/fishing/fishingrod.png
+      - /images/fishing/fish.png
+      - /images/fishing/tackle_box.png
+    text: "Angelausrüstung / Fang / Jagd · 11 Items"
+  - title: "Bergbau und Rohstoffe"
+    icon: mining
+    url: /de/mining/
+    images:
+      - /images/mining/pickaxe.png
+      - /images/mining/gold_nugget.png
+      - /images/mining/iron_bar.png
+    text: "Erze und Steine / Metallbarren und Schrott / Holz / Bergbauwerkzeug · 17 Items"
+cards_crime: 
+  - title: "Drogen"
+    icon: drugs
+    url: /de/drugs/
+    images:
+      - /images/drugs/weed/weed_baggy.png
+      - /images/drugs/cocaine/coke_brick.png
+      - /images/drugs/meth/meth_baggy.png
+    text: "Weed, Kokain und Meth, vom Samen bis zum Tütchen · 24 Items"
+  - title: "Geld und Wertsachen"
+    icon: valuables
+    url: /de/valuables/
+    images:
+      - /images/valuables/diamond.png
+      - /images/valuables/goldbar.png
+      - /images/valuables/money.png
+    text: "Bargeld und Karten / Edelsteine und Gold / Schmuck und Uhren · 19 Items"
+  - title: "Fesseln"
+    icon: restraints
+    url: /de/restraints/
+    images:
+      - /images/restraints/handcuffs.png
+      - /images/restraints/zipties.png
+      - /images/restraints/rope.png
+    text: "Handschellen, Kabelbinder und Seil · 3 Items"
   - title: "Munition und Spurensicherung"
     icon: ammo-forensics
     url: /de/ammo-forensics/
-    image: /assets/art/categories/ammo-forensics.webp
-    fit: art
-    text: "Patronenhülsen nach Kaliber und Beweisbeutel · 13 Items"
+    images:
+      - /images/ammo-forensics/pistol_ammo.png
+      - /images/ammo-forensics/casing_9mm.png
+      - /images/ammo-forensics/evidence_bag_casing.png
+    text: "Munition / Hülsen / Beweismittel · 13 Items"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
@@ -102,10 +142,23 @@ Kostenlose Item-Icons für FiveM-Inventare.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**368** Icons für **ox_inventory**, **qb-inventory** und jedes FiveM-Inventar. PNG 256 × 256, transparenter Hintergrund, Dateiname = Item-Name. Kostenlos unter CC0 1.0 (gemeinfrei), keine Namensnennung nötig.
+**372** Icons für **ox_inventory**, **qb-inventory** und jedes FiveM-Inventar. PNG 256 × 256, transparenter Hintergrund, Dateiname = Item-Name. Kostenlos unter CC0 1.0 (gemeinfrei), keine Namensnennung nötig.
 
 Wähle eine Kategorie oder [sieh dir alle Items an]({{ '/de/all/' | relative_url }}). Klicke auf ein Icon, um es groß zu sehen, herunterzuladen oder seine Item-Definition für ox_inventory, QBCore oder ESX zu kopieren.
 
 <p class="home-actions"><a class="btn btn-primary" href="{{ '/de/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-all"></use></svg>Alle Items</a><a class="btn" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-download"></use></svg>Alle herunterladen (ZIP)</a></p>
 
-{% include cards.html items=page.cards %}
+## Alltag
+{: .dd-group-title }
+
+{% include cards.html items=page.cards_everyday %}
+
+## Jobs und Werkzeug
+{: .dd-group-title }
+
+{% include cards.html items=page.cards_jobs %}
+
+## Verbrechen und Polizei
+{: .dd-group-title }
+
+{% include cards.html items=page.cards_crime %}

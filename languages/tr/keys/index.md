@@ -5,27 +5,42 @@ cards:
   - title: "Araba anahtarları"
     icon: car
     url: /tr/keys/car/
-    image: /images/keys/car/car_key_albany.png
+    images:
+      - /images/keys/car/car_key_albany.png
+      - /images/keys/car/car_key_annis.png
+      - /images/keys/car/car_key_benefactor.png
     text: "Her GTA araba markası için bir anahtar · 56 eşya"
   - title: "Motosiklet anahtarları"
     icon: motorcycle
     url: /tr/keys/motorcycle/
-    image: /images/keys/motorcycle/motorcycle_key_dinka.png
+    images:
+      - /images/keys/motorcycle/motorcycle_key_dinka.png
+      - /images/keys/motorcycle/motorcycle_key_lcc.png
+      - /images/keys/motorcycle/motorcycle_key_maibatsu.png
     text: "Markaya göre motosiklet anahtarları · 8 eşya"
   - title: "Tekne anahtarları"
     icon: boat
     url: /tr/keys/boat/
-    image: /images/keys/boat/boat_key_dinka.png
+    images:
+      - /images/keys/boat/boat_key_dinka.png
+      - /images/keys/boat/boat_key_kraken.png
+      - /images/keys/boat/boat_key_lampadati.png
     text: "Yüzen anahtarlıklı tekne anahtarları · 8 eşya"
   - title: "Uçak anahtarları"
     icon: aircraft
     url: /tr/keys/aircraft/
-    image: /images/keys/aircraft/aircraft_key_buckingham.png
+    images:
+      - /images/keys/aircraft/aircraft_key_buckingham.png
+      - /images/keys/aircraft/aircraft_key_eberhard.png
+      - /images/keys/aircraft/aircraft_key_mammoth.png
     text: "Markaya göre uçak ve helikopter anahtarları · 5 eşya"
   - title: "Genel anahtarlar"
     icon: generic
     url: /tr/keys/generic/
-    image: /images/keys/generic/car_key_blue_rim.png
+    images:
+      - /images/keys/generic/car_key_blue_rim.png
+      - /images/keys/generic/car_key_classic_red.png
+      - /images/keys/generic/car_key_flip_black.png
     text: "Markasız anahtarlar: kumandalar, sustalı anahtarlar, etiketler, kapı anahtarı · 24 eşya"
 permalink: /tr/keys/
 lang: tr

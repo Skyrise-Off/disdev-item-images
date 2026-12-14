@@ -5,89 +5,129 @@ lang: nl
 path_key: ""
 nav_exclude: true
 search_exclude: true
-cards: 
+cards_everyday: 
   - title: "Sleutels"
     icon: keys
     url: /nl/keys/
-    image: /assets/art/categories/keys.webp
-    fit: art
+    images:
+      - /images/keys/car/car_key_pegassi.png
+      - /images/keys/motorcycle/motorcycle_key_dinka.png
+      - /images/keys/boat/boat_key_dinka.png
     text: "Auto-, motor-, boot- en vliegtuigsleutels · 101 items"
-  - title: "Drugs"
-    icon: drugs
-    url: /nl/drugs/
-    image: /assets/art/categories/drugs.webp
-    fit: art
-    text: "Weed, cocaïne en meth, van zaadje tot zakje · 24 items"
-  - title: "Verpakking"
-    icon: packaging
-    url: /nl/packaging/
-    image: /assets/art/categories/packaging.webp
-    fit: art
-    text: "Zakjes, rekfolie, dekzeil en dozen · 20 items"
-  - title: "Gereedschap"
-    icon: tools
-    url: /nl/tools/
-    image: /assets/art/categories/tools.webp
-    fit: art
-    text: "Accuboormachine, lockpickset, reparatieset en jerrycan · 46 items"
-  - title: "Elektronica"
-    icon: electronics
-    url: /nl/electronics/
-    image: /assets/art/categories/electronics.webp
-    fit: art
-    text: "Telefoons, portofoons, tablets en hackapparaten · 25 items"
-  - title: "Geld en waardevolle spullen"
-    icon: valuables
-    url: /nl/valuables/
-    image: /assets/art/categories/valuables.webp
-    fit: art
-    text: "Contant geld, goudstaaf, geldtas, diamant, sieraden en horloge · 19 items"
-  - title: "Eten"
-    icon: food
-    url: /nl/food/
-    image: /images/food/burger.png
-    text: "Burgers, sandwiches, fruit, snacks en vlees · 25 items"
-  - title: "Drinken"
-    icon: drink
-    url: /nl/drink/
-    image: /images/drink/sprunk.png
-    text: "Water, frisdrank, koffie, sap, bier, wijn en sterke drank · 23 items"
-  - title: "Medisch"
-    icon: medical
-    url: /nl/medical/
-    image: /images/medical/medikit.png
-    text: "Verband, EHBO-koffer en pijnstillers · 23 items"
   - title: "Documenten"
     icon: documents
     url: /nl/documents/
-    image: /images/documents/id_card.png
-    text: "Identiteitskaart, rijbewijs en portemonnee · 13 items"
-  - title: "Vissen en jagen"
-    icon: fishing
-    url: /nl/fishing/
-    image: /images/fishing/fishingrod.png
-    text: "Hengel, vis, netten en aas · 11 items"
-  - title: "Mijnbouw en grondstoffen"
-    icon: mining
-    url: /nl/mining/
-    image: /images/mining/pickaxe.png
-    text: "Houweel, erts, kolen, metalen staven, hout en steen · 17 items"
-  - title: "Boeien"
-    icon: restraints
-    url: /nl/restraints/
-    image: /images/restraints/handcuffs.png
-    text: "Handboeien, tiewraps en touw · 3 items"
+    images:
+      - /images/documents/id_card.png
+      - /images/documents/passport.png
+      - /images/documents/driver_license.png
+    text: "Identiteit en vergunningen / Papier en notities · 13 items"
+  - title: "Eten"
+    icon: food
+    url: /nl/food/
+    images:
+      - /images/food/burger.png
+      - /images/food/apple.png
+      - /images/food/donut.png
+    text: "Maaltijden en fastfood / Snacks en snoep / Vers voedsel / Bakkerij en zuivel · 27 items"
+  - title: "Drinken"
+    icon: drink
+    url: /nl/drink/
+    images:
+      - /images/drink/sprunk.png
+      - /images/drink/coffee.png
+      - /images/drink/wine_bottle.png
+    text: "Water en frisdrank / Sap en melk / Warme dranken / Alcohol · 25 items"
   - title: "Tabak"
     icon: tobacco
     url: /nl/tobacco/
-    image: /images/tobacco/cigarette_pack.png
+    images:
+      - /images/tobacco/cigarette_pack.png
+      - /images/tobacco/lighter.png
+      - /images/tobacco/cigarette_carton.png
     text: "Pakje sigaretten en aansteker · 5 items"
+  - title: "Medisch"
+    icon: medical
+    url: /nl/medical/
+    images:
+      - /images/medical/medikit.png
+      - /images/medical/bandage.png
+      - /images/medical/syringe.png
+    text: "Eerste hulp / Medicijnen / Apparatuur en mobiliteit · 23 items"
+cards_jobs: 
+  - title: "Gereedschap"
+    icon: tools
+    url: /nl/tools/
+    images:
+      - /images/tools/power_drill.png
+      - /images/tools/wrench.png
+      - /images/tools/crowbar.png
+    text: "Handgereedschap / Elektrisch gereedschap en lassen / Voertuig en mechanica / Inbraak en beveiliging / Verf en bouwplaats / Veiligheid en outdoor · 46 items"
+  - title: "Elektronica"
+    icon: electronics
+    url: /nl/electronics/
+    images:
+      - /images/electronics/tablet_yellow.png
+      - /images/electronics/radio.png
+      - /images/electronics/hacking_device.png
+    text: "Telefoons, tablets en laptop / Radio en audio / Hacken en toegang / Camera's en navigatie · 25 items"
+  - title: "Verpakking"
+    icon: packaging
+    url: /nl/packaging/
+    images:
+      - /images/packaging/empty_baggies.png
+      - /images/packaging/cardboard_box.png
+      - /images/packaging/briefcase.png
+    text: "Dozen en kratten / Tassen en koffers / Verpakkingsmateriaal / Kleding en uitrusting · 20 items"
+  - title: "Vissen en jagen"
+    icon: fishing
+    url: /nl/fishing/
+    images:
+      - /images/fishing/fishingrod.png
+      - /images/fishing/fish.png
+      - /images/fishing/tackle_box.png
+    text: "Visuitrusting / Vangst / Jacht · 11 items"
+  - title: "Mijnbouw en grondstoffen"
+    icon: mining
+    url: /nl/mining/
+    images:
+      - /images/mining/pickaxe.png
+      - /images/mining/gold_nugget.png
+      - /images/mining/iron_bar.png
+    text: "Ertsen en stenen / Metaalstaven en schroot / Hout / Mijngereedschap · 17 items"
+cards_crime: 
+  - title: "Drugs"
+    icon: drugs
+    url: /nl/drugs/
+    images:
+      - /images/drugs/weed/weed_baggy.png
+      - /images/drugs/cocaine/coke_brick.png
+      - /images/drugs/meth/meth_baggy.png
+    text: "Weed, cocaïne en meth, van zaadje tot zakje · 24 items"
+  - title: "Geld en waardevolle spullen"
+    icon: valuables
+    url: /nl/valuables/
+    images:
+      - /images/valuables/diamond.png
+      - /images/valuables/goldbar.png
+      - /images/valuables/money.png
+    text: "Contant geld en kaarten / Edelstenen en goud / Sieraden en horloges · 19 items"
+  - title: "Boeien"
+    icon: restraints
+    url: /nl/restraints/
+    images:
+      - /images/restraints/handcuffs.png
+      - /images/restraints/zipties.png
+      - /images/restraints/rope.png
+    text: "Handboeien, tiewraps en touw · 3 items"
   - title: "Munitie en forensisch"
     icon: ammo-forensics
     url: /nl/ammo-forensics/
-    image: /assets/art/categories/ammo-forensics.webp
-    fit: art
-    text: "Hulzen per kaliber en bewijszak · 13 items"
+    images:
+      - /images/ammo-forensics/pistol_ammo.png
+      - /images/ammo-forensics/casing_9mm.png
+      - /images/ammo-forensics/evidence_bag_casing.png
+    text: "Munitie / Hulzen / Bewijsmateriaal · 13 items"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
@@ -102,10 +142,23 @@ Gratis item-iconen voor FiveM-inventarissen.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**368** iconen voor **ox_inventory**, **qb-inventory** en elke FiveM-inventaris. PNG 256 × 256, transparante achtergrond, bestandsnaam = itemnaam. Gratis onder CC0 1.0 (publiek domein), geen naamsvermelding nodig.
+**372** iconen voor **ox_inventory**, **qb-inventory** en elke FiveM-inventaris. PNG 256 × 256, transparante achtergrond, bestandsnaam = itemnaam. Gratis onder CC0 1.0 (publiek domein), geen naamsvermelding nodig.
 
 Kies een categorie of [bekijk alle items]({{ '/nl/all/' | relative_url }}). Klik op een icoon om het groot te zien, te downloaden of de itemdefinitie voor ox_inventory, QBCore of ESX te kopiëren.
 
 <p class="home-actions"><a class="btn btn-primary" href="{{ '/nl/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-all"></use></svg>Alle items</a><a class="btn" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-download"></use></svg>Alles downloaden (zip)</a></p>
 
-{% include cards.html items=page.cards %}
+## Dagelijks
+{: .dd-group-title }
+
+{% include cards.html items=page.cards_everyday %}
+
+## Banen en gereedschap
+{: .dd-group-title }
+
+{% include cards.html items=page.cards_jobs %}
+
+## Misdaad en politie
+{: .dd-group-title }
+
+{% include cards.html items=page.cards_crime %}

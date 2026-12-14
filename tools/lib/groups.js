@@ -1,0 +1,80 @@
+// Home groups and sub-groups ("tags") of the big categories. Nothing moves on disk: image folders and file paths stay the same.
+//
+// GROUPS: the three sections of the home page, in order. Each lists its categories (folder slugs) in display order.
+// SUBGROUPS: inside a category page, the icons are split by what they are (chips above the grid). The card text of the
+// category is generated from these labels, so it always matches the content.
+// A new icon that is not listed here is shown under "Other" and the build prints a warning: add it to its sub-group.
+
+const GROUPS = [
+  { id: 'everyday', cats: ['keys', 'documents', 'food', 'drink', 'tobacco', 'medical'] },
+  { id: 'jobs', cats: ['tools', 'electronics', 'packaging', 'fishing', 'mining'] },
+  { id: 'crime', cats: ['drugs', 'valuables', 'restraints', 'ammo-forensics'] },
+];
+
+// category -> [[sub-group id, [item names]], ...]
+const SUBGROUPS = {
+  tools: [
+    ['hand', ['hammer', 'pliers', 'screwdriver_set', 'wrench', 'saw', 'wire_cutters', 'axe', 'toolbox', 'tools_crate']],
+    ['power', ['power_drill', 'angle_grinder', 'cutting_torch', 'welding_mask']],
+    ['vehicle', ['repairkit', 'brake_pads', 'car_battery', 'spare_tire', 'tire', 'spark_plug', 'nitrous_bottle', 'jerry_can']],
+    ['breakin', ['lockpick_set', 'crowbar', 'bolt_cutters', 'breaching_charge', 'padlock', 'chain']],
+    ['site', ['paint_bucket', 'paint_roller', 'spray_can', 'traffic_cone', 'hose', 'tape_measure']],
+    ['outdoor', ['armor_vest', 'gas_mask', 'fire_extinguisher', 'diving_gear', 'parachute', 'harness', 'flashlight', 'lantern', 'tent', 'compass', 'hunting_knife', 'cleaningkit', 'rope_coil']],
+  ],
+  electronics: [
+    ['phones', ['phone', 'ifruit_phone', 'laptop', 'tablet_black', 'tablet_blue', 'tablet_green', 'tablet_pink', 'tablet_rugged', 'tablet_silver', 'tablet_yellow']],
+    ['audio', ['radio', 'radio_scanner', 'megaphone', 'microphone', 'headphones']],
+    ['hacking', ['hacking_device', 'hacking_device_antenna', 'hacking_usb', 'keycard', 'usb_stick', 'electronic_kit']],
+    ['optics', ['camera', 'binoculars', 'night_vision_goggles', 'gps_device']],
+  ],
+  valuables: [
+    ['cash', ['money', 'markedbills', 'cash_bag', 'fleeca_card', 'maze_bank_card', 'casino_chips']],
+    ['gems', ['diamond', 'emerald', 'ruby', 'sapphire', 'goldbar']],
+    ['jewelry', ['diamond_ring', 'gold_chain', 'pearl_necklace', 'crowex_watch', 'watch_silver', 'watch_box', 'watch_crate', 'sunglasses']],
+  ],
+  food: [
+    ['meals', ['burger', 'burgershot_burger', 'burgershot_fries', 'cluckinbell_bucket', 'hot_dog', 'pizza_this_pizza', 'taco_bomb_taco', 'up_n_atom_burger', 'sandwich', 'toasted_sandwich']],
+    ['snacks', ['donut', 'egochaser', 'energy_bar', 'meteorite_bar', 'phat_chips', 'ps_qs_candy']],
+    ['fresh', ['apple', 'banana', 'orange', 'salad', 'raw_meat', 'steak']],
+    ['bakery', ['baguette', 'bread', 'cheese', 'egg_carton', 'apple_pie']],
+  ],
+  drink: [
+    ['soft', ['water', 'raine_water', 'soda', 'ecola', 'sprunk', 'lemonade', 'junk_energy', 'burgershot_drink']],
+    ['juice', ['grape_juice', 'orange_juice', 'milk', 'milkshake']],
+    ['hot', ['coffee', 'bean_machine_coffee', 'tea']],
+    ['alcohol', ['beer_bottle', 'logger_beer', 'pisswasser', 'bleuterd_champagne', 'cherenkov_vodka', 'richards_whiskey', 'whiskey_bottle', 'wine_bottle', 'spirits_crate', 'cocktail']],
+  ],
+  medical: [
+    ['firstaid', ['bandage', 'bandaid_box', 'gauze', 'first_aid_kit', 'medikit', 'tourniquet', 'splint', 'ice_pack']],
+    ['medicine', ['painkillers', 'pill_blister', 'pill_bottle', 'inhaler', 'eye_drops', 'epinephrine_pen', 'syringe']],
+    ['equipment', ['blood_bag', 'defibrillator', 'stethoscope', 'stretcher', 'thermometer', 'surgical_mask', 'crutch', 'walking_cane']],
+  ],
+  documents: [
+    ['identity', ['id_card', 'driver_license', 'passport', 'weapon_license', 'police_badge', 'wallet']],
+    ['paper', ['binder', 'clipboard', 'notebook', 'sticky_note', 'map', 'shipping_manifest', 'lottery_ticket']],
+  ],
+  fishing: [
+    ['gear', ['fishingrod', 'fishing_bait', 'fishing_lure', 'fishing_net', 'tackle_box']],
+    ['catch', ['fish', 'crab', 'lobster']],
+    ['hunting', ['animal_pelt', 'deer_antlers', 'feathers']],
+  ],
+  mining: [
+    ['ores', ['coal', 'copper_ore', 'iron_ore', 'diamond_raw', 'gold_nugget', 'stone']],
+    ['bars', ['aluminum_bar', 'copper_bar', 'iron_bar', 'silver_bar', 'steel_bar', 'scrap_metal']],
+    ['wood', ['wood_log', 'wood_plank']],
+    ['tools', ['pickaxe', 'shovel', 'gold_pan']],
+  ],
+  packaging: [
+    ['boxes', ['cardboard_box', 'action_figure_box', 'car_parts_box', 'clothes_box', 'electronics_box', 'toy_box_empty']],
+    ['bags', ['backpack', 'briefcase', 'paper_bag', 'empty_baggies']],
+    ['wrap', ['stretch_wrap_tape', 'tarp', 'plastic_sheet', 'cloth', 'rubber', 'glass_pane']],
+    ['clothes', ['balaclava', 'gloves', 'sleeping_bag', 'umbrella']],
+  ],
+  'ammo-forensics': [
+    ['ammo', ['pistol_ammo', 'smg_ammo', 'shotgun_shell_12ga']],
+    ['casings', ['bullet_casing', 'casing_9mm', 'casing_45acp', 'casing_50ae', 'casing_556', 'casing_762x39', 'casing_762x51', 'casing_50bmg']],
+    ['evidence', ['evidence_bag_casing', 'evidence_bag_empty']],
+  ],
+};
+
+module.exports = { GROUPS, SUBGROUPS };

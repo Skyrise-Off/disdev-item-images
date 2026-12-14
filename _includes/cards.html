@@ -1,12 +1,12 @@
 {%- comment -%}
 Category cards. Usage: {% include cards.html items=page.cards %}
-Each item: title, icon (sprite id), url (site path), image (site path), fit ("art" for an illustration, item icon otherwise), text.
+Each item: title, icon (sprite id), url (site path), images (3 item icons, site paths), text.
 {%- endcomment -%}
 {%- assign sprite = '/assets/icons/sprite.svg' | relative_url -%}
 <div class="dd-cards">
 {%- for item in include.items -%}
 <a class="dd-card" href="{{ item.url | relative_url }}">
-<span class="dd-card-media{% if item.fit == 'art' %} dd-card-media--art{% endif %}"><img src="{{ item.image | relative_url }}" alt="" loading="lazy" decoding="async"{% if item.fit == 'art' %} width="1280" height="720"{% else %} width="256" height="256"{% endif %}></span>
+<span class="dd-card-media">{%- for image in item.images -%}<img src="{{ image | relative_url }}" alt="" loading="lazy" decoding="async" width="256" height="256">{%- endfor -%}</span>
 <span class="dd-card-body"><span class="dd-card-title"><svg class="dd-icon" aria-hidden="true"><use href="{{ sprite }}#i-{{ item.icon }}"></use></svg>{{ item.title }}</span>
 {%- if item.text -%}<span class="dd-card-text">{{ item.text }}</span>{%- endif -%}
 </span>

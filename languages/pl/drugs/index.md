@@ -5,22 +5,34 @@ cards:
   - title: "Weed"
     icon: weed
     url: /pl/drugs/weed/
-    image: /images/drugs/weed/joint.png
+    images:
+      - /images/drugs/weed/joint.png
+      - /images/drugs/weed/rolling_paper.png
+      - /images/drugs/weed/weed_baggy.png
     text: "Nasiona, susz, kostki i woreczki · 7 przedmiotów"
   - title: "Kokaina"
     icon: cocaine
     url: /pl/drugs/cocaine/
-    image: /images/drugs/cocaine/coca_leaf.png
+    images:
+      - /images/drugs/cocaine/coca_leaf.png
+      - /images/drugs/cocaine/coca_paste.png
+      - /images/drugs/cocaine/coca_seeds.png
     text: "Liście koki, pasta, proszek i kostki · 7 przedmiotów"
   - title: "Meth"
     icon: meth
     url: /pl/drugs/meth/
-    image: /images/drugs/meth/meth_baggy.png
+    images:
+      - /images/drugs/meth/meth_baggy.png
+      - /images/drugs/meth/meth_crystal_bag.png
+      - /images/drugs/meth/meth_pills.png
     text: "Kryształy, tabletki i prekursor · 4 przedmiotów"
   - title: "Sprzęt laboratoryjny"
     icon: lab-supplies
     url: /pl/drugs/lab-supplies/
-    image: /images/drugs/lab-supplies/chemical_barrel.png
+    images:
+      - /images/drugs/lab-supplies/chemical_barrel.png
+      - /images/drugs/lab-supplies/chemical_jug.png
+      - /images/drugs/lab-supplies/chemistry_case.png
     text: "Chemikalia, beczki, nawóz i suszarka · 6 przedmiotów"
 permalink: /pl/drugs/
 lang: pl

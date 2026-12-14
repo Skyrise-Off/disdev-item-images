@@ -5,27 +5,42 @@ cards:
   - title: "Llaves de coche"
     icon: car
     url: /es/keys/car/
-    image: /images/keys/car/car_key_albany.png
+    images:
+      - /images/keys/car/car_key_albany.png
+      - /images/keys/car/car_key_annis.png
+      - /images/keys/car/car_key_benefactor.png
     text: "Una llave por marca de coche de GTA · 56 objetos"
   - title: "Llaves de moto"
     icon: motorcycle
     url: /es/keys/motorcycle/
-    image: /images/keys/motorcycle/motorcycle_key_dinka.png
+    images:
+      - /images/keys/motorcycle/motorcycle_key_dinka.png
+      - /images/keys/motorcycle/motorcycle_key_lcc.png
+      - /images/keys/motorcycle/motorcycle_key_maibatsu.png
     text: "Llaves de moto por marca · 8 objetos"
   - title: "Llaves de barco"
     icon: boat
     url: /es/keys/boat/
-    image: /images/keys/boat/boat_key_dinka.png
+    images:
+      - /images/keys/boat/boat_key_dinka.png
+      - /images/keys/boat/boat_key_kraken.png
+      - /images/keys/boat/boat_key_lampadati.png
     text: "Llaves de barco con llavero flotante · 8 objetos"
   - title: "Llaves de avión"
     icon: aircraft
     url: /es/keys/aircraft/
-    image: /images/keys/aircraft/aircraft_key_buckingham.png
+    images:
+      - /images/keys/aircraft/aircraft_key_buckingham.png
+      - /images/keys/aircraft/aircraft_key_eberhard.png
+      - /images/keys/aircraft/aircraft_key_mammoth.png
     text: "Llaves de avión y helicóptero por marca · 5 objetos"
   - title: "Llaves genéricas"
     icon: generic
     url: /es/keys/generic/
-    image: /images/keys/generic/car_key_blue_rim.png
+    images:
+      - /images/keys/generic/car_key_blue_rim.png
+      - /images/keys/generic/car_key_classic_red.png
+      - /images/keys/generic/car_key_flip_black.png
     text: "Llaves sin marca: mandos, llaves plegables, llaveros, llave de puerta · 24 objetos"
 permalink: /es/keys/
 lang: es

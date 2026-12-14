@@ -5,22 +5,34 @@ cards:
   - title: "Weed"
     icon: weed
     url: /tr/drugs/weed/
-    image: /images/drugs/weed/joint.png
+    images:
+      - /images/drugs/weed/joint.png
+      - /images/drugs/weed/rolling_paper.png
+      - /images/drugs/weed/weed_baggy.png
     text: "Tohumlar, tomurcuklar, kalıplar ve poşetler · 7 eşya"
   - title: "Kokain"
     icon: cocaine
     url: /tr/drugs/cocaine/
-    image: /images/drugs/cocaine/coca_leaf.png
+    images:
+      - /images/drugs/cocaine/coca_leaf.png
+      - /images/drugs/cocaine/coca_paste.png
+      - /images/drugs/cocaine/coca_seeds.png
     text: "Koka yaprakları, macun, toz ve kalıplar · 7 eşya"
   - title: "Meth"
     icon: meth
     url: /tr/drugs/meth/
-    image: /images/drugs/meth/meth_baggy.png
+    images:
+      - /images/drugs/meth/meth_baggy.png
+      - /images/drugs/meth/meth_crystal_bag.png
+      - /images/drugs/meth/meth_pills.png
     text: "Kristaller, haplar ve öncül madde · 4 eşya"
   - title: "Laboratuvar malzemeleri"
     icon: lab-supplies
     url: /tr/drugs/lab-supplies/
-    image: /images/drugs/lab-supplies/chemical_barrel.png
+    images:
+      - /images/drugs/lab-supplies/chemical_barrel.png
+      - /images/drugs/lab-supplies/chemical_jug.png
+      - /images/drugs/lab-supplies/chemistry_case.png
     text: "Kimyasallar, variller, gübre ve kurutma rafı · 6 eşya"
 permalink: /tr/drugs/
 lang: tr

@@ -40,7 +40,7 @@ ${n} item icons, free for every FiveM server. They work with **ox_inventory**, *
 - **Ready for the inventory.** 256 × 256 PNG, transparent background, one file per item.
 - **Familiar names.** \`weed_baggy.png\`, \`coke_brick.png\`, \`power_drill.png\`, \`car_key_pegassi.png\`: the file name is the item name.
 - **Full size included.** Most icons come with their original picture in a \`sources/\` folder, to crop or edit.
-- **Sorted by what they are.** Keys, drugs, packaging, tools, electronics, valuables, food and drink, medical, documents, fishing and mining, restraints, tobacco, ammo and forensics. GTA brand items (Burger Shot, eCola, Sprunk, Redwood…) sit in the category of what they are.
+- **Sorted by what they are.** Three groups on the website: **Everyday** (keys, documents, food, drink, tobacco, medical), **Jobs and tools** (tools, electronics, packaging, fishing and hunting, mining) and **Crime and police** (drugs, money and valuables, restraints, ammo and forensics). The big categories are split in sub-groups (hand tools, power tools, vehicle and mechanics…). GTA brand items (Burger Shot, eCola, Sprunk, Redwood…) sit in the category of what they are.
 - **A website to find them fast.** Live filter, categories, large preview, one-click download, and item definitions ready to paste for ox_inventory, QBCore and ESX: [${SITE.replace('https://', '')}](${SITE})
 - **Free for paid servers too.** CC0 1.0 (public domain): no credit required.
 
@@ -107,7 +107,7 @@ If these icons are useful to you, a star helps others find them. You can also su
 
 ## Credits
 
-- Images by [DisDev](${DISCORD}), CC0 1.0 (GTA brand names and logos excepted, see above). Generated with AI (ChatGPT) and edited by DisDev. Banner and category illustrations also generated with AI (ChatGPT).
+- Images by [DisDev](${DISCORD}), CC0 1.0 (GTA brand names and logos excepted, see above). Generated with AI (ChatGPT) and edited by DisDev. Banner also generated with AI (ChatGPT).
 - Website: [Just the Docs](https://github.com/just-the-docs/just-the-docs) theme (MIT).
 - Icons: [Lucide](https://lucide.dev) (ISC) and [Simple Icons](https://simpleicons.org) (CC0 1.0) for the Discord, GitHub and Patreon logos.
 

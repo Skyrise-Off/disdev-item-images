@@ -5,22 +5,34 @@ cards:
   - title: "Weed"
     icon: weed
     url: /hu/drugs/weed/
-    image: /images/drugs/weed/joint.png
+    images:
+      - /images/drugs/weed/joint.png
+      - /images/drugs/weed/rolling_paper.png
+      - /images/drugs/weed/weed_baggy.png
     text: "Magok, virágok, tömbök és zacskók · 7 tárgy"
   - title: "Kokain"
     icon: cocaine
     url: /hu/drugs/cocaine/
-    image: /images/drugs/cocaine/coca_leaf.png
+    images:
+      - /images/drugs/cocaine/coca_leaf.png
+      - /images/drugs/cocaine/coca_paste.png
+      - /images/drugs/cocaine/coca_seeds.png
     text: "Kokalevelek, paszta, por és tömbök · 7 tárgy"
   - title: "Meth"
     icon: meth
     url: /hu/drugs/meth/
-    image: /images/drugs/meth/meth_baggy.png
+    images:
+      - /images/drugs/meth/meth_baggy.png
+      - /images/drugs/meth/meth_crystal_bag.png
+      - /images/drugs/meth/meth_pills.png
     text: "Kristályok, tabletták és prekurzor · 4 tárgy"
   - title: "Laborfelszerelés"
     icon: lab-supplies
     url: /hu/drugs/lab-supplies/
-    image: /images/drugs/lab-supplies/chemical_barrel.png
+    images:
+      - /images/drugs/lab-supplies/chemical_barrel.png
+      - /images/drugs/lab-supplies/chemical_jug.png
+      - /images/drugs/lab-supplies/chemistry_case.png
     text: "Vegyszerek, hordók, műtrágya és szárítóállvány · 6 tárgy"
 permalink: /hu/drugs/
 lang: hu

@@ -5,27 +5,42 @@ cards:
   - title: "Bilnycklar"
     icon: car
     url: /sv/keys/car/
-    image: /images/keys/car/car_key_albany.png
+    images:
+      - /images/keys/car/car_key_albany.png
+      - /images/keys/car/car_key_annis.png
+      - /images/keys/car/car_key_benefactor.png
     text: "En nyckel per bilmärke i GTA · 56 föremål"
   - title: "Motorcykelnycklar"
     icon: motorcycle
     url: /sv/keys/motorcycle/
-    image: /images/keys/motorcycle/motorcycle_key_dinka.png
+    images:
+      - /images/keys/motorcycle/motorcycle_key_dinka.png
+      - /images/keys/motorcycle/motorcycle_key_lcc.png
+      - /images/keys/motorcycle/motorcycle_key_maibatsu.png
     text: "Motorcykelnycklar per märke · 8 föremål"
   - title: "Båtnycklar"
     icon: boat
     url: /sv/keys/boat/
-    image: /images/keys/boat/boat_key_dinka.png
+    images:
+      - /images/keys/boat/boat_key_dinka.png
+      - /images/keys/boat/boat_key_kraken.png
+      - /images/keys/boat/boat_key_lampadati.png
     text: "Båtnycklar med flytande nyckelring · 8 föremål"
   - title: "Flygplansnycklar"
     icon: aircraft
     url: /sv/keys/aircraft/
-    image: /images/keys/aircraft/aircraft_key_buckingham.png
+    images:
+      - /images/keys/aircraft/aircraft_key_buckingham.png
+      - /images/keys/aircraft/aircraft_key_eberhard.png
+      - /images/keys/aircraft/aircraft_key_mammoth.png
     text: "Nycklar till flygplan och helikoptrar per märke · 5 föremål"
   - title: "Allmänna nycklar"
     icon: generic
     url: /sv/keys/generic/
-    image: /images/keys/generic/car_key_blue_rim.png
+    images:
+      - /images/keys/generic/car_key_blue_rim.png
+      - /images/keys/generic/car_key_classic_red.png
+      - /images/keys/generic/car_key_flip_black.png
     text: "Nycklar utan märke: fjärrkontroller, fällnycklar, brickor, dörrnyckel · 24 föremål"
 permalink: /sv/keys/
 lang: sv

@@ -1,7 +1,7 @@
 // Small HTML and front matter builders used by the pages.
 const fs = require('fs');
 const path = require('path');
-const { ROOT, T, name, text, count, cardIcon, sourceUrl, art, assetUrl } = require('./catalog');
+const { ROOT, T, name, text, count, cardImages, sourceUrl, art, assetUrl } = require('./catalog');
 
 const prefix = (lang) => (lang === 'en' ? '/' : `/${lang}/`);
 const url = (lang, ...slugs) => prefix(lang) + slugs.map((s) => s + '/').join('');
@@ -17,26 +17,25 @@ function frontMatter(fields) {
 /** Category cards (rendered by _includes/cards.html). */
 function cardsYaml(lang, cats, parent) {
   return cats.map((c) => {
-    const illustration = !parent && art(`categories/${c.slug}`);
     return [
       `  - title: ${yaml(name(lang, c))}`,
       `    icon: ${c.slug}`,
       `    url: ${url(lang, ...(parent ? [parent.slug] : []), c.slug)}`,
-      illustration ? `    image: /${illustration}\n    fit: art` : `    image: /images/${cardIcon(c, parent)}`,
+      `    images:\n${cardImages(c, parent).map((p) => `      - /images/${p}`).join('\n')}`,
       `    text: ${yaml(`${text(lang, c)} · ${count(c, parent)} ${T[lang].items}`)}`,
     ].join('\n');
   }).join('\n');
 }
 
 /** One item card. The picture opens the lightbox (assets/js/items.js). */
-function itemCard(lang, dir, file, cat) {
+function itemCard(lang, dir, file, cat, tag) {
   const t = T[lang];
   const item = file.slice(0, -4);
   const png = rel(`/images/${dir}/${file}`);
   const full = sourceUrl(dir, file);
   // Large preview for the lightbox (tools/previews.js); without one the lightbox shows the icon at most 2x.
   const preview = fs.existsSync(path.join(ROOT, 'assets/previews/1024', `${item}.webp`)) ? rel(`/assets/previews/1024/${item}.webp`) : '';
-  return `<div class="item-card" id="${item}" data-name="${item}" data-cat="${cat}" data-icon="${png}"${full ? ` data-full="${full}"` : ''}${preview ? ` data-preview="${preview}"` : ''}>` +
+  return `<div class="item-card" id="${item}" data-name="${item}" data-cat="${cat}"${tag ? ` data-tag="${tag}"` : ''} data-icon="${png}"${full ? ` data-full="${full}"` : ''}${preview ? ` data-preview="${preview}"` : ''}>` +
     `<button type="button" class="item-media" aria-label="${item}"><img src="${png}" alt="${item}" loading="lazy" decoding="async" width="256" height="256"></button>` +
     `<code class="item-name" title="${item}">${item}</code><span class="item-count" data-assets="${file}${full ? ` ${item}_full.png` : ''}" hidden></span>` +
     `<a class="btn btn-primary item-download" href="${assetUrl(file)}" download="${file}">${t.download}</a>` +
@@ -46,10 +45,10 @@ function itemCard(lang, dir, file, cat) {
 }
 
 /** Search field, plus category chips on the "All items" page. */
-function filterBar(lang, chips) {
+function filterBar(lang, chips, by) {
   const t = T[lang];
   const chipHtml = chips
-    ? `<div class="item-chips" role="group">${[[t.allChip, '']].concat(chips).map(([label, value], i) =>
+    ? `<div class="item-chips" role="group" data-by="${by || 'cat'}">${[[t.allChip, '']].concat(chips).map(([label, value], i) =>
       `<button type="button" class="item-chip" data-filter="${value}" aria-pressed="${i === 0}">${label}</button>`).join('')}</div>`
     : '';
   return `<div class="item-filter"><input type="search" class="item-search" placeholder="${t.search}" aria-label="${t.search}">${chipHtml}</div>`;

@@ -5,22 +5,34 @@ cards:
   - title: "Weed"
     icon: weed
     url: /es/drugs/weed/
-    image: /images/drugs/weed/joint.png
+    images:
+      - /images/drugs/weed/joint.png
+      - /images/drugs/weed/rolling_paper.png
+      - /images/drugs/weed/weed_baggy.png
     text: "Semillas, cogollos, ladrillos y bolsitas · 7 objetos"
   - title: "Cocaína"
     icon: cocaine
     url: /es/drugs/cocaine/
-    image: /images/drugs/cocaine/coca_leaf.png
+    images:
+      - /images/drugs/cocaine/coca_leaf.png
+      - /images/drugs/cocaine/coca_paste.png
+      - /images/drugs/cocaine/coca_seeds.png
     text: "Hojas de coca, pasta, polvo y ladrillos · 7 objetos"
   - title: "Meth"
     icon: meth
     url: /es/drugs/meth/
-    image: /images/drugs/meth/meth_baggy.png
+    images:
+      - /images/drugs/meth/meth_baggy.png
+      - /images/drugs/meth/meth_crystal_bag.png
+      - /images/drugs/meth/meth_pills.png
     text: "Cristales, pastillas y precursor · 4 objetos"
   - title: "Material de laboratorio"
     icon: lab-supplies
     url: /es/drugs/lab-supplies/
-    image: /images/drugs/lab-supplies/chemical_barrel.png
+    images:
+      - /images/drugs/lab-supplies/chemical_barrel.png
+      - /images/drugs/lab-supplies/chemical_jug.png
+      - /images/drugs/lab-supplies/chemistry_case.png
     text: "Químicos, barriles, fertilizante y secadero · 6 objetos"
 permalink: /es/drugs/
 lang: es
