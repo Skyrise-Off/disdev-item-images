@@ -46,12 +46,12 @@ cards:
     icon: food-drink
     url: /sv/food-drink/
     image: /images/food-drink/burger.png
-    text: "Hamburgare, smörgås, munk, vatten, läsk och kaffe · 27 föremål"
+    text: "Hamburgare, smörgås, munk, vatten, läsk och kaffe · 35 föremål"
   - title: "Sjukvård"
     icon: medical
     url: /sv/medical/
     image: /images/medical/medikit.png
-    text: "Bandage, förbandslåda och värktabletter · 6 föremål"
+    text: "Bandage, förbandslåda och värktabletter · 7 föremål"
   - title: "Dokument"
     icon: documents
     url: /sv/documents/
@@ -61,7 +61,7 @@ cards:
     icon: fishing-mining
     url: /sv/fishing-mining/
     image: /images/fishing-mining/fishingrod.png
-    text: "Fiskespö, fisk, hacka och sten · 4 föremål"
+    text: "Fiskespö, fisk, hacka och sten · 9 föremål"
   - title: "Fängsel"
     icon: restraints
     url: /sv/restraints/
@@ -92,7 +92,7 @@ Gratis föremålsikoner för FiveM-inventarier.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**226** ikoner för **ox_inventory**, **qb-inventory** och alla FiveM-inventarier. PNG 256 × 256, transparent bakgrund, filnamn = föremålets namn. Gratis under CC0 1.0 (allmän egendom), ingen namngivning krävs.
+**240** ikoner för **ox_inventory**, **qb-inventory** och alla FiveM-inventarier. PNG 256 × 256, transparent bakgrund, filnamn = föremålets namn. Gratis under CC0 1.0 (allmän egendom), ingen namngivning krävs.
 
 Välj en kategori eller [bläddra bland alla föremål]({{ '/sv/all/' | relative_url }}). Klicka på en ikon för att se den stor, ladda ner den eller kopiera föremålsdefinitionen för ox_inventory, QBCore eller ESX.
 

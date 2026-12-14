@@ -6,6 +6,15 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-14
+
+### Added
+
+- 14 icons, each with its full-size picture:
+- Food and drink (8): `apple`, `banana`, `bread`, `hot_dog`, `steak`, `milk`, `beer_bottle`, `wine_bottle`.
+- Fishing and mining (5): `copper_ore`, `iron_ore`, `gold_nugget`, `coal`, `shovel`.
+- Medical (1): `gauze`.
+
 ## [1.3.0] - 2026-12-14
 
 ### Added

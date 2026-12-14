@@ -22,19 +22,10 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 
 | File name | Category | Object |
 |---|---|---|
-| `apple` | food-drink | Red apple |
-| `banana` | food-drink | Banana |
-| `bread` | food-drink | Loaf of bread |
-| `hot_dog` | food-drink | Hot dog |
-| `steak` | food-drink | Raw steak |
-| `beer_bottle` | food-drink | Generic beer bottle |
-| `wine_bottle` | food-drink | Red wine bottle |
 | `whiskey_bottle` | food-drink | Generic whiskey bottle |
-| `milk` | food-drink | Milk carton |
 | `orange_juice` | food-drink | Juice carton |
 | `epinephrine_pen` | medical | Auto-injector |
 | `blood_bag` | medical | Blood bag |
-| `gauze` | medical | Roll of gauze |
 | `tourniquet` | medical | Tourniquet |
 | `crutch` | medical | Crutch |
 | `defibrillator` | medical | Portable defibrillator |
@@ -44,13 +35,8 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 | File name | Category | Object |
 |---|---|---|
 | `scrap_metal` | fishing-mining | Pile of scrap metal |
-| `copper_ore` | fishing-mining | Copper ore |
-| `iron_ore` | fishing-mining | Iron ore |
-| `gold_nugget` | fishing-mining | Gold nugget |
-| `coal` | fishing-mining | Lump of coal |
 | `copper_bar` | fishing-mining | Copper ingot |
 | `iron_bar` | fishing-mining | Iron ingot |
-| `shovel` | fishing-mining | Shovel |
 | `gold_pan` | fishing-mining | Panning pan |
 | `fishing_net` | fishing-mining | Fishing net |
 | `fishing_bait` | fishing-mining | Tub of bait |
