@@ -122,7 +122,17 @@ function languagePages(lang) {
   return ctx.pages;
 }
 
-/** _data/languages.yml: language menu, header buttons and footer texts. */
+/** Names of the sidebar entries in one language, by page address under the site root ("" = home). The sidebar lists the English pages only; assets/js/site.js uses this to show the names and addresses of the visitor's language. */
+function sidebarNames(l) {
+  const names = { '': l.home, 'all/': l.all };
+  for (const cat of CATEGORIES) {
+    names[`${cat.slug}/`] = name(l.code, cat);
+    for (const child of cat.children || []) names[`${cat.slug}/${child.slug}/`] = name(l.code, child);
+  }
+  return names;
+}
+
+/** _data/languages.yml: language menu, header buttons, sidebar names and footer texts. */
 function languagesData() {
   const disdev = `<a href="${DISCORD}">DisDev</a>`;
   const themeLink = '<a href="https://github.com/just-the-docs/just-the-docs">Just the Docs</a>';
@@ -134,6 +144,7 @@ function languagesData() {
     `  back_to_top: ${yaml(l.backToTop)}`,
     `  theme: ${yaml(l.theme)}`,
     `  footer: ${yaml(l.footer.replace('{DISDEV}', disdev))}`,
+    `  nav: ${JSON.stringify(sidebarNames(l))}`,
     `  search: ${yaml(l.searchSite)}`,
     `  theme_credit: ${yaml(l.themeCredit.replace('{THEME}', themeLink))}`,
   ].join('\n')).join('\n') + '\n';

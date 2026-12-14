@@ -13,7 +13,7 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ### Fixed
 
-- Translations: the Clothing description lists the hard hat and the safety vest in every language (it only said "Bandana"); the search field and the theme credit in the sidebar are translated (they were English in every language).
+- Translations: the Clothing description lists the hard hat and the safety vest in every language (it only said "Bandana"); the search field and the theme credit in the sidebar are translated (they were English in every language); the sidebar menu shows the category names and links to the pages of the visitor's language (it showed English names and led to the English pages).
 
 ### Changed
 

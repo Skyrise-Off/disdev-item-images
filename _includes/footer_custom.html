@@ -4,3 +4,4 @@
 <p class="foot-links"><a href="{{ site.data.links.discord }}"><svg class="dd-icon dd-mark" aria-hidden="true"><use href="{{ sprite }}#i-discord"></use></svg>Discord</a><a href="{{ site.data.links.github }}"><svg class="dd-icon dd-mark" aria-hidden="true"><use href="{{ sprite }}#i-github"></use></svg>GitHub</a><a href="{{ site.data.links.patreon }}"><svg class="dd-icon dd-mark" aria-hidden="true"><use href="{{ sprite }}#i-patreon"></use></svg>Patreon</a></p>
 <p>{{ current.footer }}</p>
 <button type="button" class="to-top" aria-label="{{ current.back_to_top }}" title="{{ current.back_to_top }}" hidden><svg class="dd-icon" aria-hidden="true"><use href="{{ sprite }}#i-arrow-up"></use></svg></button>
+{%- unless page.lang == 'en' or page.lang == nil -%}<script type="application/json" id="dd-nav">{ "prefix": {{ current.prefix | relative_url | jsonify }}, "base": {{ '/' | relative_url | jsonify }}, "names": {{ current.nav | jsonify }} }</script>{%- endunless -%}

@@ -16,6 +16,19 @@
     sync();
   }));
 
+  // ---- Sidebar in the visitor's language: it lists the English pages, so names and addresses are switched here (data: _includes/footer_custom.html) ----
+  const navData = document.getElementById('dd-nav');
+  if (navData) {
+    const { prefix, base, names } = JSON.parse(navData.textContent);
+    document.querySelectorAll('.site-nav .nav-list-link').forEach((link) => {
+      const path = new URL(link.href, location.href).pathname;
+      const rel = path.startsWith(base) ? path.slice(base.length) : null;
+      if (rel === null || !(rel in names)) return;
+      link.textContent = names[rel];
+      link.href = prefix + rel;
+    });
+  }
+
   // ---- Category icons in front of the sidebar and breadcrumb links (ids = last part of the address) ----
   const ICONS = new Set(['keys', 'car', 'motorcycle', 'boat', 'aircraft', 'generic', 'drugs', 'weed', 'cocaine', 'meth', 'lab-supplies',
     'packaging', 'tools', 'electronics', 'valuables',
