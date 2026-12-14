@@ -6,6 +6,10 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+### Fixed
+
+- Redrawn to match the GTA V logos: `stronzo_beer` (blue lettering, silver laurel, Foschia Rossa), `benedict_beer` (green bell, green script), `cluckinbell_fries` (bell with flame comb, no rooster face) and `up_n_atom_fries` (yellow swoosh over the red script).
+
 ### Changed
 
 - Website home: the categories are grouped in three sections, **Everyday**, **Jobs and tools** and **Crime and police**, in a logical order (the menu follows it). Image folders and file paths do not change.
