@@ -95,10 +95,6 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 | `drone` | electronics | Small quadcopter |
 | `boombox` | electronics | Portable speaker |
 | `sim_card` | electronics | SIM card |
-| `salad` | food | Bowl of salad |
-| `orange` | food | Orange |
-| `milkshake` | drink | Milkshake glass |
-| `cocktail` | drink | Cocktail glass |
 
 ## Rules for every icon
 
