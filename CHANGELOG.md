@@ -22,13 +22,15 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ### Added
 
-- 21 icons, each with its full-size picture:
+- 31 icons, each with its full-size picture:
 - Tools (7): `engine_oil`, `oil_filter`, `brake_disc`, `jumper_cables`, `car_jack`, `socket_set`, `frying_pan`.
 - Medical (4): `saline_bag`, `neck_brace`, `oxygen_tank`, `medical_scissors`.
 - Food (5): `salad`, `orange`, `tomato`, `potato`, `carrot`.
 - Drink (2): `milkshake`, `cocktail`.
 - Clothing (2): `hard_hat`, `safety_vest`.
 - Restraints (1): `police_tape`.
+- GTA V brand drinks (7): `patriot_beer`, `benedict_beer`, `dusche_gold_beer`, `stronzo_beer`, `jakeys_lager`, `barracho_beer`, `am_beer`.
+- GTA V brand food (3): `wigwam_burger`, `cluckinbell_fries`, `up_n_atom_fries`.
 
 ## [2.5.0] - 2026-12-14
 

@@ -42,7 +42,7 @@ const SUBGROUPS = {
     ['soft', ['water', 'raine_water', 'soda', 'ecola', 'sprunk', 'lemonade', 'junk_energy', 'burgershot_drink']],
     ['juice', ['grape_juice', 'orange_juice', 'milk', 'milkshake']],
     ['hot', ['coffee', 'bean_machine_coffee', 'tea']],
-    ['alcohol', ['patriot_beer', 'benedict_beer', 'dusche_gold_beer', 'stronzo_beer', 'beer_bottle', 'logger_beer', 'pisswasser', 'bleuterd_champagne', 'cherenkov_vodka', 'richards_whiskey', 'whiskey_bottle', 'wine_bottle', 'spirits_crate', 'cocktail']],
+    ['alcohol', ['jakeys_lager', 'barracho_beer', 'am_beer', 'patriot_beer', 'benedict_beer', 'dusche_gold_beer', 'stronzo_beer', 'beer_bottle', 'logger_beer', 'pisswasser', 'bleuterd_champagne', 'cherenkov_vodka', 'richards_whiskey', 'whiskey_bottle', 'wine_bottle', 'spirits_crate', 'cocktail']],
   ],
   medical: [
     ['firstaid', ['bandage', 'bandaid_box', 'gauze', 'first_aid_kit', 'medikit', 'tourniquet', 'splint', 'ice_pack']],
