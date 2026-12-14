@@ -23,7 +23,7 @@ cards:
     url: /tr/packaging/
     image: /assets/art/categories/packaging.webp
     fit: art
-    text: "Poşetler, streç film, branda ve kutular · 8 eşya"
+    text: "Poşetler, streç film, branda ve kutular · 9 eşya"
   - title: "Aletler"
     icon: tools
     url: /tr/tools/
@@ -42,26 +42,36 @@ cards:
     image: /assets/art/categories/valuables.webp
     fit: art
     text: "Nakit, külçe altın, para çantası, elmas, mücevher ve saat · 12 eşya"
-  - title: "Yiyecek ve içecek"
-    icon: food-drink
-    url: /tr/food-drink/
-    image: /images/food-drink/burger.png
-    text: "Burger, sandviç, donut, su, gazoz ve kahve · 35 eşya"
+  - title: "Yiyecek"
+    icon: food
+    url: /tr/food/
+    image: /images/food/burger.png
+    text: "Burger, sandviç, meyve, atıştırmalık ve et · 18 eşya"
+  - title: "İçecek"
+    icon: drink
+    url: /tr/drink/
+    image: /images/drink/sprunk.png
+    text: "Su, gazoz, kahve, meyve suyu, bira, şarap ve sert içki · 19 eşya"
   - title: "Tıbbi"
     icon: medical
     url: /tr/medical/
     image: /images/medical/medikit.png
-    text: "Bandaj, ilk yardım çantası ve ağrı kesici · 8 eşya"
+    text: "Bandaj, ilk yardım çantası ve ağrı kesici · 12 eşya"
   - title: "Belgeler"
     icon: documents
     url: /tr/documents/
     image: /images/documents/id_card.png
     text: "Kimlik kartı, ehliyet ve cüzdan · 4 eşya"
-  - title: "Balıkçılık ve madencilik"
-    icon: fishing-mining
-    url: /tr/fishing-mining/
-    image: /images/fishing-mining/fishingrod.png
-    text: "Olta, balık, kazma ve taş · 13 eşya"
+  - title: "Balıkçılık ve avcılık"
+    icon: fishing
+    url: /tr/fishing/
+    image: /images/fishing/fishingrod.png
+    text: "Olta, balık, ağ ve yem · 4 eşya"
+  - title: "Madencilik ve hammadde"
+    icon: mining
+    url: /tr/mining/
+    image: /images/mining/pickaxe.png
+    text: "Kazma, cevher, kömür, metal külçe, odun ve taş · 13 eşya"
   - title: "Kelepçeleme"
     icon: restraints
     url: /tr/restraints/
@@ -77,7 +87,7 @@ cards:
     url: /tr/ammo-forensics/
     image: /assets/art/categories/ammo-forensics.webp
     fit: art
-    text: "Kalibreye göre kovanlar ve delil torbası · 12 eşya"
+    text: "Kalibreye göre kovanlar ve delil torbası · 13 eşya"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
@@ -92,7 +102,7 @@ FiveM envanterleri için ücretsiz eşya ikonları.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**ox_inventory**, **qb-inventory** ve tüm FiveM envanterleri için **255** ikon. PNG 256 × 256, şeffaf arka plan, dosya adı = eşya adı. CC0 1.0 (kamu malı) ile ücretsiz, atıf gerekmez.
+**ox_inventory**, **qb-inventory** ve tüm FiveM envanterleri için **267** ikon. PNG 256 × 256, şeffaf arka plan, dosya adı = eşya adı. CC0 1.0 (kamu malı) ile ücretsiz, atıf gerekmez.
 
 Bir kategori seçin veya [tüm eşyalara göz atın]({{ '/tr/all/' | relative_url }}). Büyük görmek, indirmek ya da ox_inventory, QBCore veya ESX için eşya tanımını kopyalamak için bir ikona tıklayın.
 

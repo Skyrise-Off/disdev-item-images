@@ -2,13 +2,31 @@
 
 All notable changes to this project are listed here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/):
-new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to the website a patch release (1.0.1…).
+new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to the website a patch release (1.0.1…), a change that moves image files (new folder) a major release (2.0.0…).
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-14
+
+### Changed (breaking: image paths)
+
+- Two categories are split in four, so each list is shorter and easier to browse:
+  - `food-drink` becomes `food` (18 icons) and `drink` (19 icons).
+  - `fishing-mining` becomes `fishing` (fishing and hunting, 4 icons) and `mining` (mining and raw materials, 13 icons). `shovel` goes to `mining` (a digging tool used for mining and gold panning); `wood_log`, `wood_plank` and `scrap_metal` go to `mining` too, as raw materials.
+- **If you link images by their folder** (`images/food-drink/…`, `images/fishing-mining/…`, on the website or on raw GitHub), update the folder in your links. File names do not change, and the release downloads (`releases/latest/download/<item>.png`, the zips) keep working as before.
+- The old website pages (`/food-drink/`, `/fishing-mining/`, in every language) now forward to the new category of the item in the address (`/food-drink/#milk` opens `/drink/#milk`).
+
 ### Added
 
-- 2 icons, each with its full-size picture: `camera` (electronics), `notebook` (documents).
+- 16 icons, each with its full-size picture:
+- Drink (2): `whiskey_bottle`, `orange_juice`.
+- Medical (4): `epinephrine_pen`, `blood_bag`, `crutch`, `defibrillator`.
+- Fishing (2): `fishing_net`, `fishing_bait`.
+- Mining (2): `gold_pan`, `wood_plank`.
+- Electronics (1): `camera`.
+- Documents (1): `notebook`.
+- Packaging (1): `cloth`.
+- Ammo and forensics (1): `smg_ammo`.
 
 ## [1.5.0] - 2026-12-14
 
@@ -88,7 +106,8 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 - Website in 14 languages: live filter, categories, large preview, downloads and item definitions for ox_inventory, QBCore and ESX, dark and light themes.
 - Release downloads: every icon in one zip, every full-size picture in another.
 
-[Unreleased]: https://github.com/Skyrise-Off/disdev-item-images/compare/v1.5.0...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/disdev-item-images/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v1.5.0...v2.0.0
 [1.5.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v1.2.0...v1.3.0

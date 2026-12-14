@@ -1,7 +1,7 @@
 // Website pages: one folder per language under languages/<code>/, same addresses in every language.
 const fs = require('fs');
 const path = require('path');
-const { ROOT, REPO, DISCORD, PATREON, STATS, ZIP_ICONS, CATEGORIES, LANGS, T, name, text, dirOf, pngs, leaves, total, art } = require('./catalog');
+const { ROOT, REPO, DISCORD, PATREON, STATS, ZIP_ICONS, CATEGORIES, MOVED, LANGS, T, name, text, dirOf, pngs, leaves, total, art } = require('./catalog');
 const { prefix, url, yaml, rel, icon, frontMatter, cardsYaml, itemCard, filterBar, grid, breadcrumb } = require('./html');
 
 const OUT = path.join(ROOT, 'languages');
@@ -66,6 +66,22 @@ ${fill(t.how)}
     } else {
       leaf(cat, null, `${cat.slug}.md`, { nav_order: en ? i + 3 : undefined });
     }
+  });
+  // Old category addresses: a page outside the menu and the search that forwards to the new category (item kept in #hash).
+  MOVED.forEach((m) => {
+    const where = Object.fromEntries(m.to.flatMap((slug) => pngs(slug).map((f) => [f.replace(/\.png$/, ''), slug])));
+    const target = (slug) => `{{ '${url(lang, slug)}' | relative_url }}`;
+    const fields = { layout: 'null', permalink: url(lang, m.slug), sitemap: 'false', nav_exclude: 'true', search_exclude: 'true' };
+    const map = JSON.stringify(Object.fromEntries(m.to.map((slug) => [slug, target(slug)])));
+    fs.mkdirSync(path.join(OUT, lang), { recursive: true });
+    fs.writeFileSync(path.join(OUT, lang, `${m.slug}.html`), frontMatter(fields) + `<!DOCTYPE html>
+<html lang="${lang}"><head><meta charset="utf-8"><title>${m.to.map((slug) => name(lang, { slug })).join(' / ')}</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="${target(m.to[0])}">
+<noscript><meta http-equiv="refresh" content="0; url=${target(m.to[0])}"></noscript>
+<script>var u=${map},w=${JSON.stringify(where)},h=location.hash.slice(1);location.replace((u[w[h]]||u[${JSON.stringify(m.to[0])}])+location.hash);</script>
+</head><body>${m.to.map((slug) => `<p><a href="${target(slug)}">${name(lang, { slug })}</a></p>`).join('')}</body></html>
+`);
+    pages++;
   });
   return pages;
 }

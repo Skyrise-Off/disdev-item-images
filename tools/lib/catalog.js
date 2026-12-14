@@ -40,13 +40,22 @@ const CATEGORIES = [
   { slug: 'tools', icon: 'power_drill' },
   { slug: 'electronics', icon: 'tablet_yellow' },
   { slug: 'valuables', icon: 'diamond' },
-  { slug: 'food-drink', icon: 'burger' },
+  { slug: 'food', icon: 'burger' },
+  { slug: 'drink', icon: 'sprunk' },
   { slug: 'medical', icon: 'medikit' },
   { slug: 'documents', icon: 'id_card' },
-  { slug: 'fishing-mining', icon: 'fishingrod' },
+  { slug: 'fishing', icon: 'fishingrod' },
+  { slug: 'mining', icon: 'pickaxe' },
   { slug: 'restraints', icon: 'handcuffs' },
   { slug: 'tobacco', icon: 'cigarette_pack' },
   { slug: 'ammo-forensics', icon: 'casing_9mm' },
+];
+
+// Old category addresses (split in 2.0.0). Each keeps a small page that sends visitors to the new category of the item
+// in the address (#apple), or to the first new category.
+const MOVED = [
+  { slug: 'food-drink', to: ['food', 'drink'] },
+  { slug: 'fishing-mining', to: ['fishing', 'mining'] },
 ];
 
 const LANGS = require('../i18n');
@@ -89,4 +98,4 @@ function art(base) {
   return null;
 }
 
-module.exports = { ROOT, REPO, SITE, DISCORD, PATREON, STATS, ZIP_ICONS, ZIP_SOURCES, RELEASE, assetUrl, CATEGORIES, LANGS, T, name, text, dirOf, pngs, leaves, count, total, cardIcon, sourceUrl, art };
+module.exports = { ROOT, REPO, SITE, DISCORD, PATREON, STATS, ZIP_ICONS, ZIP_SOURCES, RELEASE, assetUrl, CATEGORIES, MOVED, LANGS, T, name, text, dirOf, pngs, leaves, count, total, cardIcon, sourceUrl, art };

@@ -23,7 +23,7 @@ cards:
     url: /hu/packaging/
     image: /assets/art/categories/packaging.webp
     fit: art
-    text: "Zacskók, sztreccsfólia, ponyva és dobozok · 8 tárgy"
+    text: "Zacskók, sztreccsfólia, ponyva és dobozok · 9 tárgy"
   - title: "Szerszámok"
     icon: tools
     url: /hu/tools/
@@ -42,26 +42,36 @@ cards:
     image: /assets/art/categories/valuables.webp
     fit: art
     text: "Készpénz, aranyrúd, pénzes táska, gyémánt, ékszerek és óra · 12 tárgy"
-  - title: "Étel és ital"
-    icon: food-drink
-    url: /hu/food-drink/
-    image: /images/food-drink/burger.png
-    text: "Hamburger, szendvics, fánk, víz, üdítő és kávé · 35 tárgy"
+  - title: "Étel"
+    icon: food
+    url: /hu/food/
+    image: /images/food/burger.png
+    text: "Hamburger, szendvics, gyümölcs, rágcsálnivaló és hús · 18 tárgy"
+  - title: "Ital"
+    icon: drink
+    url: /hu/drink/
+    image: /images/drink/sprunk.png
+    text: "Víz, üdítő, kávé, gyümölcslé, sör, bor és tömény ital · 19 tárgy"
   - title: "Egészségügy"
     icon: medical
     url: /hu/medical/
     image: /images/medical/medikit.png
-    text: "Kötszer, elsősegélydoboz és fájdalomcsillapító · 8 tárgy"
+    text: "Kötszer, elsősegélydoboz és fájdalomcsillapító · 12 tárgy"
   - title: "Iratok"
     icon: documents
     url: /hu/documents/
     image: /images/documents/id_card.png
     text: "Személyi igazolvány, jogosítvány és pénztárca · 4 tárgy"
-  - title: "Horgászat és bányászat"
-    icon: fishing-mining
-    url: /hu/fishing-mining/
-    image: /images/fishing-mining/fishingrod.png
-    text: "Horgászbot, hal, csákány és kő · 13 tárgy"
+  - title: "Horgászat és vadászat"
+    icon: fishing
+    url: /hu/fishing/
+    image: /images/fishing/fishingrod.png
+    text: "Horgászbot, hal, háló és csali · 4 tárgy"
+  - title: "Bányászat és nyersanyagok"
+    icon: mining
+    url: /hu/mining/
+    image: /images/mining/pickaxe.png
+    text: "Csákány, érc, szén, fémrúd, fa és kő · 13 tárgy"
   - title: "Bilincsek"
     icon: restraints
     url: /hu/restraints/
@@ -77,7 +87,7 @@ cards:
     url: /hu/ammo-forensics/
     image: /assets/art/categories/ammo-forensics.webp
     fit: art
-    text: "Hüvelyek kaliber szerint és bizonyítéktasak · 12 tárgy"
+    text: "Hüvelyek kaliber szerint és bizonyítéktasak · 13 tárgy"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
@@ -92,7 +102,7 @@ Ingyenes tárgyikonok FiveM-inventárokhoz.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**255** ikon az **ox_inventory**, a **qb-inventory** és bármely FiveM-inventár számára. PNG 256 × 256, átlátszó háttér, fájlnév = tárgynév. Ingyenes, CC0 1.0 (közkincs) licenc alatt, forrásmegjelölés nélkül.
+**267** ikon az **ox_inventory**, a **qb-inventory** és bármely FiveM-inventár számára. PNG 256 × 256, átlátszó háttér, fájlnév = tárgynév. Ingyenes, CC0 1.0 (közkincs) licenc alatt, forrásmegjelölés nélkül.
 
 Válassz kategóriát, vagy [nézd meg az összes tárgyat]({{ '/hu/all/' | relative_url }}). Kattints egy ikonra a nagyításhoz, letöltéshez vagy a tárgydefiníció másolásához (ox_inventory, QBCore, ESX).
 

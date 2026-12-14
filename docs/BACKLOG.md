@@ -9,38 +9,15 @@ Icons we want to add next, most used first. Names follow ox_inventory, ESX and Q
 
 Want one of these faster, or one that is missing? [Request an icon](https://github.com/Skyrise-Off/disdev-item-images/issues/new?template=request-icon.yml).
 
-## Priority 1: used on almost every server
-
-| File name | Category | Object |
-|---|---|---|
-| `rifle_ammo` | ammo-forensics | Box of rifle ammunition |
-| `smg_ammo` | ammo-forensics | Box of submachine gun ammunition |
-
-## Priority 2: food, drink and medical
-
-| File name | Category | Object |
-|---|---|---|
-| `whiskey_bottle` | food-drink | Generic whiskey bottle |
-| `orange_juice` | food-drink | Juice carton |
-| `epinephrine_pen` | medical | Auto-injector |
-| `blood_bag` | medical | Blood bag |
-| `crutch` | medical | Crutch |
-| `defibrillator` | medical | Portable defibrillator |
-
 ## Priority 3: crafting, mining, fishing, hunting
 
 | File name | Category | Object |
 |---|---|---|
-| `gold_pan` | fishing-mining | Panning pan |
-| `fishing_net` | fishing-mining | Fishing net |
-| `fishing_bait` | fishing-mining | Tub of bait |
-| `wood_plank` | fishing-mining | Plank |
-| `cloth` | packaging | Roll of fabric |
 | `glass_pane` | packaging | Sheet of glass |
 | `rubber` | packaging | Block of rubber |
 | `hunting_knife` | tools | Hunting knife |
-| `animal_pelt` | fishing-mining | Animal pelt |
-| `raw_meat` | food-drink | Raw game meat |
+| `animal_pelt` | fishing | Animal pelt |
+| `raw_meat` | food | Raw game meat |
 
 ## Priority 4: vehicles, electronics, documents, clothing
 

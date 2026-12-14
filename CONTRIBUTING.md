@@ -8,7 +8,7 @@ Thanks for helping. Small and focused changes are the easiest to accept.
 
 ## Proposing an icon
 
-1. **Format:** PNG, 256 x 256 px, transparent background, the object centred with a little margin. No text, no watermark, no real brand. Logos of fictional GTA V brands only on vehicle keys and on brand items, which go in the category of what the object is (a Burger Shot burger in `images/food-drink/`, Redwood cigarettes in `images/tobacco/`).
+1. **Format:** PNG, 256 x 256 px, transparent background, the object centred with a little margin. No text, no watermark, no real brand. Logos of fictional GTA V brands only on vehicle keys and on brand items, which go in the category of what the object is (a Burger Shot burger in `images/food/`, Redwood cigarettes in `images/tobacco/`).
 2. **Full size (optional):** the original picture, same file name, in the `sources/` folder next to the icon.
 3. **Name:** the file name is the item name, in `snake_case`, in English, without a script or studio prefix.
    - Name what the item is: `weed_baggy`, `power_drill`, `casing_9mm`.
@@ -24,10 +24,12 @@ Thanks for helping. Small and focused changes are the easiest to accept.
    | `images/tools/` | Tools, repair kits, jerry cans |
    | `images/electronics/` | Phones, radios, tablets, hacking devices |
    | `images/valuables/` | Cash, gold, jewels, watches, bank cards |
-   | `images/food-drink/` | Food and drinks, brand ones included (Burger Shot, eCola, Sprunk…) |
+   | `images/food/` | Food, brand ones included (Burger Shot, Cluckin' Bell…) |
+   | `images/drink/` | Drinks, brand ones included (eCola, Sprunk, Pißwasser…) |
    | `images/medical/` | Bandages, medkits, medicine |
    | `images/documents/` | ID cards, licenses, wallets |
-   | `images/fishing-mining/` | Fishing and mining gear and what they bring in |
+   | `images/fishing/` | Fishing and hunting gear and what they bring in |
+   | `images/mining/` | Mining gear, ores, metal bars and raw materials (wood, stone, scrap) |
    | `images/restraints/` | Handcuffs, zip ties, rope |
    | `images/tobacco/` | Cigarettes (brand packs included), lighters |
    | `images/ammo-forensics/` | Casings, evidence |

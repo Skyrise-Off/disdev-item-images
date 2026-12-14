@@ -1,6 +1,6 @@
 ---
 title: "Restraints"
-nav_order: 13
+nav_order: 15
 permalink: /restraints/
 lang: en
 path_key: "restraints/"
