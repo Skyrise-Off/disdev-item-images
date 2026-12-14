@@ -1,5 +1,5 @@
 // Checks docs/BACKLOG.md before icons are made from it:
-// - exactly EXPECTED rows to make;
+// - at most EXPECTED rows (done rows are removed, numbers keep their original value);
 // - no file name already in images/ (any folder, full-size sources/ ignored);
 // - no object already made under another name (synonym table below);
 // - no duplicate in the list, by name or by synonym;
@@ -129,8 +129,8 @@ for (const line of readFileSync(join(ROOT, 'docs/BACKLOG.md'), 'utf8').split(/\r
 }
 
 const problems = [];
-if (rows.length !== EXPECTED) problems.push(`${rows.length} rows, expected ${EXPECTED}`);
-rows.forEach((r, i) => { if (r.n !== i + 1) problems.push(`row ${i + 1} is numbered ${r.n}`); });
+if (rows.length > EXPECTED) problems.push(`${rows.length} rows, at most ${EXPECTED} expected (rows are removed as icons are made)`);
+rows.forEach((r, i) => { if (i > 0 && r.n <= rows[i - 1].n) problems.push(`row number ${r.n} is out of order`); });
 
 const seen = new Map();
 for (const { n, name } of rows) {

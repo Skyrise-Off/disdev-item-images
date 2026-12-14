@@ -16,7 +16,7 @@ const SUBGROUPS = {
   tools: [
     ['hand', ['hammer', 'pliers', 'screwdriver_set', 'wrench', 'saw', 'wire_cutters', 'axe', 'toolbox', 'tools_crate', 'socket_set', 'frying_pan']],
     ['power', ['power_drill', 'angle_grinder', 'cutting_torch', 'welding_mask']],
-    ['vehicle', ['repairkit', 'brake_pads', 'car_battery', 'spare_tire', 'tire', 'spark_plug', 'nitrous_bottle', 'jerry_can', 'brake_disc', 'car_jack', 'engine_oil', 'jumper_cables', 'oil_filter']],
+    ['vehicle', ['neon_kit', 'headlight_bulb', 'transmission', 'advancedrepairkit', 'suspension_kit', 'wheel_rim', 'engine_block', 'turbocharger', 'tirerepairkit', 'repairkit', 'brake_pads', 'car_battery', 'spare_tire', 'tire', 'spark_plug', 'nitrous_bottle', 'jerry_can', 'brake_disc', 'car_jack', 'engine_oil', 'jumper_cables', 'oil_filter']],
     ['breakin', ['lockpick_set', 'crowbar', 'bolt_cutters', 'breaching_charge', 'padlock', 'chain']],
     ['site', ['paint_bucket', 'paint_roller', 'spray_can', 'traffic_cone', 'hose', 'tape_measure']],
     ['outdoor', ['armor_vest', 'gas_mask', 'fire_extinguisher', 'diving_gear', 'parachute', 'harness', 'flashlight', 'lantern', 'tent', 'compass', 'hunting_knife', 'cleaningkit', 'rope_coil']],

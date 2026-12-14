@@ -17,16 +17,7 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
-| 1 | `advancedrepairkit` | `tools` · Vehicle and mechanics | large red metal repair case, lid open on wrenches, a ratchet and spare parts |  |  |
 | 2 | `advancedlockpick` | `tools` · Break-in and security | electric lockpick gun, black and chrome body, thin steel pick at the tip |  |  |
-| 3 | `tirerepairkit` | `tools` · Vehicle and mechanics | small black zip case open on tire plug strips and a T-handle reamer |  |  |
-| 4 | `turbocharger` | `tools` · Vehicle and mechanics | car turbocharger, polished steel snail housing, blue anodized compressor ring |  |  |
-| 5 | `engine_block` | `tools` · Vehicle and mechanics | small V8 car engine block, grey cast aluminum, chrome valve covers |  |  |
-| 6 | `wheel_rim` | `tools` · Vehicle and mechanics | five-spoke silver alloy car wheel rim, no tire, seen at three-quarter angle |  |  |
-| 7 | `suspension_kit` | `tools` · Vehicle and mechanics | red coil-over shock absorber with a black steel spring |  |  |
-| 8 | `transmission` | `tools` · Vehicle and mechanics | car gearbox, grey cast aluminum housing with bolts and output shaft |  |  |
-| 9 | `headlight_bulb` | `tools` · Vehicle and mechanics | xenon car headlight bulb, clear glass with a faint blue glow, metal base |  |  |
-| 10 | `neon_kit` | `tools` · Vehicle and mechanics | coiled flexible underglow neon strip, glowing purple, small black controller |  |  |
 | 11 | `window_tint` | `tools` · Vehicle and mechanics | roll of dark translucent window tint film, partly unrolled |  |  |
 | 12 | `license_plate` | `tools` · Vehicle and mechanics | blank white car license plate, no characters, four screw holes, slight shine |  |  |
 | 13 | `radiator` | `tools` · Vehicle and mechanics | car radiator, thin aluminum fins, black plastic side tanks |  |  |
