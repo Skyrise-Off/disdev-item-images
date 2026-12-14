@@ -18,6 +18,18 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 - `DD_COMMITTED_ONLY=1 node tools/build.js` builds the site from the committed icons only.
 - `tools/lib/groups.js` holds the groups and sub-groups; an icon that is not listed there appears under "Other" and the build prints a warning.
 
+## [2.6.0] - 2026-12-14
+
+### Added
+
+- 21 icons, each with its full-size picture:
+- Tools (7): `engine_oil`, `oil_filter`, `brake_disc`, `jumper_cables`, `car_jack`, `socket_set`, `frying_pan`.
+- Medical (4): `saline_bag`, `neck_brace`, `oxygen_tank`, `medical_scissors`.
+- Food (5): `salad`, `orange`, `tomato`, `potato`, `carrot`.
+- Drink (2): `milkshake`, `cocktail`.
+- Clothing (2): `hard_hat`, `safety_vest`.
+- Restraints (1): `police_tape`.
+
 ## [2.5.0] - 2026-12-14
 
 ### Added

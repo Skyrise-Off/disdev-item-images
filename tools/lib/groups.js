@@ -14,7 +14,7 @@ const GROUPS = [
 // category -> [[sub-group id, [item names]], ...]
 const SUBGROUPS = {
   tools: [
-    ['hand', ['hammer', 'pliers', 'screwdriver_set', 'wrench', 'saw', 'wire_cutters', 'axe', 'toolbox', 'tools_crate']],
+    ['hand', ['hammer', 'pliers', 'screwdriver_set', 'wrench', 'saw', 'wire_cutters', 'axe', 'toolbox', 'tools_crate', 'socket_set', 'frying_pan']],
     ['power', ['power_drill', 'angle_grinder', 'cutting_torch', 'welding_mask']],
     ['vehicle', ['repairkit', 'brake_pads', 'car_battery', 'spare_tire', 'tire', 'spark_plug', 'nitrous_bottle', 'jerry_can', 'brake_disc', 'car_jack', 'engine_oil', 'jumper_cables', 'oil_filter']],
     ['breakin', ['lockpick_set', 'crowbar', 'bolt_cutters', 'breaching_charge', 'padlock', 'chain']],
@@ -35,7 +35,7 @@ const SUBGROUPS = {
   food: [
     ['meals', ['burger', 'burgershot_burger', 'burgershot_fries', 'cluckinbell_bucket', 'hot_dog', 'pizza_this_pizza', 'taco_bomb_taco', 'up_n_atom_burger', 'sandwich', 'toasted_sandwich']],
     ['snacks', ['donut', 'egochaser', 'energy_bar', 'meteorite_bar', 'phat_chips', 'ps_qs_candy']],
-    ['fresh', ['apple', 'banana', 'orange', 'salad', 'raw_meat', 'steak']],
+    ['fresh', ['apple', 'banana', 'orange', 'salad', 'raw_meat', 'steak', 'tomato', 'potato', 'carrot']],
     ['bakery', ['baguette', 'bread', 'cheese', 'egg_carton', 'apple_pie']],
   ],
   drink: [
@@ -47,7 +47,7 @@ const SUBGROUPS = {
   medical: [
     ['firstaid', ['bandage', 'bandaid_box', 'gauze', 'first_aid_kit', 'medikit', 'tourniquet', 'splint', 'ice_pack']],
     ['medicine', ['painkillers', 'pill_blister', 'pill_bottle', 'inhaler', 'eye_drops', 'epinephrine_pen', 'syringe']],
-    ['equipment', ['blood_bag', 'defibrillator', 'stethoscope', 'stretcher', 'thermometer', 'surgical_mask', 'crutch', 'walking_cane']],
+    ['equipment', ['blood_bag', 'defibrillator', 'stethoscope', 'stretcher', 'thermometer', 'surgical_mask', 'crutch', 'walking_cane', 'saline_bag', 'neck_brace', 'oxygen_tank', 'medical_scissors']],
   ],
   documents: [
     ['identity', ['id_card', 'driver_license', 'passport', 'weapon_license', 'police_badge', 'wallet']],

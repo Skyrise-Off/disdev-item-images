@@ -14,35 +14,20 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 | File name | Category | Object |
 |---|---|---|
 | `hot_dog_bun` | food | Plain bun (the hot dog with sausage already exists as `hot_dog`) |
-| `engine_oil` | tools | Plain oil bottle, mechanic |
-| `oil_filter` | tools | Oil filter, mechanic |
-| `brake_disc` | tools | Brake disc, mechanic |
-| `jumper_cables` | tools | Jump leads, mechanic |
-| `car_jack` | tools | Scissor jack, mechanic |
-| `socket_set` | tools | Socket wrench case, mechanic |
 | `radiator` | tools | Car radiator, mechanic |
 | `air_filter` | tools | Air filter, mechanic |
 | `headlight_bulb` | tools | Headlight bulb, mechanic |
 | `license_plate` | tools | Blank plate, mechanic |
-| `saline_bag` | medical | IV saline bag, EMS |
-| `neck_brace` | medical | Cervical collar, EMS |
-| `oxygen_tank` | medical | Small medical oxygen tank, EMS |
-| `medical_scissors` | medical | Trauma shears, EMS |
 | `suture_kit` | medical | Sterile suture kit, EMS |
 | `handcuff_key` | restraints | Small handcuff key, police |
-| `police_tape` | restraints | Roll of tape, police |
 | `fingerprint_kit` | ammo-forensics | Fingerprint powder and brush, police |
 | `breathalyzer` | electronics | Alcohol tester, police |
 | `body_camera` | electronics | Chest camera, police |
-| `frying_pan` | tools | Frying pan, restaurant |
 | `chef_knife` | tools | Kitchen knife (tool, not a weapon), restaurant |
 | `cooking_pot` | tools | Steel pot with lid, restaurant |
 | `pizza_box` | packaging | Closed plain pizza box, restaurant |
 | `coffee_cup` | drink | Takeaway cup, restaurant |
 | `french_fries` | food | Fries in a plain carton, restaurant |
-| `tomato` | food | Tomato, farm and restaurant |
-| `potato` | food | Potato, farm and restaurant |
-| `carrot` | food | Carrot, farm |
 | `wheat` | food | Wheat bundle, farm |
 | `corn` | food | Corn cob, farm |
 | `strawberry` | food | Strawberry, farm |
@@ -55,8 +40,6 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 | `hay_bale` | packaging | Small hay bale, farm |
 | `chainsaw` | tools | Chainsaw, lumberjack |
 | `firewood` | mining | Stack of split logs, lumberjack |
-| `hard_hat` | clothing | Construction helmet, building site |
-| `safety_vest` | clothing | High-visibility vest, building site |
 | `cement_bag` | packaging | Cement sack, building site |
 | `brick` | mining | Clay brick, building site |
 | `nails_box` | tools | Box of nails, building site |
