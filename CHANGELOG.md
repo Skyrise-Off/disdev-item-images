@@ -6,6 +6,12 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+## [2.7.0] - 2026-12-14
+
+### Added
+
+- 33 icons for vehicles and workshops, each with its full-size picture (Tools): `advancedrepairkit`, `tirerepairkit`, `turbocharger`, `engine_block`, `wheel_rim`, `suspension_kit`, `transmission`, `headlight_bulb`, `neon_kit`, `window_tint`, `license_plate`, `radiator`, `alternator`, `piston`, `air_filter`, `exhaust_pipe`, `steering_wheel`, `lug_wrench`, `diagnostic_scanner`, `tuning_chip`, `coolant`, `brake_fluid`, `spray_gun`, `body_repair_kit`, `tow_strap`, `wheel_clamp`, `gas_bottle`, `sandpaper`, `slim_jim`, `duct_tape`, `glass_cutter`, `utility_knife`, `chainsaw`.
+
 ### Fixed
 
 - Redrawn to match the GTA V logos: `stronzo_beer` (blue lettering, silver laurel, Foschia Rossa), `benedict_beer` (green bell, green script), `cluckinbell_fries` (bell with flame comb, no rooster face) and `up_n_atom_fries` (yellow swoosh over the red script).
