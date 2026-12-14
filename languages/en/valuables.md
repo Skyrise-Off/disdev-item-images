@@ -1,6 +1,6 @@
 ---
 title: "Money and valuables"
-nav_order: 15
+nav_order: 16
 permalink: /valuables/
 lang: en
 path_key: "valuables/"

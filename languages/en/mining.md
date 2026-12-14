@@ -1,6 +1,6 @@
 ---
 title: "Mining and raw materials"
-nav_order: 13
+nav_order: 14
 permalink: /mining/
 lang: en
 path_key: "mining/"

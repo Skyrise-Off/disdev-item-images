@@ -1,6 +1,6 @@
 ---
 title: "Food"
-nav_order: 5
+nav_order: 6
 permalink: /food/
 lang: en
 path_key: "food/"

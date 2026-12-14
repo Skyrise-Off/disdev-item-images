@@ -1,6 +1,6 @@
 ---
 title: "Electronics"
-nav_order: 10
+nav_order: 11
 permalink: /electronics/
 lang: en
 path_key: "electronics/"

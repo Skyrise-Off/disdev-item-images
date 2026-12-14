@@ -1,0 +1,23 @@
+---
+title: "Tøj"
+permalink: /da/clothing/
+lang: da
+path_key: "clothing/"
+nav_exclude: true
+search_exclude: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/da/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-home"></use></svg>Forside</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-clothing"></use></svg>Tøj</span></nav>
+
+# Tøj
+
+Bandana · 1 genstande. Klik på et ikon for at se det stort. **Hent PNG** giver inventarikonet i 256 × 256, **Fuld størrelse** det originale billede.
+
+<div class="item-filter"><input type="search" class="item-search" placeholder="Filtrér efter navn…" aria-label="Filtrér efter navn…"></div>
+
+<div class="item-grid" data-text='{"close":"Luk","prev":"Forrige genstand","next":"Næste genstand","copy":"Kopiér navn","copied":"Kopieret!","png":"Hent PNG","full":"Fuld størrelse","copyFor":"Kopiér genstand til","downloads":"downloads"}'>
+<div class="item-card" id="bandana" data-name="bandana" data-cat="clothing" data-icon="{{ '/images/clothing/bandana.png' | relative_url }}" data-full="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/bandana_full.png"><button type="button" class="item-media" aria-label="bandana"><img src="{{ '/images/clothing/bandana.png' | relative_url }}" alt="bandana" loading="lazy" decoding="async" width="256" height="256"></button><code class="item-name" title="bandana">bandana</code><span class="item-count" data-assets="bandana.png bandana_full.png" hidden></span><a class="btn btn-primary item-download" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/bandana.png" download="bandana.png">Hent PNG</a><span class="item-secondary"><a class="btn item-full" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/bandana_full.png">Fuld størrelse</a><button type="button" class="btn item-copy" data-copy="bandana" data-done="Kopieret!">Kopiér navn</button></span></div>
+</div>
+<p class="item-empty" hidden>Ingen genstand matcher dette navn.</p>

@@ -4,7 +4,7 @@
 
 # DisDev Item Images
 
-[![Icons](https://img.shields.io/badge/icons-372-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/all/)
+[![Icons](https://img.shields.io/badge/icons-373-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/all/)
 [![License](https://img.shields.io/badge/license-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
 [![Website](https://img.shields.io/badge/website-browse-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/)
 [![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
@@ -29,12 +29,12 @@
 
 ## What it is
 
-372 item icons, free for every FiveM server. They work with **ox_inventory**, **qb-inventory** and any inventory that shows PNG pictures.
+373 item icons, free for every FiveM server. They work with **ox_inventory**, **qb-inventory** and any inventory that shows PNG pictures.
 
 - **Ready for the inventory.** 256 × 256 PNG, transparent background, one file per item.
 - **Familiar names.** `weed_baggy.png`, `coke_brick.png`, `power_drill.png`, `car_key_pegassi.png`: the file name is the item name.
 - **Full size included.** Most icons come with their original picture in a `sources/` folder, to crop or edit.
-- **Sorted by what they are.** Three groups on the website: **Everyday** (keys, documents, food, drink, tobacco, medical), **Jobs and tools** (tools, electronics, packaging, fishing and hunting, mining) and **Crime and police** (drugs, money and valuables, restraints, ammo and forensics). The big categories are split in sub-groups (hand tools, power tools, vehicle and mechanics…). GTA brand items (Burger Shot, eCola, Sprunk, Redwood…) sit in the category of what they are.
+- **Sorted by what they are.** Three groups on the website: **Everyday** (keys, documents, clothing, food, drink, tobacco, medical), **Jobs and tools** (tools, electronics, packaging, fishing and hunting, mining) and **Crime and police** (drugs, money and valuables, restraints, ammo and forensics). The big categories are split in sub-groups (hand tools, power tools, vehicle and mechanics…). GTA brand items (Burger Shot, eCola, Sprunk, Redwood…) sit in the category of what they are.
 - **A website to find them fast.** Live filter, categories, large preview, one-click download, and item definitions ready to paste for ox_inventory, QBCore and ESX: [skyrise-off.github.io/disdev-item-images/](https://skyrise-off.github.io/disdev-item-images/)
 - **Free for paid servers too.** CC0 1.0 (public domain): no credit required.
 
@@ -60,6 +60,7 @@
 | [**Keys: Aircraft keys**](https://skyrise-off.github.io/disdev-item-images/keys/aircraft/) | 5 | <img src="images/keys/aircraft/aircraft_key_buckingham.png" width="56" alt="aircraft_key_buckingham"> <img src="images/keys/aircraft/aircraft_key_eberhard.png" width="56" alt="aircraft_key_eberhard"> <img src="images/keys/aircraft/aircraft_key_mammoth.png" width="56" alt="aircraft_key_mammoth"> <img src="images/keys/aircraft/aircraft_key_nagasaki.png" width="56" alt="aircraft_key_nagasaki"> <img src="images/keys/aircraft/aircraft_key_western.png" width="56" alt="aircraft_key_western"> |
 | [**Keys: Generic keys**](https://skyrise-off.github.io/disdev-item-images/keys/generic/) | 24 | <img src="images/keys/generic/car_key_blue_rim.png" width="56" alt="car_key_blue_rim"> <img src="images/keys/generic/car_key_classic_red.png" width="56" alt="car_key_classic_red"> <img src="images/keys/generic/car_key_flip_black.png" width="56" alt="car_key_flip_black"> <img src="images/keys/generic/car_key_flip_chrome.png" width="56" alt="car_key_flip_chrome"> <img src="images/keys/generic/car_key_flip_green_tag.png" width="56" alt="car_key_flip_green_tag"> |
 | [**Documents**](https://skyrise-off.github.io/disdev-item-images/documents/) | 13 | <img src="images/documents/binder.png" width="56" alt="binder"> <img src="images/documents/clipboard.png" width="56" alt="clipboard"> <img src="images/documents/driver_license.png" width="56" alt="driver_license"> <img src="images/documents/id_card.png" width="56" alt="id_card"> <img src="images/documents/lottery_ticket.png" width="56" alt="lottery_ticket"> |
+| [**Clothing**](https://skyrise-off.github.io/disdev-item-images/clothing/) | 1 | <img src="images/clothing/bandana.png" width="56" alt="bandana"> |
 | [**Food**](https://skyrise-off.github.io/disdev-item-images/food/) | 27 | <img src="images/food/apple.png" width="56" alt="apple"> <img src="images/food/apple_pie.png" width="56" alt="apple_pie"> <img src="images/food/baguette.png" width="56" alt="baguette"> <img src="images/food/banana.png" width="56" alt="banana"> <img src="images/food/bread.png" width="56" alt="bread"> |
 | [**Drinks**](https://skyrise-off.github.io/disdev-item-images/drink/) | 25 | <img src="images/drink/bean_machine_coffee.png" width="56" alt="bean_machine_coffee"> <img src="images/drink/beer_bottle.png" width="56" alt="beer_bottle"> <img src="images/drink/bleuterd_champagne.png" width="56" alt="bleuterd_champagne"> <img src="images/drink/burgershot_drink.png" width="56" alt="burgershot_drink"> <img src="images/drink/cherenkov_vodka.png" width="56" alt="cherenkov_vodka"> |
 | [**Tobacco**](https://skyrise-off.github.io/disdev-item-images/tobacco/) | 5 | <img src="images/tobacco/cigarette_carton.png" width="56" alt="cigarette_carton"> <img src="images/tobacco/cigarette_pack.png" width="56" alt="cigarette_pack"> <img src="images/tobacco/debonaire_cigarettes.png" width="56" alt="debonaire_cigarettes"> <img src="images/tobacco/lighter.png" width="56" alt="lighter"> <img src="images/tobacco/redwood_cigarettes.png" width="56" alt="redwood_cigarettes"> |

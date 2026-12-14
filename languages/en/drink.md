@@ -1,6 +1,6 @@
 ---
 title: "Drinks"
-nav_order: 6
+nav_order: 7
 permalink: /drink/
 lang: en
 path_key: "drink/"

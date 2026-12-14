@@ -1,0 +1,20 @@
+---
+title: "Clothing"
+nav_order: 5
+permalink: /clothing/
+lang: en
+path_key: "clothing/"
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Clothing
+
+Bandana · 1 items. Click an icon to see it large. **Download PNG** gives the 256 × 256 inventory icon, **Full size** the original picture.
+
+<div class="item-filter"><input type="search" class="item-search" placeholder="Filter by name…" aria-label="Filter by name…"></div>
+
+<div class="item-grid" data-text='{"close":"Close","prev":"Previous item","next":"Next item","copy":"Copy name","copied":"Copied!","png":"Download PNG","full":"Full size","copyFor":"Copy item for","downloads":"downloads"}'>
+<div class="item-card" id="bandana" data-name="bandana" data-cat="clothing" data-icon="{{ '/images/clothing/bandana.png' | relative_url }}" data-full="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/bandana_full.png"><button type="button" class="item-media" aria-label="bandana"><img src="{{ '/images/clothing/bandana.png' | relative_url }}" alt="bandana" loading="lazy" decoding="async" width="256" height="256"></button><code class="item-name" title="bandana">bandana</code><span class="item-count" data-assets="bandana.png bandana_full.png" hidden></span><a class="btn btn-primary item-download" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/bandana.png" download="bandana.png">Download PNG</a><span class="item-secondary"><a class="btn item-full" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/bandana_full.png">Full size</a><button type="button" class="btn item-copy" data-copy="bandana" data-done="Copied!">Copy name</button></span></div>
+</div>
+<p class="item-empty" hidden>No item matches this name.</p>

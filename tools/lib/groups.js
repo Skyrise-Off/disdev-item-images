@@ -6,7 +6,7 @@
 // A new icon that is not listed here is shown under "Other" and the build prints a warning: add it to its sub-group.
 
 const GROUPS = [
-  { id: 'everyday', cats: ['keys', 'documents', 'food', 'drink', 'tobacco', 'medical'] },
+  { id: 'everyday', cats: ['keys', 'documents', 'clothing', 'food', 'drink', 'tobacco', 'medical'] },
   { id: 'jobs', cats: ['tools', 'electronics', 'packaging', 'fishing', 'mining'] },
   { id: 'crime', cats: ['drugs', 'valuables', 'restraints', 'ammo-forensics'] },
 ];

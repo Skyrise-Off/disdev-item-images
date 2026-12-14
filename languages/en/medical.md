@@ -1,6 +1,6 @@
 ---
 title: "Medical"
-nav_order: 8
+nav_order: 9
 permalink: /medical/
 lang: en
 path_key: "medical/"

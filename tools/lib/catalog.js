@@ -37,6 +37,7 @@ const CATEGORIES = [
   // Everyday
   { slug: 'keys', featured: ['car/car_key_pegassi', 'motorcycle/motorcycle_key_dinka', 'boat/boat_key_dinka'], children: ['car', 'motorcycle', 'boat', 'aircraft', 'generic'].map((slug) => ({ slug })) },
   { slug: 'documents', featured: ['id_card', 'passport', 'driver_license'] },
+  { slug: 'clothing' },
   { slug: 'food', featured: ['burger', 'apple', 'donut'] },
   { slug: 'drink', featured: ['sprunk', 'coffee', 'wine_bottle'] },
   { slug: 'tobacco', featured: ['cigarette_pack', 'lighter', 'cigarette_carton'] },

@@ -9,6 +9,7 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 ### Changed
 
 - Website home: the categories are grouped in three sections, **Everyday**, **Jobs and tools** and **Crime and police**, in a logical order (the menu follows it). Image folders and file paths do not change.
+- New category **Clothing** (in Everyday) with the `bandana`, which was not shown on the website before. The folder `images/clothing/` is unchanged. Balaclava, gloves, sleeping bag and umbrella stay in Packaging (sub-group "Clothes and gear").
 - Category cards show 3 icons of their category side by side instead of a scene or a single icon, with the same height everywhere. The big category scenes are removed; the banner stays.
 - Big categories (tools, electronics, money and valuables, food, drinks, medical, documents, fishing and hunting, mining, packaging, ammo and forensics) are split into sub-groups, with filter buttons above the icons. Icons are listed by sub-group.
 - Category descriptions are generated from these sub-groups, so they match the real content (gems, heavy tools, medical items and the icons added in 2.2.0 to 2.5.0 now appear). The README lists the groups.
