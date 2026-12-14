@@ -13,30 +13,29 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 
 | File name | Category | Object |
 |---|---|---|
-| `car_parts_box` | packaging | Cardboard box of car parts |
-| `cigarette_carton` | tobacco | Carton of cigarette packs, plain |
-| `clothes_box` | packaging | Cardboard box of folded clothes |
-| `electronics_box` | packaging | Cardboard box of consumer electronics, plain |
 | `spirits_crate` | drink | Wooden crate of spirits bottles |
 | `tools_crate` | tools | Crate of hand tools |
-| `watch_box` | valuables | Open watch gift box with a watch |
-| `tire` | tools | Car tyre |
-| `electronic_kit` | electronics | Electronics repair kit |
-| `silver_bar` | mining | Silver bar |
-| `steel_bar` | mining | Steel bar |
-| `gas_mask` | tools | Gas mask |
-| `night_vision_goggles` | electronics | Night vision goggles |
-| `pliers` | tools | Pliers |
-| `axe` | tools | Woodcutting axe |
-| `stretcher` | medical | Folding stretcher |
-| `surgical_mask` | medical | Surgical mask |
-| `ice_pack` | medical | Instant ice pack |
-| `toasted_sandwich` | food | Toasted sandwich |
-| `grape_juice` | drink | Bottle of grape juice |
-| `energy_bar` | food | Plain energy bar |
-| `emerald` | valuables | Cut emerald |
-| `ruby` | valuables | Cut ruby |
-| `sapphire` | valuables | Cut sapphire |
+| `electronic_kit` | electronics | Electronics repair kit (the generator asked for a reference image twice, try another wording) |
+| `compass` | tools | Brass compass |
+| `map` | documents | Folded paper map, no text |
+| `binder` | documents | Ring binder, plain |
+| `tackle_box` | fishing | Open tackle box |
+| `fishing_lure` | fishing | Fishing lure |
+| `crab` | fishing | Cooked crab |
+| `lobster` | fishing | Lobster |
+| `deer_antlers` | fishing | Deer antlers |
+| `feathers` | fishing | Bundle of feathers |
+| `thermometer` | medical | Medical thermometer |
+| `inhaler` | medical | Asthma inhaler, plain |
+| `splint` | medical | Arm splint |
+| `eye_drops` | medical | Eye drops bottle, plain |
+| `aluminum_bar` | mining | Aluminium bar |
+| `diamond_raw` | mining | Rough uncut diamond |
+| `baguette` | food | Baguette |
+| `cheese` | food | Wedge of cheese |
+| `egg_carton` | food | Carton of eggs |
+| `lemonade` | drink | Glass of lemonade |
+| `tea` | drink | Cup of tea |
 
 ## Rules for every icon
 

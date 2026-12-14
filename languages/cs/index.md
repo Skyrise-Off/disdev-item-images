@@ -23,40 +23,40 @@ cards:
     url: /cs/packaging/
     image: /assets/art/categories/packaging.webp
     fit: art
-    text: "Sáčky, strečová fólie, plachta a krabice · 15 předmětů"
+    text: "Sáčky, strečová fólie, plachta a krabice · 16 předmětů"
   - title: "Nářadí"
     icon: tools
     url: /cs/tools/
     image: /assets/art/categories/tools.webp
     fit: art
-    text: "Aku vrtačka, sada paklíčů, opravná sada a kanystr · 30 předmětů"
+    text: "Aku vrtačka, sada paklíčů, opravná sada a kanystr · 34 předmětů"
   - title: "Elektronika"
     icon: electronics
     url: /cs/electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Telefony, vysílačky, tablety a hackerská zařízení · 22 předmětů"
+    text: "Telefony, vysílačky, tablety a hackerská zařízení · 24 předmětů"
   - title: "Peníze a cennosti"
     icon: valuables
     url: /cs/valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Hotovost, zlatý slitek, taška s penězi, diamant, šperky a hodinky · 14 předmětů"
+    text: "Hotovost, zlatý slitek, taška s penězi, diamant, šperky a hodinky · 18 předmětů"
   - title: "Jídlo"
     icon: food
     url: /cs/food/
     image: /images/food/burger.png
-    text: "Burgery, sendviče, ovoce, svačiny a maso · 19 předmětů"
+    text: "Burgery, sendviče, ovoce, svačiny a maso · 21 předmětů"
   - title: "Nápoje"
     icon: drink
     url: /cs/drink/
     image: /images/drink/sprunk.png
-    text: "Voda, limonáda, káva, džus, pivo, víno a lihoviny · 19 předmětů"
+    text: "Voda, limonáda, káva, džus, pivo, víno a lihoviny · 20 předmětů"
   - title: "Zdravotnické"
     icon: medical
     url: /cs/medical/
     image: /images/medical/medikit.png
-    text: "Obvaz, lékárnička a léky proti bolesti · 14 předmětů"
+    text: "Obvaz, lékárnička a léky proti bolesti · 17 předmětů"
   - title: "Doklady"
     icon: documents
     url: /cs/documents/
@@ -71,7 +71,7 @@ cards:
     icon: mining
     url: /cs/mining/
     image: /images/mining/pickaxe.png
-    text: "Krumpáč, rudy, uhlí, kovové pruty, dřevo a kámen · 13 předmětů"
+    text: "Krumpáč, rudy, uhlí, kovové pruty, dřevo a kámen · 15 předmětů"
   - title: "Pouta"
     icon: restraints
     url: /cs/restraints/
@@ -81,7 +81,7 @@ cards:
     icon: tobacco
     url: /cs/tobacco/
     image: /images/tobacco/cigarette_pack.png
-    text: "Krabička cigaret a zapalovač · 4 předmětů"
+    text: "Krabička cigaret a zapalovač · 5 předmětů"
   - title: "Střelivo a kriminalistika"
     icon: ammo-forensics
     url: /cs/ammo-forensics/
@@ -102,7 +102,7 @@ Ikony předmětů zdarma pro inventáře FiveM.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**306** ikon pro **ox_inventory**, **qb-inventory** a jakýkoli inventář FiveM. PNG 256 × 256, průhledné pozadí, název souboru = název předmětu. Zdarma pod licencí CC0 1.0 (volné dílo), bez povinného uvedení autora.
+**326** ikon pro **ox_inventory**, **qb-inventory** a jakýkoli inventář FiveM. PNG 256 × 256, průhledné pozadí, název souboru = název předmětu. Zdarma pod licencí CC0 1.0 (volné dílo), bez povinného uvedení autora.
 
 Vyberte kategorii nebo [projděte všechny předměty]({{ '/cs/all/' | relative_url }}). Klikněte na ikonu pro zvětšení, stažení nebo zkopírování definice předmětu pro ox_inventory, QBCore či ESX.
 

@@ -22,40 +22,40 @@ cards:
     url: /packaging/
     image: /assets/art/categories/packaging.webp
     fit: art
-    text: "Baggies, stretch wrap, tarp and boxes · 15 items"
+    text: "Baggies, stretch wrap, tarp and boxes · 16 items"
   - title: "Tools"
     icon: tools
     url: /tools/
     image: /assets/art/categories/tools.webp
     fit: art
-    text: "Power drill, lockpick set, repair kit and jerry can · 30 items"
+    text: "Power drill, lockpick set, repair kit and jerry can · 34 items"
   - title: "Electronics"
     icon: electronics
     url: /electronics/
     image: /assets/art/categories/electronics.webp
     fit: art
-    text: "Phones, radios, tablets and hacking devices · 22 items"
+    text: "Phones, radios, tablets and hacking devices · 24 items"
   - title: "Money and valuables"
     icon: valuables
     url: /valuables/
     image: /assets/art/categories/valuables.webp
     fit: art
-    text: "Cash, gold bar, cash bag, diamond, jewelry and watch · 14 items"
+    text: "Cash, gold bar, cash bag, diamond, jewelry and watch · 18 items"
   - title: "Food"
     icon: food
     url: /food/
     image: /images/food/burger.png
-    text: "Burgers, sandwiches, fruit, snacks and meat · 19 items"
+    text: "Burgers, sandwiches, fruit, snacks and meat · 21 items"
   - title: "Drinks"
     icon: drink
     url: /drink/
     image: /images/drink/sprunk.png
-    text: "Water, soda, coffee, juice, beer, wine and spirits · 19 items"
+    text: "Water, soda, coffee, juice, beer, wine and spirits · 20 items"
   - title: "Medical"
     icon: medical
     url: /medical/
     image: /images/medical/medikit.png
-    text: "Bandage, medkit and painkillers · 14 items"
+    text: "Bandage, medkit and painkillers · 17 items"
   - title: "Documents"
     icon: documents
     url: /documents/
@@ -70,7 +70,7 @@ cards:
     icon: mining
     url: /mining/
     image: /images/mining/pickaxe.png
-    text: "Pickaxe, ores, coal, metal bars, wood and stone · 13 items"
+    text: "Pickaxe, ores, coal, metal bars, wood and stone · 15 items"
   - title: "Restraints"
     icon: restraints
     url: /restraints/
@@ -80,7 +80,7 @@ cards:
     icon: tobacco
     url: /tobacco/
     image: /images/tobacco/cigarette_pack.png
-    text: "Cigarette pack and lighter · 4 items"
+    text: "Cigarette pack and lighter · 5 items"
   - title: "Ammo and forensics"
     icon: ammo-forensics
     url: /ammo-forensics/
@@ -101,7 +101,7 @@ Free item icons for FiveM inventories.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/releases" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Downloads" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**306** icons for **ox_inventory**, **qb-inventory** and any FiveM inventory. 256 × 256 PNG, transparent background, file name = item name. Free under CC0 1.0 (public domain), no credit required.
+**326** icons for **ox_inventory**, **qb-inventory** and any FiveM inventory. 256 × 256 PNG, transparent background, file name = item name. Free under CC0 1.0 (public domain), no credit required.
 
 Pick a category or [browse all items]({{ '/all/' | relative_url }}). Click an icon to see it large, download it, or copy its item definition for ox_inventory, QBCore or ESX.
 

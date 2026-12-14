@@ -6,6 +6,21 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+## [2.3.0] - 2026-12-14
+
+### Added
+
+- 20 icons, each with its full-size picture:
+- Tools (4): `tire`, `gas_mask`, `pliers`, `axe`.
+- Electronics (2): `night_vision_goggles`, `headphones`.
+- Medical (3): `surgical_mask`, `stretcher`, `ice_pack`.
+- Packaging (1): `cardboard_box`.
+- Mining (2): `silver_bar`, `steel_bar`.
+- Money and valuables (4): `emerald`, `ruby`, `sapphire`, `watch_box`.
+- Food (2): `toasted_sandwich`, `energy_bar`.
+- Drink (1): `grape_juice`.
+- Tobacco (1): `cigarette_carton`.
+
 ## [2.2.0] - 2026-12-14
 
 ### Added
