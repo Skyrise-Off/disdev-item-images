@@ -1,14 +1,14 @@
 // Checks the website and the README (run by tools/build.js, or alone: node tools/check-links.js):
 // - every page link (cards, language menu, breadcrumbs) points to an existing permalink,
 // - every image, download, icon or full-size link points to an existing file,
-// - every relative README link points to an existing file and every website link to a page.
+// - every relative link of the READMEs points to an existing file and every website link to a page.
 const fs = require('fs');
 const path = require('path');
 const { ROOT, SITE, LANGS, RELEASE } = require('./lib/catalog');
 const { prefix } = require('./lib/html');
 
 // Repository documents, not website pages.
-const REPO_DOCS = ['README.md', 'CHANGELOG.md', 'CONTRIBUTING.md', 'CODE_OF_CONDUCT.md', 'PULL_REQUEST_TEMPLATE.md'];
+const REPO_DOCS = ['README.md', 'README.fr.md', 'CHANGELOG.md', 'CONTRIBUTING.md', 'CODE_OF_CONDUCT.md', 'PULL_REQUEST_TEMPLATE.md', 'RELEASE-POST.md'];
 
 function markdownPages(dir, found = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -58,11 +58,13 @@ function checkLinks() {
     if (key !== undefined) for (const l of LANGS) check(where, prefix(l.code) + key);
   }
 
-  const readme = fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8');
-  for (const [, t] of readme.matchAll(/(?:\]\(|src=")([^)"\s#]+)/g)) {
-    if (t.startsWith(SITE)) check('README.md', '/' + t.slice(SITE.length));
-    else if (t.startsWith(RELEASE)) check('README.md', t);
-    else if (!/^https?:/.test(t)) { links++; if (!fileExists(t)) fail('README.md', `missing ${t}`); }
+  for (const file of ['README.md', 'README.fr.md']) {
+    const readme = fs.readFileSync(path.join(ROOT, file), 'utf8');
+    for (const [, t] of readme.matchAll(/(?:\]\(|src=")([^)"\s#]+)/g)) {
+      if (t.startsWith(SITE)) check(file, '/' + t.slice(SITE.length));
+      else if (t.startsWith(RELEASE)) check(file, t);
+      else if (!/^https?:/.test(t)) { links++; if (!fileExists(t)) fail(file, `missing ${t}`); }
+    }
   }
 
   for (const inc of ['cards.html', 'header_custom.html', 'head_custom.html', 'footer_custom.html', 'lang-menu.html', 'title.html']) {

@@ -23,6 +23,7 @@ exclude:
   - tools/
   - dist/
   - README.md
+  - README.fr.md
   - CHANGELOG.md
   - CONTRIBUTING.md
   - CODE_OF_CONDUCT.md

@@ -10,7 +10,7 @@ const PATREON = 'https://www.patreon.com/disdevoff';
 
 // Public repository stats (README header and website home): [label, badge image, link].
 const BADGE = 'style=flat-square&labelColor=23252f&color=7c3aed';
-const GH = 'Skyrise-Off/disdev-item-images';
+const GH = REPO.replace('https://github.com/', '');
 // Release assets (made by tools/release.js); "latest" always points to the newest release.
 const ZIP_ICONS = `${REPO}/releases/latest/download/disdev-item-images-icons.zip`;
 const ZIP_SOURCES = `${REPO}/releases/latest/download/disdev-item-images-sources.zip`;
@@ -135,4 +135,11 @@ function subgroups(slug) {
   return groups;
 }
 
-module.exports = { GROUPS, subgroups, groupLabel: label, ROOT, REPO, SITE, DISCORD, PATREON, STATS, ZIP_ICONS, ZIP_SOURCES, RELEASE, assetUrl, CATEGORIES, MOVED, LANGS, T, unit, name, text, dirOf, pngs, leaves, count, total, cardImages, sourceUrl, art };
+module.exports = {
+  // constants and links
+  ROOT, REPO, SITE, DISCORD, PATREON, STATS, ZIP_ICONS, ZIP_SOURCES, RELEASE, assetUrl,
+  // categories, groups and texts
+  GROUPS, CATEGORIES, MOVED, LANGS, T, subgroups, groupLabel: label, unit, name, text,
+  // images
+  dirOf, pngs, leaves, count, total, cardImages, sourceUrl, art,
+};

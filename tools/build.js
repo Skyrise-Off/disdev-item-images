@@ -1,13 +1,13 @@
-// Builds the website pages (languages/<code>/) and README.md from the images/ folder, then checks every link.
+// Builds the website pages (languages/<code>/) and the READMEs (README.md, README.fr.md) from the images/ folder, then checks every link.
 // Run after adding, renaming or removing an image:  node tools/build.js
 const fs = require('fs');
 const path = require('path');
 const { ROOT, total } = require('./lib/catalog');
 const { buildPages } = require('./lib/pages');
-const { readme } = require('./lib/readme');
+const { readmes } = require('./lib/readme');
 const { checkLinks } = require('./check-links');
 
 const pages = buildPages();
-fs.writeFileSync(path.join(ROOT, 'README.md'), readme());
-console.log(`${pages} pages and README.md written, ${total()} icons`);
+for (const [file, content] of readmes()) fs.writeFileSync(path.join(ROOT, file), content);
+console.log(`${pages} pages and the READMEs written, ${total()} icons`);
 process.exit(checkLinks() ? 0 : 1);
