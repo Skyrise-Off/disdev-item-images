@@ -9,7 +9,7 @@ search_exclude: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/fr/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-home"></use></svg>Accueil</a><span class="crumbs-sep" aria-hidden="true">›</span><a href="{{ '/fr/drugs/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-drugs"></use></svg>Drogues</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-lab-supplies"></use></svg>Matériel de labo</span></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/fr/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-home"></use></svg>Accueil</a><span class="crumbs-sep" aria-hidden="true">›</span><a href="{{ '/fr/drugs/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-drugs"></use></svg>Drogues</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-lab-supplies"></use></svg>Matériel de labo</span></nav>
 
 # Matériel de labo
 

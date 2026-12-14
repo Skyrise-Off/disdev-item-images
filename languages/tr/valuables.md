@@ -9,7 +9,7 @@ search_exclude: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/tr/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-home"></use></svg>Ana sayfa</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-valuables"></use></svg>Para ve değerli eşyalar</span></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/tr/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-home"></use></svg>Ana sayfa</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-valuables"></use></svg>Para ve değerli eşyalar</span></nav>
 
 # Para ve değerli eşyalar
 

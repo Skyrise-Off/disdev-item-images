@@ -9,11 +9,11 @@ search_exclude: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/cs/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-home"></use></svg>Domů</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-clothing"></use></svg>Oblečení</span></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/cs/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-home"></use></svg>Domů</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-clothing"></use></svg>Oblečení</span></nav>
 
 # Oblečení
 
-Bandana · 1 předmětů. Klikněte na ikonu pro zvětšení. **Stáhnout PNG** dává ikonu inventáře 256 × 256, **Plná velikost** původní obrázek.
+Bandana · 1 položka. Klikněte na ikonu pro zvětšení. **Stáhnout PNG** dává ikonu inventáře 256 × 256, **Plná velikost** původní obrázek.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrovat podle názvu…" aria-label="Filtrovat podle názvu…"></div>
 

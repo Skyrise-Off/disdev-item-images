@@ -9,7 +9,7 @@ search_exclude: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/de/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-home"></use></svg>Start</a><span class="crumbs-sep" aria-hidden="true">›</span><a href="{{ '/de/drugs/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-drugs"></use></svg>Drogen</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-meth"></use></svg>Meth</span></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/de/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-home"></use></svg>Start</a><span class="crumbs-sep" aria-hidden="true">›</span><a href="{{ '/de/drugs/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-drugs"></use></svg>Drogen</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-meth"></use></svg>Meth</span></nav>
 
 # Meth
 

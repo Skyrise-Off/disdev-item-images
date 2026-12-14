@@ -66,6 +66,8 @@ const LANGS = require('../i18n');
 const { GROUPS, SUBGROUPS } = require('./groups');
 const { label } = require('./groups-i18n');
 const T = Object.fromEntries(LANGS.map((l) => [l.code, l]));
+// "1 item" / "12 items"
+const unit = (lang, n) => (n === 1 ? T[lang].item : T[lang].items);
 const name = (lang, cat) => T[lang].cat[cat.slug][0];
 // Card and page text: generated from the sub-group labels when the category has some (so it always matches the content), else written in i18n.js.
 const text = (lang, cat) => (SUBGROUPS[cat.slug] ? SUBGROUPS[cat.slug].map(([id]) => label(lang, `${cat.slug}.${id}`)).join(' / ') : T[lang].cat[cat.slug][1]);
@@ -73,10 +75,16 @@ const text = (lang, cat) => (SUBGROUPS[cat.slug] ? SUBGROUPS[cat.slug].map(([id]
 // A top category's folder is its slug; a sub-category's folder is parent/child.
 const dirOf = (cat, parent) => (parent ? `${parent.slug}/${cat.slug}` : cat.slug);
 
+// DD_COMMITTED_ONLY=1 node tools/build.js builds the site from the icons already committed in Git (ignores new files still being added).
+const committed = process.env.DD_COMMITTED_ONLY
+  ? new Set(require('child_process').execFileSync('git', ['ls-files', 'images'], { cwd: ROOT, encoding: 'utf8' }).split('\n'))
+  : null;
+
 /** Sorted PNG file names of one image folder. */
 function pngs(dir) {
   const full = path.join(ROOT, 'images', dir);
-  return fs.existsSync(full) ? fs.readdirSync(full).filter((f) => f.endsWith('.png')).sort() : [];
+  const files = fs.existsSync(full) ? fs.readdirSync(full).filter((f) => f.endsWith('.png')).sort() : [];
+  return committed ? files.filter((f) => committed.has(`images/${dir}/${f}`)) : files;
 }
 
 /** Every folder that holds icons, as [parent or null, category]. */
@@ -118,7 +126,7 @@ function subgroups(slug) {
   const listed = new Set(defs.flatMap(([, items]) => items));
   const groups = defs.map(([id, items]) => ({ id, key: `${slug}.${id}`, items: items.filter((i) => files.includes(i)) }));
   const missing = defs.flatMap(([, items]) => items).filter((i) => !files.includes(i));
-  if (missing.length) throw new Error(`groups.js: ${slug} lists icons that do not exist: ${missing.join(', ')}`);
+  if (missing.length) console.warn(`WARNING: groups.js lists icons of ${slug} that are not in the folder (yet): ${missing.join(', ')}`);
   const rest = files.filter((i) => !listed.has(i));
   if (rest.length) {
     console.warn(`WARNING: ${slug} has icons without a sub-group (shown under Other): ${rest.join(', ')}. Add them in tools/lib/groups.js.`);
@@ -127,4 +135,4 @@ function subgroups(slug) {
   return groups;
 }
 
-module.exports = { GROUPS, subgroups, groupLabel: label, ROOT, REPO, SITE, DISCORD, PATREON, STATS, ZIP_ICONS, ZIP_SOURCES, RELEASE, assetUrl, CATEGORIES, MOVED, LANGS, T, name, text, dirOf, pngs, leaves, count, total, cardImages, sourceUrl, art };
+module.exports = { GROUPS, subgroups, groupLabel: label, ROOT, REPO, SITE, DISCORD, PATREON, STATS, ZIP_ICONS, ZIP_SOURCES, RELEASE, assetUrl, CATEGORIES, MOVED, LANGS, T, unit, name, text, dirOf, pngs, leaves, count, total, cardImages, sourceUrl, art };

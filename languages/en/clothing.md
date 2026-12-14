@@ -10,7 +10,7 @@ path_key: "clothing/"
 
 # Clothing
 
-Bandana · 1 items. Click an icon to see it large. **Download PNG** gives the 256 × 256 inventory icon, **Full size** the original picture.
+Bandana · 1 item. Click an icon to see it large. **Download PNG** gives the 256 × 256 inventory icon, **Full size** the original picture.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filter by name…" aria-label="Filter by name…"></div>
 

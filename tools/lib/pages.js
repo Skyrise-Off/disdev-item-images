@@ -1,7 +1,7 @@
 // Website pages: one folder per language under languages/<code>/, same addresses in every language.
 const fs = require('fs');
 const path = require('path');
-const { ROOT, REPO, DISCORD, PATREON, STATS, ZIP_ICONS, CATEGORIES, GROUPS, MOVED, LANGS, T, name, text, dirOf, pngs, leaves, total, art, subgroups, groupLabel } = require('./catalog');
+const { ROOT, REPO, DISCORD, PATREON, STATS, ZIP_ICONS, CATEGORIES, GROUPS, MOVED, LANGS, T, unit, name, text, dirOf, pngs, leaves, total, art, subgroups, groupLabel } = require('./catalog');
 const { prefix, url, yaml, rel, icon, frontMatter, cardsYaml, itemCard, filterBar, grid, breadcrumb } = require('./html');
 
 const OUT = path.join(ROOT, 'languages');
@@ -58,7 +58,7 @@ ${GROUPS.map((g) => `## ${groupLabel(lang, 'group.' + g.id)}\n{: .dd-group-title
       const cards = files.map((f) => itemCard(lang, dir, f, (parent || c).slug, tagOf(f)));
       const trail = parent ? [[name(lang, parent), [parent.slug]], [name(lang, c), slugs]] : [[name(lang, c), slugs]];
       page(file, fields(c, slugs, extra),
-        `\n${breadcrumb(lang, trail)}# ${name(lang, c)}\n\n${text(lang, c)} · ${cards.length} ${t.items}. ${t.leafIntro}\n\n${filterBar(lang, subs && subs.map((s) => [`${groupLabel(lang, s.key)} (${s.items.length})`, s.id]), 'tag')}\n\n${grid(lang, cards)}`);
+        `\n${breadcrumb(lang, trail)}# ${name(lang, c)}\n\n${text(lang, c)} · ${cards.length} ${unit(lang, cards.length)}. ${t.leafIntro}\n\n${filterBar(lang, subs && subs.map((s) => [`${groupLabel(lang, s.key)} (${s.items.length})`, s.id]), 'tag')}\n\n${grid(lang, cards)}`);
     };
     if (cat.children) {
       page(`${cat.slug}/index.md`, fields(cat, [cat.slug], {

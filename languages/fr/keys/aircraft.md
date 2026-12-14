@@ -9,7 +9,7 @@ search_exclude: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/fr/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-home"></use></svg>Accueil</a><span class="crumbs-sep" aria-hidden="true">›</span><a href="{{ '/fr/keys/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-keys"></use></svg>Clés</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-aircraft"></use></svg>Clés d'avion</span></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/fr/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-home"></use></svg>Accueil</a><span class="crumbs-sep" aria-hidden="true">›</span><a href="{{ '/fr/keys/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-keys"></use></svg>Clés</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-aircraft"></use></svg>Clés d'avion</span></nav>
 
 # Clés d'avion
 

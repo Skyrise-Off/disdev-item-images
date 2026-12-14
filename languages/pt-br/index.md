@@ -27,7 +27,7 @@ cards_everyday:
     url: /pt-br/clothing/
     images:
       - /images/clothing/bandana.png
-    text: "Bandana · 1 itens"
+    text: "Bandana · 1 item"
   - title: "Comida"
     icon: food
     url: /pt-br/food/
@@ -152,7 +152,7 @@ cards_crime:
 
 Escolha uma categoria ou [veja todos os itens]({{ '/pt-br/all/' | relative_url }}). Clique em um ícone para vê-lo grande, baixá-lo ou copiar a definição do item para ox_inventory, QBCore ou ESX.
 
-<p class="home-actions"><a class="btn btn-primary" href="{{ '/pt-br/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-all"></use></svg>Todos os itens</a><a class="btn" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-download"></use></svg>Baixar tudo (zip)</a></p>
+<p class="home-actions"><a class="btn btn-primary" href="{{ '/pt-br/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-all"></use></svg>Todos os itens</a><a class="btn" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-download"></use></svg>Baixar tudo (zip)</a></p>
 
 ## Dia a dia
 {: .dd-group-title }

@@ -9,11 +9,11 @@ search_exclude: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/de/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-home"></use></svg>Start</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-clothing"></use></svg>Kleidung</span></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/de/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-home"></use></svg>Start</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-clothing"></use></svg>Kleidung</span></nav>
 
 # Kleidung
 
-Bandana · 1 Items. Klicke auf ein Icon, um es groß zu sehen. **PNG herunterladen** liefert das Inventar-Icon 256 × 256, **Originalgröße** das Originalbild.
+Bandana · 1 Item. Klicke auf ein Icon, um es groß zu sehen. **PNG herunterladen** liefert das Inventar-Icon 256 × 256, **Originalgröße** das Originalbild.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Nach Namen filtern…" aria-label="Nach Namen filtern…"></div>
 

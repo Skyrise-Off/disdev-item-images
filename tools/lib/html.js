@@ -1,13 +1,14 @@
 // Small HTML and front matter builders used by the pages.
 const fs = require('fs');
 const path = require('path');
-const { ROOT, T, name, text, count, cardImages, sourceUrl, art, assetUrl } = require('./catalog');
+const { ROOT, T, unit, name, text, count, cardImages, sourceUrl, art, assetUrl } = require('./catalog');
 
 const prefix = (lang) => (lang === 'en' ? '/' : `/${lang}/`);
 const url = (lang, ...slugs) => prefix(lang) + slugs.map((s) => s + '/').join('');
 const yaml = (s) => JSON.stringify(s);
 const rel = (p) => `{{ '${p}' | relative_url }}`;
-const icon = (id) => `<svg class="dd-icon" aria-hidden="true"><use href="${rel('/assets/icons/sprite.svg')}#i-${id}"></use></svg>`;
+// The version in the address (the deploy time) makes browsers fetch the new file after each publication instead of an old cached copy.
+const icon = (id) => `<svg class="dd-icon" aria-hidden="true"><use href="${rel('/assets/icons/sprite.svg')}?v={{ site.time | date: '%s' }}#i-${id}"></use></svg>`;
 
 function frontMatter(fields) {
   const lines = Object.entries(fields).filter(([, v]) => v !== undefined && v !== null).map(([k, v]) => `${k}: ${v}`);
@@ -22,7 +23,7 @@ function cardsYaml(lang, cats, parent) {
       `    icon: ${c.slug}`,
       `    url: ${url(lang, ...(parent ? [parent.slug] : []), c.slug)}`,
       `    images:\n${cardImages(c, parent).map((p) => `      - /images/${p}`).join('\n')}`,
-      `    text: ${yaml(`${text(lang, c)} · ${count(c, parent)} ${T[lang].items}`)}`,
+      `    text: ${yaml(`${text(lang, c)} · ${count(c, parent)} ${unit(lang, count(c, parent))}`)}`,
     ].join('\n');
   }).join('\n');
 }

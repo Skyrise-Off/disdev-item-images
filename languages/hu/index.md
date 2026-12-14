@@ -152,7 +152,7 @@ Ingyenes tárgyikonok FiveM-inventárokhoz.
 
 Válassz kategóriát, vagy [nézd meg az összes tárgyat]({{ '/hu/all/' | relative_url }}). Kattints egy ikonra a nagyításhoz, letöltéshez vagy a tárgydefiníció másolásához (ox_inventory, QBCore, ESX).
 
-<p class="home-actions"><a class="btn btn-primary" href="{{ '/hu/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-all"></use></svg>Összes tárgy</a><a class="btn" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-download"></use></svg>Az összes letöltése (zip)</a></p>
+<p class="home-actions"><a class="btn btn-primary" href="{{ '/hu/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-all"></use></svg>Összes tárgy</a><a class="btn" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-download"></use></svg>Az összes letöltése (zip)</a></p>
 
 ## Mindennapok
 {: .dd-group-title }

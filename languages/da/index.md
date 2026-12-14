@@ -27,7 +27,7 @@ cards_everyday:
     url: /da/clothing/
     images:
       - /images/clothing/bandana.png
-    text: "Bandana · 1 genstande"
+    text: "Bandana · 1 genstand"
   - title: "Mad"
     icon: food
     url: /da/food/
@@ -152,7 +152,7 @@ Gratis genstandsikoner til FiveM-inventarer.
 
 Vælg en kategori eller [se alle genstande]({{ '/da/all/' | relative_url }}). Klik på et ikon for at se det stort, hente det eller kopiere genstandens definition til ox_inventory, QBCore eller ESX.
 
-<p class="home-actions"><a class="btn btn-primary" href="{{ '/da/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-all"></use></svg>Alle genstande</a><a class="btn" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-download"></use></svg>Download alt (zip)</a></p>
+<p class="home-actions"><a class="btn btn-primary" href="{{ '/da/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-all"></use></svg>Alle genstande</a><a class="btn" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-download"></use></svg>Download alt (zip)</a></p>
 
 ## Hverdag
 {: .dd-group-title }

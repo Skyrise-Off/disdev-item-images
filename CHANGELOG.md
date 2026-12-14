@@ -13,6 +13,9 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 - Category cards show 3 icons of their category side by side instead of a scene or a single icon, with the same height everywhere. The big category scenes are removed; the banner stays.
 - Big categories (tools, electronics, money and valuables, food, drinks, medical, documents, fishing and hunting, mining, packaging, ammo and forensics) are split into sub-groups, with filter buttons above the icons. Icons are listed by sub-group.
 - Category descriptions are generated from these sub-groups, so they match the real content (gems, heavy tools, medical items and the icons added in 2.2.0 to 2.5.0 now appear). The README lists the groups.
+- Fixed: the three icons of a category card now fit inside the card with equal margins; the Clothing card and menu entry get their shirt icon; "1 item" is singular in every language.
+- Fixed: scripts, styles and the icon sprite carry the deploy time in their address, so browsers load the new files after each publication instead of an old cached copy (the sub-group filter looked empty for visitors who had the previous script cached).
+- `DD_COMMITTED_ONLY=1 node tools/build.js` builds the site from the committed icons only.
 - `tools/lib/groups.js` holds the groups and sub-groups; an icon that is not listed there appears under "Other" and the build prints a warning.
 
 ## [2.5.0] - 2026-12-14

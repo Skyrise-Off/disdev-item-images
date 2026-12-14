@@ -152,7 +152,7 @@ Gratis föremålsikoner för FiveM-inventarier.
 
 Välj en kategori eller [bläddra bland alla föremål]({{ '/sv/all/' | relative_url }}). Klicka på en ikon för att se den stor, ladda ner den eller kopiera föremålsdefinitionen för ox_inventory, QBCore eller ESX.
 
-<p class="home-actions"><a class="btn btn-primary" href="{{ '/sv/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-all"></use></svg>Alla föremål</a><a class="btn" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-download"></use></svg>Ladda ner allt (zip)</a></p>
+<p class="home-actions"><a class="btn btn-primary" href="{{ '/sv/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-all"></use></svg>Alla föremål</a><a class="btn" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-download"></use></svg>Ladda ner allt (zip)</a></p>
 
 ## Vardag
 {: .dd-group-title }

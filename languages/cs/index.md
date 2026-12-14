@@ -27,7 +27,7 @@ cards_everyday:
     url: /cs/clothing/
     images:
       - /images/clothing/bandana.png
-    text: "Bandana · 1 předmětů"
+    text: "Bandana · 1 položka"
   - title: "Jídlo"
     icon: food
     url: /cs/food/
@@ -152,7 +152,7 @@ Ikony předmětů zdarma pro inventáře FiveM.
 
 Vyberte kategorii nebo [projděte všechny předměty]({{ '/cs/all/' | relative_url }}). Klikněte na ikonu pro zvětšení, stažení nebo zkopírování definice předmětu pro ox_inventory, QBCore či ESX.
 
-<p class="home-actions"><a class="btn btn-primary" href="{{ '/cs/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-all"></use></svg>Všechny předměty</a><a class="btn" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-download"></use></svg>Stáhnout vše (zip)</a></p>
+<p class="home-actions"><a class="btn btn-primary" href="{{ '/cs/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-all"></use></svg>Všechny předměty</a><a class="btn" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-download"></use></svg>Stáhnout vše (zip)</a></p>
 
 ## Každodenní
 {: .dd-group-title }

@@ -27,7 +27,7 @@ cards_everyday:
     url: /ro/clothing/
     images:
       - /images/clothing/bandana.png
-    text: "Bandana · 1 obiecte"
+    text: "Bandana · 1 obiect"
   - title: "Mâncare"
     icon: food
     url: /ro/food/
@@ -152,7 +152,7 @@ Iconițe gratuite de obiecte pentru inventarele FiveM.
 
 Alege o categorie sau [vezi toate obiectele]({{ '/ro/all/' | relative_url }}). Apasă pe o iconiță pentru a o vedea mare, a o descărca sau a copia definiția obiectului pentru ox_inventory, QBCore sau ESX.
 
-<p class="home-actions"><a class="btn btn-primary" href="{{ '/ro/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-all"></use></svg>Toate obiectele</a><a class="btn" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-download"></use></svg>Descarcă tot (zip)</a></p>
+<p class="home-actions"><a class="btn btn-primary" href="{{ '/ro/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-all"></use></svg>Toate obiectele</a><a class="btn" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-download"></use></svg>Descarcă tot (zip)</a></p>
 
 ## Cotidian
 {: .dd-group-title }

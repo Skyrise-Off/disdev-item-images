@@ -9,11 +9,11 @@ search_exclude: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/da/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-home"></use></svg>Forside</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-clothing"></use></svg>Tøj</span></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/da/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-home"></use></svg>Forside</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-clothing"></use></svg>Tøj</span></nav>
 
 # Tøj
 
-Bandana · 1 genstande. Klik på et ikon for at se det stort. **Hent PNG** giver inventarikonet i 256 × 256, **Fuld størrelse** det originale billede.
+Bandana · 1 genstand. Klik på et ikon for at se det stort. **Hent PNG** giver inventarikonet i 256 × 256, **Fuld størrelse** det originale billede.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filtrér efter navn…" aria-label="Filtrér efter navn…"></div>
 

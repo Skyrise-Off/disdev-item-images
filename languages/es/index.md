@@ -27,7 +27,7 @@ cards_everyday:
     url: /es/clothing/
     images:
       - /images/clothing/bandana.png
-    text: "Bandana · 1 objetos"
+    text: "Bandana · 1 objeto"
   - title: "Comida"
     icon: food
     url: /es/food/
@@ -152,7 +152,7 @@ Iconos de objetos gratis para inventarios de FiveM.
 
 Elige una categoría o [mira todos los objetos]({{ '/es/all/' | relative_url }}). Haz clic en un icono para verlo en grande, descargarlo o copiar su definición para ox_inventory, QBCore o ESX.
 
-<p class="home-actions"><a class="btn btn-primary" href="{{ '/es/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-all"></use></svg>Todos los objetos</a><a class="btn" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-download"></use></svg>Descargar todo (zip)</a></p>
+<p class="home-actions"><a class="btn btn-primary" href="{{ '/es/all/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-all"></use></svg>Todos los objetos</a><a class="btn" href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-download"></use></svg>Descargar todo (zip)</a></p>
 
 ## Día a día
 {: .dd-group-title }

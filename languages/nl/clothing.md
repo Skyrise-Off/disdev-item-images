@@ -9,11 +9,11 @@ search_exclude: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/nl/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-home"></use></svg>Home</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}#i-clothing"></use></svg>Kleding</span></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/nl/' | relative_url }}"><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-home"></use></svg>Home</a><span class="crumbs-sep" aria-hidden="true">›</span><span><svg class="dd-icon" aria-hidden="true"><use href="{{ '/assets/icons/sprite.svg' | relative_url }}?v={{ site.time | date: '%s' }}#i-clothing"></use></svg>Kleding</span></nav>
 
 # Kleding
 
-Bandana · 1 items. Klik op een icoon om het groot te zien. **PNG downloaden** geeft het inventaricoon van 256 × 256, **Volledige grootte** de originele afbeelding.
+Bandana · 1 item. Klik op een icoon om het groot te zien. **PNG downloaden** geeft het inventaricoon van 256 × 256, **Volledige grootte** de originele afbeelding.
 
 <div class="item-filter"><input type="search" class="item-search" placeholder="Filteren op naam…" aria-label="Filteren op naam…"></div>
 
