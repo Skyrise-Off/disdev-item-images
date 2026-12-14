@@ -18,17 +18,6 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
 | 2 | `advancedlockpick` | `tools` · Break-in and security | electric lockpick gun, black and chrome body, thin steel pick at the tip |  |  |
-| 11 | `window_tint` | `tools` · Vehicle and mechanics | roll of dark translucent window tint film, partly unrolled |  |  |
-| 12 | `license_plate` | `tools` · Vehicle and mechanics | blank white car license plate, no characters, four screw holes, slight shine |  |  |
-| 13 | `radiator` | `tools` · Vehicle and mechanics | car radiator, thin aluminum fins, black plastic side tanks |  |  |
-| 14 | `alternator` | `tools` · Vehicle and mechanics | car alternator, silver aluminum body with vents, black pulley at the front |  |  |
-| 15 | `piston` | `tools` · Vehicle and mechanics | car engine piston with its connecting rod, polished steel |  |  |
-| 16 | `air_filter` | `tools` · Vehicle and mechanics | round car air filter, orange pleated paper between black rubber rims |  |  |
-| 17 | `exhaust_pipe` | `tools` · Vehicle and mechanics | chrome car exhaust muffler with an angled tip |  |  |
-| 18 | `steering_wheel` | `tools` · Vehicle and mechanics | sporty black leather steering wheel, three silver spokes |  |  |
-| 19 | `lug_wrench` | `tools` · Vehicle and mechanics | cross-shaped steel lug wrench with four socket ends |  |  |
-| 20 | `diagnostic_scanner` | `tools` · Vehicle and mechanics | handheld car diagnostic scanner, yellow rubber body, blank screen, coiled plug cable |  |  |
-| 21 | `tuning_chip` | `tools` · Vehicle and mechanics | car ECU tuning chip, small green circuit board with gold pins |  |  |
 | 22 | `coolant` | `tools` · Vehicle and mechanics | translucent plastic jug of bright green engine coolant, plain cap, no label |  |  |
 | 23 | `brake_fluid` | `tools` · Vehicle and mechanics | small white plastic bottle of brake fluid, yellow cap, no label |  |  |
 | 24 | `spray_gun` | `tools` · Vehicle and mechanics | car paint spray gun, silver metal body, clear paint cup on top |  |  |
