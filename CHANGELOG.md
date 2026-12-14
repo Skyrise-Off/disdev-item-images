@@ -6,6 +6,19 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+### Added
+
+- French README (`README.fr.md`), generated with the English one by `node tools/build.js`.
+- README: direct link to any icon (`releases/latest/download/<item>.png`).
+
+### Changed
+
+- Build tools: `tools/lib/pages.js` split into short functions (same pages, byte for byte), `tools/lib/readme.js` holds the texts of each language in one table.
+
+### Removed
+
+- `tools/names.json`: an unused list of old file names, read by no tool.
+
 ## [2.7.0] - 2026-12-14
 
 ### Added

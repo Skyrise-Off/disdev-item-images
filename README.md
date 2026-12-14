@@ -4,6 +4,8 @@
 
 # DisDev Item Images
 
+[Français](README.fr.md)
+
 [![Icons](https://img.shields.io/badge/icons-433-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/all/)
 [![License](https://img.shields.io/badge/license-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
 [![Website](https://img.shields.io/badge/website-browse-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/)
@@ -44,11 +46,13 @@
 2. Copy it into your inventory's image folder:
    - **ox_inventory**: `ox_inventory/web/images/`
    - **qb-inventory**: `qb-inventory/html/images/`
-3. The file name must be the item name. Rename the file if your item has another name.
+3. The file name must be the item name (`weed_baggy.png` for the item `weed_baggy`). Rename the file if your item has another name.
 4. Restart the inventory.
 
+**Direct link to any icon** (to use in a script, a web page or a download tool): `https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/<item>.png`, for example [`https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/power_drill.png`](https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/power_drill.png). The link always serves the newest version.
+
 > [!TIP]
-> Need everything? Download [every icon in one zip](https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip) (about 14 MB) or [every full-size picture](https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-sources.zip) from the [latest release](https://github.com/Skyrise-Off/disdev-item-images/releases/latest).
+> Need everything? Download [every icon in one zip](https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip) or [every full-size picture](https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-sources.zip) from the [latest release](https://github.com/Skyrise-Off/disdev-item-images/releases/latest).
 
 ## Gallery
 
@@ -85,7 +89,8 @@ images/<category>/<item>.png           256 x 256 icons, file name = item name
 images/<category>/sources/<item>.png   full-size pictures (served from GitHub, not part of the website build)
 languages/<code>/                      website pages, one folder per language (generated)
 assets/                                website styles, scripts, icons and artwork
-tools/build.js                         builds the website pages and this README, then checks every link
+tools/build.js                         builds the website pages and the READMEs, then checks every link
+tools/check-backlog.mjs                checks docs/BACKLOG.md (icons still to make) against the images folder
 tools/i18n.js                          website texts in every language
 tools/release.js                       prepares the files of a GitHub release (dist/)
 tools/previews.js                      makes the large lightbox previews (assets/previews/) from sources/
@@ -115,7 +120,7 @@ New icons are welcome: read [CONTRIBUTING.md](CONTRIBUTING.md) (format, names, c
 ## Help
 
 - **Question:** open a ticket on our [Discord](https://discord.gg/DrSNm7w7tP).
-- **Missing icon or broken file:** [open an issue](https://github.com/Skyrise-Off/disdev-item-images/issues/new).
+- **Missing icon or broken file:** [open an issue](https://github.com/Skyrise-Off/disdev-item-images/issues/new/choose).
 
 The website is available in 14 languages. Translations are machine-assisted: corrections are welcome in an issue.
 

@@ -36,7 +36,8 @@ Thanks for helping. Small and focused changes are the easiest to accept.
 
 5. **Rights:** only send images you made or have the right to share. By contributing, you agree to release your images under [CC0 1.0](LICENSE) (public domain), like the rest of the project. Never real-world brands; fictional GTA V brand logos stay the property of Rockstar Games (see the trademark notice in the README).
 6. **Previews (maintainers):** `node tools/previews.js` makes the large lightbox previews from the full-size pictures (needs `playwright-core` and Chrome). Without a preview the website shows the 256 px icon.
-7. **Build:** run `node tools/build.js` (Node 18 or later). It rebuilds the website pages and the README, then checks every link. It must end with `0 problem(s)`.
+7. **Backlog (maintainers):** `docs/BACKLOG.md` lists the icons still to make; `node tools/check-backlog.mjs` checks it against `images/` (names already made, synonyms, duplicates).
+8. **Build:** run `node tools/build.js` (Node 18 or later). It rebuilds the website pages and the README, then checks every link. It must end with `0 problem(s)`.
 
 New icons are published in the next minor release (1.1.0, 1.2.0…), listed in the [changelog](CHANGELOG.md).
 
