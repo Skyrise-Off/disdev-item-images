@@ -18,9 +18,6 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
 | 32 | `battering_ram` | `tools` · Break-in and security | black steel door battering ram with two handles |  |  |
-| 46 | `light_bulb` | `tools` · Paint and site work | classic clear glass light bulb with a visible filament |  |  |
-| 47 | `batteries` | `tools` · Paint and site work | two AA batteries, black and copper, no text |  |  |
-| 48 | `nails_box` | `tools` · Hand tools | small open cardboard box full of steel nails |  |  |
 | 49 | `watering_can` | `tools` · Safety and outdoor | green plastic watering can with a long spout |  |  |
 | 50 | `pitchfork` | `tools` · Safety and outdoor | farm pitchfork, wooden handle, four steel tines |  |  |
 | 51 | `rake` | `tools` · Safety and outdoor | garden rake, wooden handle, steel teeth |  |  |
