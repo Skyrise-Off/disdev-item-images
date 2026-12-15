@@ -17,10 +17,6 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
-| 32 | `battering_ram` | `tools` · Break-in and security | black steel door battering ram with two handles |  |  |
-| 55 | `flare` | `tools` · Safety and outdoor | red road flare, lit, bright sparks and pink flame |  |  |
-| 56 | `headlamp` | `tools` · Safety and outdoor | head torch with a black elastic band, light on |  |  |
-| 57 | `canteen` | `tools` · Safety and outdoor | olive green military water canteen with a cloth cover |  |  |
 | 58 | `camping_stove` | `tools` · Safety and outdoor | small portable camping stove with a blue gas cartridge |  |  |
 | 59 | `safety_goggles` | `tools` · Safety and outdoor | clear safety goggles with a grey strap |  |  |
 | 60 | `earmuffs` | `tools` · Safety and outdoor | yellow ear defenders with a black headband |  |  |
@@ -601,4 +597,4 @@ Same as `CONTRIBUTING.md`: 256 x 256 PNG, real transparent background, one objec
 
 ## Skipped
 
-The image generator refused these: `shotgun_ammo`, `rifle_ammo`, `thermite`, `suppressor`, `weapon_scope`, `spike_strip`, `advancedlockpick` (refused as an illicit-activity tool, 14/12), `grappling_hook` (same reason, 14/12).
+The image generator refused these: `shotgun_ammo`, `rifle_ammo`, `thermite`, `suppressor`, `weapon_scope`, `spike_strip`, `advancedlockpick` (refused as an illicit-activity tool, 14/12), `grappling_hook` (same reason, 14/12), `battering_ram` (same reason, 15/12).
