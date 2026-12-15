@@ -18,9 +18,6 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
 | 32 | `battering_ram` | `tools` · Break-in and security | black steel door battering ram with two handles |  |  |
-| 37 | `sledgehammer` | `tools` · Hand tools | sledgehammer, long wooden handle, heavy black steel head |  |  |
-| 38 | `ladder` | `tools` · Paint and site work | folding aluminum step ladder |  |  |
-| 39 | `bucket` | `tools` · Paint and site work | empty galvanized steel bucket with a wire handle |  |  |
 | 40 | `mop` | `tools` · Paint and site work | mop with a wooden handle and a grey string head |  |  |
 | 41 | `sponge` | `tools` · Paint and site work | yellow cleaning sponge with a green scrub side |  |  |
 | 42 | `spray_bottle` | `tools` · Paint and site work | blue plastic trigger spray bottle, clear liquid, no label |  |  |
