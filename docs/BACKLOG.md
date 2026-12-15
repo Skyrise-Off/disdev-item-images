@@ -11,6 +11,8 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 
 ## To make, in order
 
+Resume at row 58 (`camping_stove`). ChatGPT image quota was exhausted on 15/12 (back after about 17:05).
+
 Brand rows: the wiki page is only used to check the logo and the pack. Generic rows: no logo, no text, no real brand.
 
 ### Everyday objects: Tools (66)
