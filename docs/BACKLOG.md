@@ -18,9 +18,6 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
 | 32 | `battering_ram` | `tools` · Break-in and security | black steel door battering ram with two handles |  |  |
-| 52 | `hoe` | `tools` · Safety and outdoor | garden hoe, wooden handle, flat steel blade |  |  |
-| 53 | `garden_shears` | `tools` · Safety and outdoor | hedge shears with green handles |  |  |
-| 54 | `seed_packet` | `tools` · Safety and outdoor | small paper seed packet with a drawn sprout, no text, a few seeds spilling |  |  |
 | 55 | `flare` | `tools` · Safety and outdoor | red road flare, lit, bright sparks and pink flame |  |  |
 | 56 | `headlamp` | `tools` · Safety and outdoor | head torch with a black elastic band, light on |  |  |
 | 57 | `canteen` | `tools` · Safety and outdoor | olive green military water canteen with a cloth cover |  |  |

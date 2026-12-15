@@ -19,7 +19,7 @@ const SUBGROUPS = {
     ['vehicle', ['sandpaper', 'gas_bottle', 'wheel_clamp', 'tow_strap', 'body_repair_kit', 'spray_gun', 'brake_fluid', 'coolant', 'tuning_chip', 'diagnostic_scanner', 'lug_wrench', 'steering_wheel', 'exhaust_pipe', 'air_filter', 'piston', 'alternator', 'radiator', 'license_plate', 'window_tint', 'neon_kit', 'headlight_bulb', 'transmission', 'advancedrepairkit', 'suspension_kit', 'wheel_rim', 'engine_block', 'turbocharger', 'tirerepairkit', 'repairkit', 'brake_pads', 'car_battery', 'spare_tire', 'tire', 'spark_plug', 'nitrous_bottle', 'jerry_can', 'brake_disc', 'car_jack', 'engine_oil', 'jumper_cables', 'oil_filter']],
     ['breakin', ['glass_cutter', 'slim_jim', 'lockpick_set', 'crowbar', 'bolt_cutters', 'breaching_charge', 'padlock', 'chain']],
     ['site', ['light_bulb', 'batteries', 'electrical_wire', 'spray_bottle', 'sponge', 'mop', 'bucket', 'ladder', 'duct_tape', 'paint_bucket', 'paint_roller', 'spray_can', 'traffic_cone', 'hose', 'tape_measure']],
-    ['outdoor', ['rake', 'pitchfork', 'watering_can', 'armor_vest', 'gas_mask', 'fire_extinguisher', 'diving_gear', 'parachute', 'harness', 'flashlight', 'lantern', 'tent', 'compass', 'hunting_knife', 'cleaningkit', 'rope_coil']],
+    ['outdoor', ['hoe', 'garden_shears', 'seed_packet', 'rake', 'pitchfork', 'watering_can', 'armor_vest', 'gas_mask', 'fire_extinguisher', 'diving_gear', 'parachute', 'harness', 'flashlight', 'lantern', 'tent', 'compass', 'hunting_knife', 'cleaningkit', 'rope_coil']],
   ],
   electronics: [
     ['phones', ['phone', 'ifruit_phone', 'laptop', 'tablet_black', 'tablet_blue', 'tablet_green', 'tablet_pink', 'tablet_rugged', 'tablet_silver', 'tablet_yellow']],
