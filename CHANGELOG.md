@@ -6,8 +6,11 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+## [2.8.0] - 2026-12-15
+
 ### Added
 
+- 21 icons for the workshop, cleaning, garden and camping (Tools), each with its full-size picture: `bucket`, `sledgehammer`, `ladder`, `mop`, `sponge`, `spray_bottle`, `soldering_iron`, `multimeter`, `electrical_wire`, `batteries`, `light_bulb`, `nails_box`, `watering_can`, `pitchfork`, `rake`, `hoe`, `garden_shears`, `seed_packet`, `flare`, `headlamp`, `canteen`.
 - French README (`README.fr.md`), generated with the English one by `node tools/build.js`.
 - README: direct link to any icon (`releases/latest/download/<item>.png`).
 
