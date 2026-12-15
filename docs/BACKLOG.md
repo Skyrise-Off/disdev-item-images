@@ -18,9 +18,6 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
 | 32 | `battering_ram` | `tools` · Break-in and security | black steel door battering ram with two handles |  |  |
-| 49 | `watering_can` | `tools` · Safety and outdoor | green plastic watering can with a long spout |  |  |
-| 50 | `pitchfork` | `tools` · Safety and outdoor | farm pitchfork, wooden handle, four steel tines |  |  |
-| 51 | `rake` | `tools` · Safety and outdoor | garden rake, wooden handle, steel teeth |  |  |
 | 52 | `hoe` | `tools` · Safety and outdoor | garden hoe, wooden handle, flat steel blade |  |  |
 | 53 | `garden_shears` | `tools` · Safety and outdoor | hedge shears with green handles |  |  |
 | 54 | `seed_packet` | `tools` · Safety and outdoor | small paper seed packet with a drawn sprout, no text, a few seeds spilling |  |  |
