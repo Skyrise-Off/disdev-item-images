@@ -15,10 +15,10 @@ const GROUPS = [
 const SUBGROUPS = {
   tools: [
     ['hand', ['sledgehammer', 'utility_knife', 'hammer', 'pliers', 'screwdriver_set', 'wrench', 'saw', 'wire_cutters', 'axe', 'toolbox', 'tools_crate', 'socket_set', 'frying_pan']],
-    ['power', ['chainsaw', 'power_drill', 'angle_grinder', 'cutting_torch', 'welding_mask']],
+    ['power', ['multimeter', 'soldering_iron', 'chainsaw', 'power_drill', 'angle_grinder', 'cutting_torch', 'welding_mask']],
     ['vehicle', ['sandpaper', 'gas_bottle', 'wheel_clamp', 'tow_strap', 'body_repair_kit', 'spray_gun', 'brake_fluid', 'coolant', 'tuning_chip', 'diagnostic_scanner', 'lug_wrench', 'steering_wheel', 'exhaust_pipe', 'air_filter', 'piston', 'alternator', 'radiator', 'license_plate', 'window_tint', 'neon_kit', 'headlight_bulb', 'transmission', 'advancedrepairkit', 'suspension_kit', 'wheel_rim', 'engine_block', 'turbocharger', 'tirerepairkit', 'repairkit', 'brake_pads', 'car_battery', 'spare_tire', 'tire', 'spark_plug', 'nitrous_bottle', 'jerry_can', 'brake_disc', 'car_jack', 'engine_oil', 'jumper_cables', 'oil_filter']],
     ['breakin', ['glass_cutter', 'slim_jim', 'lockpick_set', 'crowbar', 'bolt_cutters', 'breaching_charge', 'padlock', 'chain']],
-    ['site', ['spray_bottle', 'sponge', 'mop', 'bucket', 'ladder', 'duct_tape', 'paint_bucket', 'paint_roller', 'spray_can', 'traffic_cone', 'hose', 'tape_measure']],
+    ['site', ['electrical_wire', 'spray_bottle', 'sponge', 'mop', 'bucket', 'ladder', 'duct_tape', 'paint_bucket', 'paint_roller', 'spray_can', 'traffic_cone', 'hose', 'tape_measure']],
     ['outdoor', ['armor_vest', 'gas_mask', 'fire_extinguisher', 'diving_gear', 'parachute', 'harness', 'flashlight', 'lantern', 'tent', 'compass', 'hunting_knife', 'cleaningkit', 'rope_coil']],
   ],
   electronics: [

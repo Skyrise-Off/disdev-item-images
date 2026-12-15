@@ -18,9 +18,6 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
 | 32 | `battering_ram` | `tools` · Break-in and security | black steel door battering ram with two handles |  |  |
-| 43 | `soldering_iron` | `tools` · Power tools and welding | soldering iron with a red grip and a coiled cable |  |  |
-| 44 | `multimeter` | `tools` · Power tools and welding | yellow digital multimeter, blank screen, red and black probes |  |  |
-| 45 | `electrical_wire` | `tools` · Paint and site work | spool of red insulated copper wire |  |  |
 | 46 | `light_bulb` | `tools` · Paint and site work | classic clear glass light bulb with a visible filament |  |  |
 | 47 | `batteries` | `tools` · Paint and site work | two AA batteries, black and copper, no text |  |  |
 | 48 | `nails_box` | `tools` · Hand tools | small open cardboard box full of steel nails |  |  |
