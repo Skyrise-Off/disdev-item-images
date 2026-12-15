@@ -18,9 +18,6 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
 | 32 | `battering_ram` | `tools` · Break-in and security | black steel door battering ram with two handles |  |  |
-| 40 | `mop` | `tools` · Paint and site work | mop with a wooden handle and a grey string head |  |  |
-| 41 | `sponge` | `tools` · Paint and site work | yellow cleaning sponge with a green scrub side |  |  |
-| 42 | `spray_bottle` | `tools` · Paint and site work | blue plastic trigger spray bottle, clear liquid, no label |  |  |
 | 43 | `soldering_iron` | `tools` · Power tools and welding | soldering iron with a red grip and a coiled cable |  |  |
 | 44 | `multimeter` | `tools` · Power tools and welding | yellow digital multimeter, blank screen, red and black probes |  |  |
 | 45 | `electrical_wire` | `tools` · Paint and site work | spool of red insulated copper wire |  |  |

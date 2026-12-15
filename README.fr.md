@@ -6,7 +6,7 @@
 
 [English](README.md)
 
-[![Icons](https://img.shields.io/badge/icons-436-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/all/)
+[![Icons](https://img.shields.io/badge/icons-439-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/all/)
 [![License](https://img.shields.io/badge/license-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
 [![Website](https://img.shields.io/badge/website-browse-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/fr/)
 [![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
@@ -31,7 +31,7 @@
 
 ## De quoi s'agit-il
 
-436 icônes d'objets, gratuites pour tous les serveurs FiveM. Elles fonctionnent avec **ox_inventory**, **qb-inventory** et tout inventaire qui affiche des images PNG.
+439 icônes d'objets, gratuites pour tous les serveurs FiveM. Elles fonctionnent avec **ox_inventory**, **qb-inventory** et tout inventaire qui affiche des images PNG.
 
 - **Prêtes pour l'inventaire.** PNG 256 × 256, fond transparent, un fichier par objet.
 - **Des noms familiers.** `weed_baggy.png`, `coke_brick.png`, `power_drill.png`, `car_key_pegassi.png` : le nom du fichier est le nom de l'objet.
@@ -69,7 +69,7 @@
 | [**Boissons**](https://skyrise-off.github.io/disdev-item-images/fr/drink/) | 32 | <img src="images/drink/am_beer.png" width="56" alt="am_beer"> <img src="images/drink/barracho_beer.png" width="56" alt="barracho_beer"> <img src="images/drink/bean_machine_coffee.png" width="56" alt="bean_machine_coffee"> <img src="images/drink/beer_bottle.png" width="56" alt="beer_bottle"> <img src="images/drink/benedict_beer.png" width="56" alt="benedict_beer"> |
 | [**Tabac**](https://skyrise-off.github.io/disdev-item-images/fr/tobacco/) | 5 | <img src="images/tobacco/cigarette_carton.png" width="56" alt="cigarette_carton"> <img src="images/tobacco/cigarette_pack.png" width="56" alt="cigarette_pack"> <img src="images/tobacco/debonaire_cigarettes.png" width="56" alt="debonaire_cigarettes"> <img src="images/tobacco/lighter.png" width="56" alt="lighter"> <img src="images/tobacco/redwood_cigarettes.png" width="56" alt="redwood_cigarettes"> |
 | [**Médical**](https://skyrise-off.github.io/disdev-item-images/fr/medical/) | 27 | <img src="images/medical/bandage.png" width="56" alt="bandage"> <img src="images/medical/bandaid_box.png" width="56" alt="bandaid_box"> <img src="images/medical/blood_bag.png" width="56" alt="blood_bag"> <img src="images/medical/crutch.png" width="56" alt="crutch"> <img src="images/medical/defibrillator.png" width="56" alt="defibrillator"> |
-| [**Outils**](https://skyrise-off.github.io/disdev-item-images/fr/tools/) | 89 | <img src="images/tools/advancedrepairkit.png" width="56" alt="advancedrepairkit"> <img src="images/tools/air_filter.png" width="56" alt="air_filter"> <img src="images/tools/alternator.png" width="56" alt="alternator"> <img src="images/tools/angle_grinder.png" width="56" alt="angle_grinder"> <img src="images/tools/armor_vest.png" width="56" alt="armor_vest"> |
+| [**Outils**](https://skyrise-off.github.io/disdev-item-images/fr/tools/) | 92 | <img src="images/tools/advancedrepairkit.png" width="56" alt="advancedrepairkit"> <img src="images/tools/air_filter.png" width="56" alt="air_filter"> <img src="images/tools/alternator.png" width="56" alt="alternator"> <img src="images/tools/angle_grinder.png" width="56" alt="angle_grinder"> <img src="images/tools/armor_vest.png" width="56" alt="armor_vest"> |
 | [**Électronique**](https://skyrise-off.github.io/disdev-item-images/fr/electronics/) | 25 | <img src="images/electronics/binoculars.png" width="56" alt="binoculars"> <img src="images/electronics/camera.png" width="56" alt="camera"> <img src="images/electronics/electronic_kit.png" width="56" alt="electronic_kit"> <img src="images/electronics/gps_device.png" width="56" alt="gps_device"> <img src="images/electronics/hacking_device.png" width="56" alt="hacking_device"> |
 | [**Emballages**](https://skyrise-off.github.io/disdev-item-images/fr/packaging/) | 20 | <img src="images/packaging/action_figure_box.png" width="56" alt="action_figure_box"> <img src="images/packaging/backpack.png" width="56" alt="backpack"> <img src="images/packaging/balaclava.png" width="56" alt="balaclava"> <img src="images/packaging/briefcase.png" width="56" alt="briefcase"> <img src="images/packaging/car_parts_box.png" width="56" alt="car_parts_box"> |
 | [**Pêche et chasse**](https://skyrise-off.github.io/disdev-item-images/fr/fishing/) | 11 | <img src="images/fishing/animal_pelt.png" width="56" alt="animal_pelt"> <img src="images/fishing/crab.png" width="56" alt="crab"> <img src="images/fishing/deer_antlers.png" width="56" alt="deer_antlers"> <img src="images/fishing/feathers.png" width="56" alt="feathers"> <img src="images/fishing/fish.png" width="56" alt="fish"> |
