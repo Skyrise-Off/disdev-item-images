@@ -30,13 +30,13 @@ function makePage(ctx, file, fields, body) {
 function homePage(ctx) {
   const { lang, t, en } = ctx;
   const fill = (str) => str.replace('{N}', total()).replace('{ALL}', rel(url(lang, 'all')));
-  const banner = art('banner');
+  const banner = art('social'); // the cover of the README, 2:1 (also the link preview image)
   const groupCards = Object.fromEntries(GROUPS.map((g) => [`cards_${g.id}`, '\n' + cardsYaml(lang, g.cats.map((slug) => CATEGORIES.find((c) => c.slug === slug)), null)]));
   const stats = STATS.filter((s) => s[3] !== 'readme')
     .map(([label, img, link]) => `<a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${img.replace(/&/g, '&amp;')}" alt="${label}" height="20" loading="lazy"></a>`).join('');
   const groups = GROUPS.map((g) => `## ${groupLabel(lang, 'group.' + g.id)}\n{: .dd-group-title }\n\n{% include cards.html items=page.cards_${g.id} %}\n`).join('\n');
   makePage(ctx, 'index.md', { title: yaml(t.home), nav_order: en ? 1 : undefined, permalink: url(lang), ...commonFields(lang, []), ...groupCards },
-    `${banner ? `\n<img class="home-banner" src="${rel('/' + banner)}" alt="" width="1920" height="640" fetchpriority="high">\n` : ''}
+    `${banner ? `\n<img class="home-banner" src="${rel('/' + banner)}" alt="DisDev Item Images" width="1280" height="640" fetchpriority="high">\n` : ''}
 # DisDev Item Images
 {: .fs-9 }
 

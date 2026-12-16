@@ -140,7 +140,7 @@ cards_crime:
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-<img class="home-banner" src="{{ '/assets/art/banner.webp' | relative_url }}" alt="" width="1920" height="640" fetchpriority="high">
+<img class="home-banner" src="{{ '/assets/art/social.jpg' | relative_url }}" alt="DisDev Item Images" width="1280" height="640" fetchpriority="high">
 
 # DisDev Item Images
 {: .fs-9 }

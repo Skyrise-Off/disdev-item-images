@@ -111,7 +111,7 @@ function sourceUrl(dir, file) {
 
 // Artwork slots (assets/art/README.md). Missing files fall back to item icons.
 function art(base) {
-  for (const ext of ['webp', 'png']) {
+  for (const ext of ['webp', 'png', 'jpg']) {
     const rel = `assets/art/${base}.${ext}`;
     if (fs.existsSync(path.join(ROOT, rel))) return rel;
   }

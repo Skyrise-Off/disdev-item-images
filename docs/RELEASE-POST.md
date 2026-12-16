@@ -7,7 +7,7 @@ Ready-to-paste topic for the **FiveM Releases** category (https://forum.cfx.re/c
 - [ ] Forum account at trust level 1 (account older than a day, active on two days). Only one release topic every 48 hours.
 - [ ] Read the post below once and put it in your own words where you like: the rules ask that a description is not a copy-paste of AI output.
 - [ ] Create the topic in **FiveM Releases**, with the **free** tag. No `escrow` tag (nothing is encrypted) and no `paid` tag.
-- [ ] **Upload the first image to the forum directly** (drag it into the editor). The rules say the first image becomes the preview of the Releases page and must not be an external link. Use `assets/art/banner.webp` (convert to PNG or JPG if the editor refuses WebP), or a screenshot of the website home page.
+- [ ] **Upload the first image to the forum directly** (drag it into the editor). The rules say the first image becomes the preview of the Releases page and must not be an external link. Use `.github/assets/cover.webp` (convert to PNG or JPG if the editor refuses WebP), or a screenshot of the website home page.
 - [ ] Upload the other previews (list below) the same way, or use the raw GitHub links, which the forum accepts as links.
 - [ ] Decision on the two risks below, before posting.
 - [ ] After the GitHub account rename (Skyrise-Off to DisDevOff): check that every link of the post still opens, and edit the topic if one does not. GitHub redirects repository links, but the website address (GitHub Pages) changes with the account name.
@@ -26,7 +26,7 @@ Upload these from the repository (the file names are real):
 
 | Order | File | What it shows |
 |---|---|---|
-| 1 (preview) | `assets/art/banner.webp` | Banner of the project |
+| 1 (preview) | `.github/assets/cover.webp` | Cover of the project |
 | 2 | Screenshot of https://skyrise-off.github.io/disdev-item-images/ | Home page with the three groups of categories |
 | 3 | Screenshot of https://skyrise-off.github.io/disdev-item-images/tools/ | A category page with the sub-group filters |
 | 4 | Screenshot of an icon panel (click an icon on the website) | Large preview, Download PNG, item definitions for ox_inventory / QBCore / ESX |
