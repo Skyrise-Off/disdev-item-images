@@ -1,7 +1,7 @@
 // README.md (English) and README.fr.md (French), generated from the images folder.
 // The layout (banner, badges, gallery) is shared; every sentence lives in COPY, one block per language.
 const path = require('path');
-const { REPO, SITE, DISCORD, PATREON, STATS, ZIP_ICONS, ZIP_SOURCES, RELEASE, LANGS, name, dirOf, pngs, leaves, total, art } = require('./catalog');
+const { REPO, SITE, DISCORD, PATREON, ZIP_ICONS, ZIP_SOURCES, RELEASE, LANGS, name, dirOf, pngs, leaves, total, art } = require('./catalog');
 
 // Icons shown side by side at the top when there is no banner.
 const HERO = ['keys/car/car_key_pegassi', 'drugs/weed/weed_baggy', 'valuables/diamond', 'electronics/hacking_usb', 'electronics/tablet_yellow', 'ammo-forensics/casing_9mm', 'drugs/cocaine/coke_brick', 'valuables/watch_silver'];
@@ -49,8 +49,10 @@ tools/previews.js                      makes the large lightbox previews (assets
     licenseTitle: 'License',
     license: 'Our work in this repository (images, website and tools) is released under [CC0 1.0 Universal](LICENSE): public domain. Use, edit and share it, in free or paid servers and scripts, with no credit required. A credit is always welcome:',
     trademark: '**Trademark notice.** CC0 covers only our own work. The fictional brand names and logos from Grand Theft Auto V shown on some icons (vehicle keys and the items of GTA brands: Burger Shot, eCola, Sprunk and others) belong to Rockstar Games and Take-Two Interactive. They are not covered by CC0 and no right to them is granted. This project is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Using these icons is your own responsibility.',
+    moreTitle: 'More from DisDev',
+    moreIntro: 'Free and open source projects from the same team:',
     contribTitle: 'Contributing',
-    contrib: 'New icons are welcome: read [CONTRIBUTING.md](CONTRIBUTING.md) (format, names, categories). Each release is listed in the [changelog](CHANGELOG.md). Everyone follows our [code of conduct](CODE_OF_CONDUCT.md).',
+    contrib: 'New icons are welcome: read [CONTRIBUTING.md](CONTRIBUTING.md) (format, names, categories). Each release is listed in the [changelog](CHANGELOG.md). Everyone follows our [code of conduct](CODE_OF_CONDUCT.md). To report a security problem, see [SECURITY.md](SECURITY.md).',
     helpTitle: 'Help',
     help: ['**Question:** open a ticket on our [Discord]({DISCORD}).', '**Missing icon or broken file:** [open an issue]({REPO}/issues/new/choose).'],
     translations: 'The website is available in {LANGS} languages. Translations are machine-assisted: corrections are welcome in an issue.',
@@ -97,8 +99,10 @@ tools/previews.js                      makes the large lightbox previews (assets
     licenseTitle: 'Licence',
     license: 'Notre travail dans ce dépôt (images, site et outils) est publié sous [CC0 1.0 Universal](LICENSE) : domaine public. Utilisez-le, modifiez-le et partagez-le, sur des serveurs et des scripts gratuits ou payants, sans crédit obligatoire. Un crédit fait toujours plaisir :',
     trademark: '**Mention de marques.** CC0 ne couvre que notre propre travail. Les noms de marques et logos fictifs de Grand Theft Auto V visibles sur certaines icônes (clés de véhicules et objets des marques GTA : Burger Shot, eCola, Sprunk et d\'autres) appartiennent à Rockstar Games et Take-Two Interactive. Ils ne sont pas couverts par CC0 et aucun droit n\'est accordé dessus. Ce projet n\'est ni affilié à Rockstar Games ou Take-Two Interactive, ni approuvé par eux. L\'usage de ces icônes est sous votre responsabilité.',
+    moreTitle: 'Plus de DisDev',
+    moreIntro: 'Des projets gratuits et open source, de la même équipe :',
     contribTitle: 'Contribuer',
-    contrib: 'Les nouvelles icônes sont les bienvenues : lisez [CONTRIBUTING.md](CONTRIBUTING.md) (en anglais : format, noms, catégories). Chaque version est listée dans le [journal des modifications](CHANGELOG.md). Chacun respecte notre [code de conduite](CODE_OF_CONDUCT.md).',
+    contrib: 'Les nouvelles icônes sont les bienvenues : lisez [CONTRIBUTING.md](CONTRIBUTING.md) (en anglais : format, noms, catégories). Chaque version est listée dans le [journal des modifications](CHANGELOG.md). Chacun respecte notre [code de conduite](CODE_OF_CONDUCT.md). Pour signaler un problème de sécurité : [SECURITY.md](SECURITY.md) (en anglais).',
     helpTitle: 'Aide',
     help: ['**Question :** ouvrez un ticket sur notre [Discord]({DISCORD}).', '**Icône manquante ou fichier cassé :** [ouvrez une issue]({REPO}/issues/new/choose).'],
     translations: 'Le site existe en {LANGS} langues. Les traductions sont assistées par machine : les corrections sont bienvenues dans une issue.',
@@ -113,6 +117,16 @@ tools/previews.js                      makes the large lightbox previews (assets
     footer: 'Non affilié à Rockstar Games ni à Take-Two Interactive, et non approuvé par eux.',
   },
 };
+
+// Other public DisDev projects (this one is left out): [title, repository, English line, French line].
+const MORE_ALL = [
+  ['DisDev IPL', 'disdev-ipl', 'every GTA V and GTA Online interior and map state in one free FiveM resource (MIT).', 'tous les intérieurs et états de carte de GTA V et GTA Online dans une seule ressource FiveM gratuite (MIT).'],
+  ['DisDev GTA Docs', 'disdev-gta-docs', 'documentation for FiveM developers: GTA V game data and FiveM essentials, in 14 languages (CC0).', 'documentation pour les développeurs FiveM : données de GTA V et bases de FiveM, en 14 langues (CC0).'],
+  ['DisDev Item Images', 'disdev-item-images', 'free item icons for FiveM inventories (CC0).', 'icônes d’objets gratuites pour les inventaires FiveM (CC0).'],
+  ['DisDev GTA5 Minigames', 'disdev-gta5-minigames', 'the GTA V minigames (hacking, drilling, safe cracking) for FiveM developers (MIT).', 'les minijeux de GTA V (piratage, perçage, coffre-fort) pour les développeurs FiveM (MIT).'],
+  ['DisDev ox_target', 'disdev-ox-target', 'proximity prompts for ox_target: walk up and press E (MIT).', 'invites de proximité pour ox_target : approchez-vous et appuyez sur E (MIT).'],
+];
+const MORE = MORE_ALL.filter((m) => m[1] !== 'disdev-item-images');
 
 /** Replaces the {TOKENS} of a COPY sentence. */
 function fill(text) {
@@ -148,19 +162,14 @@ ${top}
 
 # DisDev Item Images
 
-[${c.other[0]}](${c.other[1]})
+${c.tagline}
 
-[![Icons](https://img.shields.io/badge/icons-${total()}-7C3AED?style=for-the-badge)](${SITE}all/)
+[![Release](https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=for-the-badge&color=7C3AED&label=release)](${REPO}/releases/latest)
 [![License](https://img.shields.io/badge/license-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
-[![Website](https://img.shields.io/badge/website-browse-7C3AED?style=for-the-badge)](${home})
 [![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](${DISCORD})
 [![Patreon](https://img.shields.io/badge/Patreon-support-F96854?style=for-the-badge&logo=patreon&logoColor=white)](${PATREON})
 
-${STATS.map(([label, img, link]) => `[![${label}](${img})](${link})`).join('\n')}
-
-${c.tagline}
-
-[${browse}](${home}) · [${all}](${ZIP_ICONS}) · [${quick}](#${anchor(c.quickTitle)}) · [${gallery}](#${anchor(c.galleryTitle)}) · [${license}](#${anchor(c.licenseTitle)}) · [Discord](${DISCORD}) · [Patreon](${PATREON})
+[${browse}](${home}) · [${all}](${ZIP_ICONS}) · [${quick}](#${anchor(c.quickTitle)}) · [${gallery}](#${anchor(c.galleryTitle)}) · [${license}](#${anchor(c.licenseTitle)}) · [${c.other[0]}](${c.other[1]})
 
 </div>`;
 }
@@ -208,17 +217,6 @@ ${c.adding}
 node tools/build.js
 \`\`\`
 
-## ${c.licenseTitle}
-
-${c.license}
-
-\`\`\`text
-${fill(c.creditLine)}
-\`\`\`
-
-> [!IMPORTANT]
-> ${c.trademark}
-
 ## ${c.contribTitle}
 
 ${c.contrib}
@@ -231,9 +229,26 @@ ${fill(c.translations)}
 
 ${fill(c.support)}
 
+## ${c.moreTitle}
+
+${c.moreIntro}
+
+${MORE.map(([title, repo, en, fr]) => `- [${title}](https://github.com/Skyrise-Off/${repo})${lang === 'en' ? ':' : ' :'} ${lang === 'en' ? en : fr}`).join('\n')}
+
 ## ${c.creditsTitle}
 
 ${c.credits.map((line) => `- ${fill(line)}`).join('\n')}
+
+## ${c.licenseTitle}
+
+${c.license}
+
+\`\`\`text
+${fill(c.creditLine)}
+\`\`\`
+
+> [!IMPORTANT]
+> ${c.trademark}
 
 <div align="center">
 <sub>${c.footer}</sub>

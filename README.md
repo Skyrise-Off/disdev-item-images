@@ -4,28 +4,14 @@
 
 # DisDev Item Images
 
-[Français](README.fr.md)
+**Free item icons for FiveM inventories. Find, download, drop in.**
 
-[![Icons](https://img.shields.io/badge/icons-454-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/all/)
+[![Release](https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=for-the-badge&color=7C3AED&label=release)](https://github.com/Skyrise-Off/disdev-item-images/releases/latest)
 [![License](https://img.shields.io/badge/license-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
-[![Website](https://img.shields.io/badge/website-browse-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-item-images/)
 [![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
 [![Patreon](https://img.shields.io/badge/Patreon-support-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
 
-[![Release](https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Skyrise-Off/disdev-item-images/total?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/releases)
-[![Stars](https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images)
-[![Forks](https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/forks)
-[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images)
-[![Last commit](https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/commits/main)
-[![Commit activity](https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity)
-[![Repository size](https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images)
-[![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&labelColor=23252f&color=7c3aed)](https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors)
-[![Visitors](https://hits.sh/github.com/Skyrise-Off/disdev-item-images.svg?style=flat-square&label=visitors&labelColor=%2323252f&color=%237c3aed)](https://github.com/Skyrise-Off/disdev-item-images)
-
-**Free item icons for FiveM inventories. Find, download, drop in.**
-
-[Browse the icons](https://skyrise-off.github.io/disdev-item-images/) · [Download all](https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip) · [Quick start](#quick-start) · [Gallery](#gallery) · [License](#license) · [Discord](https://discord.gg/DrSNm7w7tP) · [Patreon](https://www.patreon.com/disdevoff)
+[Browse the icons](https://skyrise-off.github.io/disdev-item-images/) · [Download all](https://github.com/Skyrise-Off/disdev-item-images/releases/latest/download/disdev-item-images-icons.zip) · [Quick start](#quick-start) · [Gallery](#gallery) · [License](#license) · [Français](README.fr.md)
 
 </div>
 
@@ -102,20 +88,9 @@ Adding an icon: drop it in `images/<category>/` (and its full-size picture in `s
 node tools/build.js
 ```
 
-## License
-
-Our work in this repository (images, website and tools) is released under [CC0 1.0 Universal](LICENSE): public domain. Use, edit and share it, in free or paid servers and scripts, with no credit required. A credit is always welcome:
-
-```text
-Item images by DisDev (https://discord.gg/DrSNm7w7tP)
-```
-
-> [!IMPORTANT]
-> **Trademark notice.** CC0 covers only our own work. The fictional brand names and logos from Grand Theft Auto V shown on some icons (vehicle keys and the items of GTA brands: Burger Shot, eCola, Sprunk and others) belong to Rockstar Games and Take-Two Interactive. They are not covered by CC0 and no right to them is granted. This project is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Using these icons is your own responsibility.
-
 ## Contributing
 
-New icons are welcome: read [CONTRIBUTING.md](CONTRIBUTING.md) (format, names, categories). Each release is listed in the [changelog](CHANGELOG.md). Everyone follows our [code of conduct](CODE_OF_CONDUCT.md).
+New icons are welcome: read [CONTRIBUTING.md](CONTRIBUTING.md) (format, names, categories). Each release is listed in the [changelog](CHANGELOG.md). Everyone follows our [code of conduct](CODE_OF_CONDUCT.md). To report a security problem, see [SECURITY.md](SECURITY.md).
 
 ## Help
 
@@ -140,6 +115,17 @@ Free and open source projects from the same team:
 - Images by [DisDev](https://discord.gg/DrSNm7w7tP), CC0 1.0 (GTA brand names and logos excepted, see above). Generated with AI (ChatGPT) and edited by DisDev. Banner also generated with AI (ChatGPT).
 - Website: [Just the Docs](https://github.com/just-the-docs/just-the-docs) theme (MIT).
 - Icons: [Lucide](https://lucide.dev) (ISC) and [Simple Icons](https://simpleicons.org) (CC0 1.0) for the Discord, GitHub and Patreon logos.
+
+## License
+
+Our work in this repository (images, website and tools) is released under [CC0 1.0 Universal](LICENSE): public domain. Use, edit and share it, in free or paid servers and scripts, with no credit required. A credit is always welcome:
+
+```text
+Item images by DisDev (https://discord.gg/DrSNm7w7tP)
+```
+
+> [!IMPORTANT]
+> **Trademark notice.** CC0 covers only our own work. The fictional brand names and logos from Grand Theft Auto V shown on some icons (vehicle keys and the items of GTA brands: Burger Shot, eCola, Sprunk and others) belong to Rockstar Games and Take-Two Interactive. They are not covered by CC0 and no right to them is granted. This project is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Using these icons is your own responsibility.
 
 <div align="center">
 <sub>Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.</sub>

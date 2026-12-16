@@ -27,6 +27,7 @@ exclude:
   - CHANGELOG.md
   - CONTRIBUTING.md
   - CODE_OF_CONDUCT.md
+  - SECURITY.md
   - LICENSE
   - .github/
   - assets/art/README.md

@@ -8,7 +8,7 @@ const { ROOT, SITE, LANGS, RELEASE } = require('./lib/catalog');
 const { prefix } = require('./lib/html');
 
 // Repository documents, not website pages.
-const REPO_DOCS = ['README.md', 'README.fr.md', 'CHANGELOG.md', 'CONTRIBUTING.md', 'CODE_OF_CONDUCT.md', 'PULL_REQUEST_TEMPLATE.md', 'RELEASE-POST.md'];
+const REPO_DOCS = ['README.md', 'README.fr.md', 'CHANGELOG.md', 'CONTRIBUTING.md', 'CODE_OF_CONDUCT.md', 'SECURITY.md', 'PULL_REQUEST_TEMPLATE.md', 'RELEASE-POST.md'];
 
 function markdownPages(dir, found = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
