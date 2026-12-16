@@ -19,7 +19,6 @@ const RELEASE = `${REPO}/releases/latest/download/`;
 const assetUrl = (file) => RELEASE + file;
 const STATS = [
   ['Release', `https://img.shields.io/github/v/release/${GH}?${BADGE}`, `${REPO}/releases/latest`],
-  ['Downloads', `https://img.shields.io/github/downloads/${GH}/total?${BADGE}`, `${REPO}/releases`],
   ['Stars', `https://img.shields.io/github/stars/${GH}?${BADGE}`, REPO],
   ['Forks', `https://img.shields.io/github/forks/${GH}?${BADGE}`, `${REPO}/forks`],
   ['Watchers', `https://img.shields.io/github/watchers/${GH}?${BADGE}`, REPO],
@@ -27,8 +26,6 @@ const STATS = [
   ['Commit activity', `https://img.shields.io/github/commit-activity/m/${GH}?${BADGE}`, `${REPO}/graphs/commit-activity`],
   ['Repository size', `https://img.shields.io/github/repo-size/${GH}?${BADGE}`, REPO],
   ['Contributors', `https://img.shields.io/github/contributors/${GH}?${BADGE}`, `${REPO}/graphs/contributors`],
-  // README only: on GitHub the badge goes through GitHub's image proxy, so visitors' addresses are not sent to hits.sh.
-  ['Visitors', `https://hits.sh/github.com/${GH}.svg?style=flat-square&label=visitors&labelColor=%2323252f&color=%237c3aed`, REPO, 'readme'],
 ];
 
 // Category tree. The slug is the folder under images/, the page address and the icon id in assets/icons/sprite.svg.
