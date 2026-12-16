@@ -1,10 +1,10 @@
 // README.md (English) and README.fr.md (French), generated from the images folder.
-// The layout (banner, badges, gallery) is shared; every sentence lives in COPY, one block per language.
+// The layout (cover, badges, gallery) is shared; every sentence lives in COPY, one block per language.
 const path = require('path');
-const { REPO, SITE, DISCORD, PATREON, ZIP_ICONS, ZIP_SOURCES, RELEASE, LANGS, name, dirOf, pngs, leaves, total, art } = require('./catalog');
+const { REPO, SITE, DISCORD, PATREON, ZIP_ICONS, ZIP_SOURCES, RELEASE, LANGS, name, dirOf, pngs, leaves, total } = require('./catalog');
 
-// Icons shown side by side at the top when there is no banner.
-const HERO = ['keys/car/car_key_pegassi', 'drugs/weed/weed_baggy', 'valuables/diamond', 'electronics/hacking_usb', 'electronics/tablet_yellow', 'ammo-forensics/casing_9mm', 'drugs/cocaine/coke_brick', 'valuables/watch_silver'];
+// Cover of the README (also the social preview image of the repository, see .github/assets/).
+const COVER = '.github/assets/cover.webp';
 
 // Tokens: {N} icon count, {LANGS} number of website languages. Link targets are filled in by sections() below.
 const COPY = {
@@ -59,7 +59,7 @@ tools/previews.js                      makes the large lightbox previews (assets
     support: 'If these icons are useful to you, a star helps others find them. You can also support our free work on [Patreon]({PATREON}): it is optional, and the icons stay free for everyone.',
     creditsTitle: 'Credits',
     credits: [
-      'Images by [DisDev]({DISCORD}), CC0 1.0 (GTA brand names and logos excepted, see above). Generated with AI (ChatGPT) and edited by DisDev. Banner also generated with AI (ChatGPT).',
+      'Images by [DisDev]({DISCORD}), CC0 1.0 (GTA brand names and logos excepted, see above). Generated with AI (ChatGPT) and edited by DisDev. Cover also generated with AI (ChatGPT).',
       'Website: [Just the Docs](https://github.com/just-the-docs/just-the-docs) theme (MIT).',
       'Icons: [Lucide](https://lucide.dev) (ISC) and [Simple Icons](https://simpleicons.org) (CC0 1.0) for the Discord, GitHub and Patreon logos.',
     ],
@@ -109,7 +109,7 @@ tools/previews.js                      makes the large lightbox previews (assets
     support: 'Si ces icônes vous servent, une étoile aide d\'autres personnes à les trouver. Vous pouvez aussi soutenir notre travail gratuit sur [Patreon]({PATREON}) : c\'est facultatif, et les icônes restent gratuites pour tous.',
     creditsTitle: 'Crédits',
     credits: [
-      'Images par [DisDev]({DISCORD}), CC0 1.0 (noms de marques et logos GTA exceptés, voir plus haut). Générées avec une IA (ChatGPT) et retouchées par DisDev. Bannière aussi générée avec une IA (ChatGPT).',
+      'Images par [DisDev]({DISCORD}), CC0 1.0 (noms de marques et logos GTA exceptés, voir plus haut). Générées avec une IA (ChatGPT) et retouchées par DisDev. Couverture aussi générée avec une IA (ChatGPT).',
       'Site : thème [Just the Docs](https://github.com/just-the-docs/just-the-docs) (MIT).',
       'Icônes : [Lucide](https://lucide.dev) (ISC) et [Simple Icons](https://simpleicons.org) (CC0 1.0) pour les logos Discord, GitHub et Patreon.',
     ],
@@ -148,12 +148,9 @@ function galleryRows(lang) {
   });
 }
 
-/** Banner (or a row of icons when there is no banner), title and badges. */
+/** Cover, title and badges. */
 function header(c, lang) {
-  const banner = art('banner');
-  const top = banner
-    ? `<img src="${banner}" alt="${c.alt}" width="100%">`
-    : HERO.map((f) => `<img src="images/${f}.png" width="84" alt="${path.basename(f)}">`).join('');
+  const top = `<img src="${COVER}" alt="${c.alt}" width="100%">`;
   const home = lang === 'en' ? SITE : `${SITE}${lang}/`;
   const [browse, all, quick, gallery, license] = c.nav;
   return `<div align="center">

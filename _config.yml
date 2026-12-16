@@ -3,6 +3,7 @@ title: DisDev Item Images
 baseurl: /disdev-item-images
 url: https://skyrise-off.github.io
 description: Free item icons for FiveM inventories (ox_inventory, qb-inventory). Free to use, CC0 1.0 (public domain), by DisDev.
+social_image: /assets/art/social.jpg
 lang: en
 remote_theme: just-the-docs/just-the-docs@v0.12.0
 plugins:

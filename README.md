@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/art/banner.webp" alt="DisDev Item Images: free item icons for FiveM inventories" width="100%">
+<img src=".github/assets/cover.webp" alt="DisDev Item Images: free item icons for FiveM inventories" width="100%">
 
 # DisDev Item Images
 
@@ -112,7 +112,7 @@ Free and open source projects from the same team:
 
 ## Credits
 
-- Images by [DisDev](https://discord.gg/DrSNm7w7tP), CC0 1.0 (GTA brand names and logos excepted, see above). Generated with AI (ChatGPT) and edited by DisDev. Banner also generated with AI (ChatGPT).
+- Images by [DisDev](https://discord.gg/DrSNm7w7tP), CC0 1.0 (GTA brand names and logos excepted, see above). Generated with AI (ChatGPT) and edited by DisDev. Cover also generated with AI (ChatGPT).
 - Website: [Just the Docs](https://github.com/just-the-docs/just-the-docs) theme (MIT).
 - Icons: [Lucide](https://lucide.dev) (ISC) and [Simple Icons](https://simpleicons.org) (CC0 1.0) for the Discord, GitHub and Patreon logos.
 
