@@ -126,6 +126,15 @@ Le site existe en 14 langues. Les traductions sont assistées par machine : les 
 
 Si ces icônes vous servent, une étoile aide d'autres personnes à les trouver. Vous pouvez aussi soutenir notre travail gratuit sur [Patreon](https://www.patreon.com/disdevoff) : c'est facultatif, et les icônes restent gratuites pour tous.
 
+## Plus de DisDev
+
+Des projets gratuits et open source, de la même équipe :
+
+- [DisDev IPL](https://github.com/Skyrise-Off/disdev-ipl) : tous les intérieurs et états de carte de GTA V et GTA Online dans une seule ressource FiveM gratuite (MIT).
+- [DisDev GTA Docs](https://github.com/Skyrise-Off/disdev-gta-docs) : documentation pour les développeurs FiveM : données de GTA V et bases de FiveM, en 14 langues (CC0).
+- [DisDev GTA5 Minigames](https://github.com/Skyrise-Off/disdev-gta5-minigames) : les minijeux de GTA V (piratage, perçage, coffre-fort) pour les développeurs FiveM (MIT).
+- [DisDev ox_target](https://github.com/Skyrise-Off/disdev-ox-target) : invites de proximité pour ox_target : approchez-vous et appuyez sur E (MIT).
+
 ## Crédits
 
 - Images par [DisDev](https://discord.gg/DrSNm7w7tP), CC0 1.0 (noms de marques et logos GTA exceptés, voir plus haut). Générées avec une IA (ChatGPT) et retouchées par DisDev. Bannière aussi générée avec une IA (ChatGPT).
