@@ -61,15 +61,55 @@ cards_everyday:
       - /images/medical/bandage.png
       - /images/medical/syringe.png
     text: "First aid / Medicine / Equipment and mobility · 36 items"
-cards_jobs: 
-  - title: "Tools"
-    icon: tools
-    url: /tools/
+  - title: "Cleaning and household"
+    icon: household
+    url: /household/
     images:
-      - /images/tools/power_drill.png
-      - /images/tools/wrench.png
-      - /images/tools/crowbar.png
-    text: "Hand tools / Power tools and welding / Vehicle and mechanics / Break-in and security / Paint and site work / Safety and outdoor · 109 items"
+      - /images/household/mop.png
+      - /images/household/sponge.png
+      - /images/household/fire_extinguisher.png
+    text: "Mop, sponge, spray bottle, fire extinguisher and light bulb · 9 items"
+  - title: "Outdoor and camping"
+    icon: outdoor
+    url: /outdoor/
+    images:
+      - /images/outdoor/tent.png
+      - /images/outdoor/lantern.png
+      - /images/outdoor/compass.png
+    text: "Tent, sleeping bag, stove, lantern, compass and flare · 11 items"
+  - title: "Sport and leisure"
+    icon: sport
+    url: /sport/
+    images:
+      - /images/sport/dumbbell.png
+      - /images/sport/soccer_ball.png
+      - /images/sport/skateboard.png
+    text: "Dumbbell, golf club, soccer ball, skateboard and fireworks · 6 items"
+cards_jobs: 
+  - title: "Vehicle parts"
+    icon: vehicle-parts
+    url: /vehicle-parts/
+    images:
+      - /images/vehicle-parts/engine_block.png
+      - /images/vehicle-parts/turbocharger.png
+      - /images/vehicle-parts/car_jack.png
+    text: "Engine and fluids / Wheels and brakes / Body and lights / Repair and recovery · 39 items"
+  - title: "Construction and DIY"
+    icon: construction
+    url: /construction/
+    images:
+      - /images/construction/power_drill.png
+      - /images/construction/wrench.png
+      - /images/construction/hammer.png
+    text: "Hand tools / Power tools and welding / Paint and site work · 25 items"
+  - title: "Garden and farming"
+    icon: garden
+    url: /garden/
+    images:
+      - /images/garden/rake.png
+      - /images/garden/watering_can.png
+      - /images/garden/garden_shears.png
+    text: "Hoe, rake, pitchfork, shears, watering can and seeds · 10 items"
   - title: "Electronics"
     icon: electronics
     url: /electronics/
@@ -103,6 +143,14 @@ cards_jobs:
       - /images/mining/iron_bar.png
     text: "Ores and stones / Metal bars and scrap / Wood / Crafting materials / Mining tools · 20 items"
 cards_crime: 
+  - title: "Burglary and breaching"
+    icon: burglary
+    url: /burglary/
+    images:
+      - /images/burglary/crowbar.png
+      - /images/burglary/lockpick_set.png
+      - /images/burglary/bolt_cutters.png
+    text: "Lockpick set, slim jim, bolt cutters, crowbar and breaching charge · 9 items"
   - title: "Drugs"
     icon: drugs
     url: /drugs/

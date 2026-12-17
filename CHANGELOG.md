@@ -6,6 +6,28 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+## [3.1.0] - 2026-12-17
+
+### Moved icons
+
+The Tools category mixed too many trades, so it is split in seven categories, each a real folder in `images/`. **All 109 icons of `images/tools/` move, with their full-size pictures in `sources/`** (the `images/tools/` folder is gone; `lockpick_set` has no full-size picture). File names do not change and the download links (`releases/latest/download/<item>.png`, `<item>_full.png`) keep working. Links to `images/tools/<item>.png` in the repository must use the new path:
+
+  - `images/tools/<item>.png` to `images/vehicle-parts/<item>.png` (Vehicle parts, 39): `advancedrepairkit`, `air_filter`, `alternator`, `body_repair_kit`, `brake_disc`, `brake_fluid`, `brake_pads`, `car_battery`, `car_jack`, `coolant`, `diagnostic_scanner`, `engine_block`, `engine_oil`, `exhaust_pipe`, `headlight_bulb`, `jerry_can`, `jumper_cables`, `license_plate`, `lug_wrench`, `neon_kit`, `nitrous_bottle`, `oil_filter`, `piston`, `radiator`, `repairkit`, `spare_tire`, `spark_plug`, `spray_gun`, `steering_wheel`, `suspension_kit`, `tire`, `tirerepairkit`, `tow_strap`, `transmission`, `tuning_chip`, `turbocharger`, `wheel_clamp`, `wheel_rim`, `window_tint`;
+  - `images/tools/<item>.png` to `images/construction/<item>.png` (Construction and DIY, 25): `angle_grinder`, `electrical_wire`, `gas_bottle`, `hammer`, `ladder`, `multimeter`, `nails_box`, `paint_bucket`, `paint_roller`, `pliers`, `power_drill`, `sandpaper`, `saw`, `screwdriver_set`, `sledgehammer`, `socket_set`, `soldering_iron`, `spray_can`, `tape_measure`, `toolbox`, `tools_crate`, `traffic_cone`, `utility_knife`, `wire_cutters`, `wrench`;
+  - `images/tools/<item>.png` to `images/garden/<item>.png` (Garden and farming, 10): `axe`, `bucket`, `chainsaw`, `garden_shears`, `hoe`, `hose`, `pitchfork`, `rake`, `seed_packet`, `watering_can`;
+  - `images/tools/<item>.png` to `images/outdoor/<item>.png` (Outdoor and camping, 11): `camping_stove`, `canteen`, `compass`, `flare`, `flashlight`, `headlamp`, `lantern`, `rope_coil`, `sleeping_bag`, `tent`, `umbrella`;
+  - `images/tools/<item>.png` to `images/sport/<item>.png` (Sport and leisure, 6): `dumbbell`, `firework_rocket`, `golf_ball`, `golf_club`, `skateboard`, `soccer_ball`;
+  - `images/tools/<item>.png` to `images/household/<item>.png` (Cleaning and household, 9): `batteries`, `cleaningkit`, `duct_tape`, `fire_extinguisher`, `frying_pan`, `light_bulb`, `mop`, `sponge`, `spray_bottle`;
+  - `images/tools/<item>.png` to `images/burglary/<item>.png` (Burglary and breaching, 9): `bolt_cutters`, `breaching_charge`, `chain`, `crowbar`, `cutting_torch`, `glass_cutter`, `lockpick_set`, `padlock`, `slim_jim`.
+
+How to update a direct link: keep the file name, replace `images/tools/` by the folder above. The old website address `/tools/` forwards to the right new category (the item stays in the address after `#`).
+
+### Changed
+
+- Categories on the website, in 14 languages: Vehicle parts (4 sub-groups: engine and fluids, wheels and brakes, body and lights, repair and recovery), Construction and DIY (hand tools, power tools and welding, paint and site work), Garden and farming, Outdoor and camping, Sport and leisure, Cleaning and household, Burglary and breaching. They sit in the home groups: Everyday (household, outdoor, sport), Jobs and tools (vehicle parts, construction, garden) and Crime and police (burglary).
+- `CONTRIBUTING.md`: the category table lists the seven folders, with the rule for objects that fit two of them (fitted to a vehicle: vehicle parts; forcing or securing a lock or door: burglary; yard and wood cutting: garden; building or repair trade, paint included: construction; found in every home: household; camping and walking gear: outdoor).
+- `docs/BACKLOG.md`: the category column of the 18 GTA brand rows that were in Tools follows the new folders.
+
 ## [3.0.0] - 2026-12-17
 
 ### Changed

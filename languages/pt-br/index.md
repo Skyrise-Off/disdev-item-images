@@ -62,15 +62,55 @@ cards_everyday:
       - /images/medical/bandage.png
       - /images/medical/syringe.png
     text: "Primeiros socorros / Medicamentos / Equipamento e mobilidade · 36 itens"
-cards_jobs: 
-  - title: "Ferramentas"
-    icon: tools
-    url: /pt-br/tools/
+  - title: "Limpeza e casa"
+    icon: household
+    url: /pt-br/household/
     images:
-      - /images/tools/power_drill.png
-      - /images/tools/wrench.png
-      - /images/tools/crowbar.png
-    text: "Ferramentas manuais / Ferramentas elétricas e solda / Veículo e mecânica / Arrombamento e segurança / Tinta e obra / Segurança e ar livre · 109 itens"
+      - /images/household/mop.png
+      - /images/household/sponge.png
+      - /images/household/fire_extinguisher.png
+    text: "Esfregão, esponja, borrifador, extintor e lâmpada · 9 itens"
+  - title: "Ar livre e camping"
+    icon: outdoor
+    url: /pt-br/outdoor/
+    images:
+      - /images/outdoor/tent.png
+      - /images/outdoor/lantern.png
+      - /images/outdoor/compass.png
+    text: "Barraca, saco de dormir, fogareiro, lanterna, bússola e sinalizador · 11 itens"
+  - title: "Esporte e lazer"
+    icon: sport
+    url: /pt-br/sport/
+    images:
+      - /images/sport/dumbbell.png
+      - /images/sport/soccer_ball.png
+      - /images/sport/skateboard.png
+    text: "Halter, taco de golfe, bola de futebol, skate e fogos de artifício · 6 itens"
+cards_jobs: 
+  - title: "Peças de veículo"
+    icon: vehicle-parts
+    url: /pt-br/vehicle-parts/
+    images:
+      - /images/vehicle-parts/engine_block.png
+      - /images/vehicle-parts/turbocharger.png
+      - /images/vehicle-parts/car_jack.png
+    text: "Motor e fluidos / Rodas e freios / Carroceria e luzes / Reparo e assistência · 39 itens"
+  - title: "Construção e bricolagem"
+    icon: construction
+    url: /pt-br/construction/
+    images:
+      - /images/construction/power_drill.png
+      - /images/construction/wrench.png
+      - /images/construction/hammer.png
+    text: "Ferramentas manuais / Ferramentas elétricas e solda / Tinta e obra · 25 itens"
+  - title: "Jardim e agricultura"
+    icon: garden
+    url: /pt-br/garden/
+    images:
+      - /images/garden/rake.png
+      - /images/garden/watering_can.png
+      - /images/garden/garden_shears.png
+    text: "Enxada, ancinho, forcado, tesoura de poda, regador e sementes · 10 itens"
   - title: "Eletrônicos"
     icon: electronics
     url: /pt-br/electronics/
@@ -104,6 +144,14 @@ cards_jobs:
       - /images/mining/iron_bar.png
     text: "Minérios e pedras / Barras de metal e sucata / Madeira / Materiais de fabricação / Ferramentas de mineração · 20 itens"
 cards_crime: 
+  - title: "Arrombamento e invasão"
+    icon: burglary
+    url: /pt-br/burglary/
+    images:
+      - /images/burglary/crowbar.png
+      - /images/burglary/lockpick_set.png
+      - /images/burglary/bolt_cutters.png
+    text: "Kit de gazuas, slim jim, cortador de parafusos, pé de cabra e carga explosiva · 9 itens"
   - title: "Drogas"
     icon: drugs
     url: /pt-br/drugs/

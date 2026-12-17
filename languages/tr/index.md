@@ -62,15 +62,55 @@ cards_everyday:
       - /images/medical/bandage.png
       - /images/medical/syringe.png
     text: "İlk yardım / İlaçlar / Ekipman ve hareketlilik · 36 eşya"
-cards_jobs: 
-  - title: "Aletler"
-    icon: tools
-    url: /tr/tools/
+  - title: "Temizlik ve ev"
+    icon: household
+    url: /tr/household/
     images:
-      - /images/tools/power_drill.png
-      - /images/tools/wrench.png
-      - /images/tools/crowbar.png
-    text: "El aletleri / Elektrikli aletler ve kaynak / Araç ve mekanik / Hırsızlık ve güvenlik / Boya ve şantiye / Güvenlik ve açık hava · 109 eşya"
+      - /images/household/mop.png
+      - /images/household/sponge.png
+      - /images/household/fire_extinguisher.png
+    text: "Paspas, sünger, sprey şişe, yangın söndürücü ve ampul · 9 eşya"
+  - title: "Açık hava ve kamp"
+    icon: outdoor
+    url: /tr/outdoor/
+    images:
+      - /images/outdoor/tent.png
+      - /images/outdoor/lantern.png
+      - /images/outdoor/compass.png
+    text: "Çadır, uyku tulumu, ocak, fener, pusula ve işaret fişeği · 11 eşya"
+  - title: "Spor ve eğlence"
+    icon: sport
+    url: /tr/sport/
+    images:
+      - /images/sport/dumbbell.png
+      - /images/sport/soccer_ball.png
+      - /images/sport/skateboard.png
+    text: "Dambıl, golf sopası, futbol topu, kaykay ve havai fişek · 6 eşya"
+cards_jobs: 
+  - title: "Araç parçaları"
+    icon: vehicle-parts
+    url: /tr/vehicle-parts/
+    images:
+      - /images/vehicle-parts/engine_block.png
+      - /images/vehicle-parts/turbocharger.png
+      - /images/vehicle-parts/car_jack.png
+    text: "Motor ve sıvılar / Tekerlekler ve frenler / Kaporta ve aydınlatma / Onarım ve kurtarma · 39 eşya"
+  - title: "İnşaat ve yapı-onarım"
+    icon: construction
+    url: /tr/construction/
+    images:
+      - /images/construction/power_drill.png
+      - /images/construction/wrench.png
+      - /images/construction/hammer.png
+    text: "El aletleri / Elektrikli aletler ve kaynak / Boya ve şantiye · 25 eşya"
+  - title: "Bahçe ve tarım"
+    icon: garden
+    url: /tr/garden/
+    images:
+      - /images/garden/rake.png
+      - /images/garden/watering_can.png
+      - /images/garden/garden_shears.png
+    text: "Çapa, tırmık, yaba, budama makası, sulama kabı ve tohumlar · 10 eşya"
   - title: "Elektronik"
     icon: electronics
     url: /tr/electronics/
@@ -104,6 +144,14 @@ cards_jobs:
       - /images/mining/iron_bar.png
     text: "Cevherler ve taşlar / Metal çubuklar ve hurda / Odun / Üretim malzemeleri / Madencilik aletleri · 20 eşya"
 cards_crime: 
+  - title: "Hırsızlık ve zorla giriş"
+    icon: burglary
+    url: /tr/burglary/
+    images:
+      - /images/burglary/crowbar.png
+      - /images/burglary/lockpick_set.png
+      - /images/burglary/bolt_cutters.png
+    text: "Maymuncuk seti, slim jim, civata kesici, levye ve patlayıcı yük · 9 eşya"
   - title: "Uyuşturucular"
     icon: drugs
     url: /tr/drugs/

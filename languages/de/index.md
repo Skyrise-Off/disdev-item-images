@@ -62,15 +62,55 @@ cards_everyday:
       - /images/medical/bandage.png
       - /images/medical/syringe.png
     text: "Erste Hilfe / Medikamente / Ausrüstung und Mobilität · 36 Items"
-cards_jobs: 
-  - title: "Werkzeuge"
-    icon: tools
-    url: /de/tools/
+  - title: "Reinigung und Haushalt"
+    icon: household
+    url: /de/household/
     images:
-      - /images/tools/power_drill.png
-      - /images/tools/wrench.png
-      - /images/tools/crowbar.png
-    text: "Handwerkzeug / Elektrowerkzeug und Schweißen / Fahrzeug und Mechanik / Einbruch und Sicherheit / Farbe und Baustelle / Schutz und Outdoor · 109 Items"
+      - /images/household/mop.png
+      - /images/household/sponge.png
+      - /images/household/fire_extinguisher.png
+    text: "Mopp, Schwamm, Sprühflasche, Feuerlöscher und Glühbirne · 9 Items"
+  - title: "Outdoor und Camping"
+    icon: outdoor
+    url: /de/outdoor/
+    images:
+      - /images/outdoor/tent.png
+      - /images/outdoor/lantern.png
+      - /images/outdoor/compass.png
+    text: "Zelt, Schlafsack, Kocher, Laterne, Kompass und Leuchtfackel · 11 Items"
+  - title: "Sport und Freizeit"
+    icon: sport
+    url: /de/sport/
+    images:
+      - /images/sport/dumbbell.png
+      - /images/sport/soccer_ball.png
+      - /images/sport/skateboard.png
+    text: "Hantel, Golfschläger, Fußball, Skateboard und Feuerwerk · 6 Items"
+cards_jobs: 
+  - title: "Fahrzeugteile"
+    icon: vehicle-parts
+    url: /de/vehicle-parts/
+    images:
+      - /images/vehicle-parts/engine_block.png
+      - /images/vehicle-parts/turbocharger.png
+      - /images/vehicle-parts/car_jack.png
+    text: "Motor und Flüssigkeiten / Räder und Bremsen / Karosserie und Licht / Reparatur und Pannenhilfe · 39 Items"
+  - title: "Bau und Heimwerken"
+    icon: construction
+    url: /de/construction/
+    images:
+      - /images/construction/power_drill.png
+      - /images/construction/wrench.png
+      - /images/construction/hammer.png
+    text: "Handwerkzeug / Elektrowerkzeug und Schweißen / Farbe und Baustelle · 25 Items"
+  - title: "Garten und Landwirtschaft"
+    icon: garden
+    url: /de/garden/
+    images:
+      - /images/garden/rake.png
+      - /images/garden/watering_can.png
+      - /images/garden/garden_shears.png
+    text: "Hacke, Rechen, Heugabel, Gartenschere, Gießkanne und Samen · 10 Items"
   - title: "Elektronik"
     icon: electronics
     url: /de/electronics/
@@ -104,6 +144,14 @@ cards_jobs:
       - /images/mining/iron_bar.png
     text: "Erze und Steine / Metallbarren und Schrott / Holz / Werkstoffe / Bergbauwerkzeug · 20 Items"
 cards_crime: 
+  - title: "Einbruch und Aufbruch"
+    icon: burglary
+    url: /de/burglary/
+    images:
+      - /images/burglary/crowbar.png
+      - /images/burglary/lockpick_set.png
+      - /images/burglary/bolt_cutters.png
+    text: "Dietrich-Set, Slim Jim, Bolzenschneider, Brecheisen und Sprengladung · 9 Items"
   - title: "Drogen"
     icon: drugs
     url: /de/drugs/

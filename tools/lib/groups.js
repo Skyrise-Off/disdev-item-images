@@ -1,4 +1,4 @@
-// Home groups and sub-groups ("tags") of the big categories. Nothing moves on disk: image folders and file paths stay the same.
+// Home groups and sub-groups ("tags") of the big categories. Nothing moves on disk: sub-groups only sort the icons inside a category page.
 //
 // GROUPS: the three sections of the home page, in order. Each lists its categories (folder slugs) in display order.
 // SUBGROUPS: inside a category page, the icons are split by what they are (chips above the grid). The card text of the
@@ -6,9 +6,9 @@
 // A new icon that is not listed here is shown under "Other" and the build prints a warning: add it to its sub-group.
 
 const GROUPS = [
-  { id: 'everyday', cats: ['keys', 'documents', 'clothing', 'food', 'drink', 'tobacco', 'medical'] },
-  { id: 'jobs', cats: ['tools', 'electronics', 'packaging', 'fishing', 'mining'] },
-  { id: 'crime', cats: ['drugs', 'valuables', 'restraints', 'ammo-forensics'] },
+  { id: 'everyday', cats: ['keys', 'documents', 'clothing', 'food', 'drink', 'tobacco', 'medical', 'household', 'outdoor', 'sport'] },
+  { id: 'jobs', cats: ['vehicle-parts', 'construction', 'garden', 'electronics', 'packaging', 'fishing', 'mining'] },
+  { id: 'crime', cats: ['burglary', 'drugs', 'valuables', 'restraints', 'ammo-forensics'] },
 ];
 
 // category -> [[sub-group id, [item names]], ...]
@@ -18,13 +18,16 @@ const SUBGROUPS = {
     ['protection', ['hard_hat', 'safety_vest', 'armor_vest', 'gas_mask', 'welding_mask', 'safety_goggles', 'earmuffs']],
     ['sport', ['diving_gear', 'parachute', 'harness']],
   ],
-  tools: [
-    ['hand', ['nails_box', 'sledgehammer', 'utility_knife', 'hammer', 'pliers', 'screwdriver_set', 'wrench', 'saw', 'wire_cutters', 'axe', 'toolbox', 'tools_crate', 'socket_set', 'frying_pan']],
-    ['power', ['multimeter', 'soldering_iron', 'chainsaw', 'power_drill', 'angle_grinder', 'cutting_torch']],
-    ['vehicle', ['sandpaper', 'gas_bottle', 'wheel_clamp', 'tow_strap', 'body_repair_kit', 'spray_gun', 'brake_fluid', 'coolant', 'tuning_chip', 'diagnostic_scanner', 'lug_wrench', 'steering_wheel', 'exhaust_pipe', 'air_filter', 'piston', 'alternator', 'radiator', 'license_plate', 'window_tint', 'neon_kit', 'headlight_bulb', 'transmission', 'advancedrepairkit', 'suspension_kit', 'wheel_rim', 'engine_block', 'turbocharger', 'tirerepairkit', 'repairkit', 'brake_pads', 'car_battery', 'spare_tire', 'tire', 'spark_plug', 'nitrous_bottle', 'jerry_can', 'brake_disc', 'car_jack', 'engine_oil', 'jumper_cables', 'oil_filter']],
-    ['breakin', ['glass_cutter', 'slim_jim', 'lockpick_set', 'crowbar', 'bolt_cutters', 'breaching_charge', 'padlock', 'chain']],
-    ['site', ['light_bulb', 'batteries', 'electrical_wire', 'spray_bottle', 'sponge', 'mop', 'bucket', 'ladder', 'duct_tape', 'paint_bucket', 'paint_roller', 'spray_can', 'traffic_cone', 'hose', 'tape_measure']],
-    ['outdoor', ['headlamp', 'flare', 'hoe', 'garden_shears', 'seed_packet', 'rake', 'pitchfork', 'watering_can', 'fire_extinguisher', 'flashlight', 'lantern', 'tent', 'sleeping_bag', 'umbrella', 'compass', 'cleaningkit', 'rope_coil', 'canteen', 'camping_stove', 'firework_rocket', 'dumbbell', 'skateboard', 'soccer_ball', 'golf_club', 'golf_ball']],
+  'vehicle-parts': [
+    ['engine', ['engine_block', 'piston', 'turbocharger', 'transmission', 'exhaust_pipe', 'spark_plug', 'air_filter', 'oil_filter', 'engine_oil', 'coolant', 'brake_fluid', 'nitrous_bottle', 'tuning_chip', 'radiator', 'alternator', 'car_battery']],
+    ['wheels', ['tire', 'wheel_rim', 'spare_tire', 'brake_disc', 'brake_pads', 'suspension_kit', 'steering_wheel', 'lug_wrench', 'tirerepairkit']],
+    ['body', ['body_repair_kit', 'spray_gun', 'headlight_bulb', 'neon_kit', 'window_tint', 'license_plate', 'wheel_clamp']],
+    ['repair', ['advancedrepairkit', 'repairkit', 'diagnostic_scanner', 'car_jack', 'jumper_cables', 'tow_strap', 'jerry_can']],
+  ],
+  construction: [
+    ['hand', ['hammer', 'sledgehammer', 'saw', 'pliers', 'wrench', 'screwdriver_set', 'socket_set', 'wire_cutters', 'utility_knife', 'toolbox', 'tools_crate', 'nails_box']],
+    ['power', ['power_drill', 'angle_grinder', 'soldering_iron', 'multimeter', 'electrical_wire']],
+    ['site', ['ladder', 'tape_measure', 'sandpaper', 'paint_bucket', 'paint_roller', 'spray_can', 'traffic_cone', 'gas_bottle']],
   ],
   electronics: [
     ['phones', ['phone', 'ifruit_phone', 'laptop', 'tablet_black', 'tablet_blue', 'tablet_green', 'tablet_pink', 'tablet_rugged', 'tablet_silver', 'tablet_yellow']],

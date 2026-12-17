@@ -62,15 +62,55 @@ cards_everyday:
       - /images/medical/bandage.png
       - /images/medical/syringe.png
     text: "Premiers secours / Médicaments / Matériel et mobilité · 36 objets"
-cards_jobs: 
-  - title: "Outils"
-    icon: tools
-    url: /fr/tools/
+  - title: "Ménage et maison"
+    icon: household
+    url: /fr/household/
     images:
-      - /images/tools/power_drill.png
-      - /images/tools/wrench.png
-      - /images/tools/crowbar.png
-    text: "Outils à main / Outils électriques et soudure / Véhicule et mécanique / Effraction et sécurité / Peinture et chantier / Sécurité et plein air · 109 objets"
+      - /images/household/mop.png
+      - /images/household/sponge.png
+      - /images/household/fire_extinguisher.png
+    text: "Balai serpillière, éponge, spray, extincteur et ampoule · 9 objets"
+  - title: "Plein air et camping"
+    icon: outdoor
+    url: /fr/outdoor/
+    images:
+      - /images/outdoor/tent.png
+      - /images/outdoor/lantern.png
+      - /images/outdoor/compass.png
+    text: "Tente, sac de couchage, réchaud, lanterne, boussole et fusée éclairante · 11 objets"
+  - title: "Sport et loisirs"
+    icon: sport
+    url: /fr/sport/
+    images:
+      - /images/sport/dumbbell.png
+      - /images/sport/soccer_ball.png
+      - /images/sport/skateboard.png
+    text: "Haltère, club de golf, ballon de foot, skateboard et feux d'artifice · 6 objets"
+cards_jobs: 
+  - title: "Pièces auto"
+    icon: vehicle-parts
+    url: /fr/vehicle-parts/
+    images:
+      - /images/vehicle-parts/engine_block.png
+      - /images/vehicle-parts/turbocharger.png
+      - /images/vehicle-parts/car_jack.png
+    text: "Moteur et fluides / Roues et freins / Carrosserie et éclairage / Réparation et dépannage · 39 objets"
+  - title: "Bricolage et chantier"
+    icon: construction
+    url: /fr/construction/
+    images:
+      - /images/construction/power_drill.png
+      - /images/construction/wrench.png
+      - /images/construction/hammer.png
+    text: "Outils à main / Outils électriques et soudure / Peinture et chantier · 25 objets"
+  - title: "Jardin et agriculture"
+    icon: garden
+    url: /fr/garden/
+    images:
+      - /images/garden/rake.png
+      - /images/garden/watering_can.png
+      - /images/garden/garden_shears.png
+    text: "Houe, râteau, fourche, sécateur, arrosoir et graines · 10 objets"
   - title: "Électronique"
     icon: electronics
     url: /fr/electronics/
@@ -104,6 +144,14 @@ cards_jobs:
       - /images/mining/iron_bar.png
     text: "Minerais et pierres / Lingots et ferraille / Bois / Matériaux de fabrication / Outils de mine · 20 objets"
 cards_crime: 
+  - title: "Cambriolage et effraction"
+    icon: burglary
+    url: /fr/burglary/
+    images:
+      - /images/burglary/crowbar.png
+      - /images/burglary/lockpick_set.png
+      - /images/burglary/bolt_cutters.png
+    text: "Kit de crochetage, slim jim, coupe-boulons, pied-de-biche et charge d'enfoncement · 9 objets"
   - title: "Drogues"
     icon: drugs
     url: /fr/drugs/

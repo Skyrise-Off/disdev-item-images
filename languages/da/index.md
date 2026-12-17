@@ -62,15 +62,55 @@ cards_everyday:
       - /images/medical/bandage.png
       - /images/medical/syringe.png
     text: "Førstehjælp / Medicin / Udstyr og mobilitet · 36 genstande"
-cards_jobs: 
-  - title: "Værktøj"
-    icon: tools
-    url: /da/tools/
+  - title: "Rengøring og hjem"
+    icon: household
+    url: /da/household/
     images:
-      - /images/tools/power_drill.png
-      - /images/tools/wrench.png
-      - /images/tools/crowbar.png
-    text: "Håndværktøj / Elværktøj og svejsning / Køretøj og mekanik / Indbrud og sikkerhed / Maling og byggeplads / Sikkerhed og friluftsliv · 109 genstande"
+      - /images/household/mop.png
+      - /images/household/sponge.png
+      - /images/household/fire_extinguisher.png
+    text: "Moppe, svamp, sprayflaske, brandslukker og pære · 9 genstande"
+  - title: "Friluftsliv og camping"
+    icon: outdoor
+    url: /da/outdoor/
+    images:
+      - /images/outdoor/tent.png
+      - /images/outdoor/lantern.png
+      - /images/outdoor/compass.png
+    text: "Telt, sovepose, komfur, lygte, kompas og nødblus · 11 genstande"
+  - title: "Sport og fritid"
+    icon: sport
+    url: /da/sport/
+    images:
+      - /images/sport/dumbbell.png
+      - /images/sport/soccer_ball.png
+      - /images/sport/skateboard.png
+    text: "Håndvægt, golfkølle, fodbold, skateboard og fyrværkeri · 6 genstande"
+cards_jobs: 
+  - title: "Køretøjsdele"
+    icon: vehicle-parts
+    url: /da/vehicle-parts/
+    images:
+      - /images/vehicle-parts/engine_block.png
+      - /images/vehicle-parts/turbocharger.png
+      - /images/vehicle-parts/car_jack.png
+    text: "Motor og væsker / Hjul og bremser / Karosseri og lys / Reparation og bjærgning · 39 genstande"
+  - title: "Byggeri og gør-det-selv"
+    icon: construction
+    url: /da/construction/
+    images:
+      - /images/construction/power_drill.png
+      - /images/construction/wrench.png
+      - /images/construction/hammer.png
+    text: "Håndværktøj / Elværktøj og svejsning / Maling og byggeplads · 25 genstande"
+  - title: "Have og landbrug"
+    icon: garden
+    url: /da/garden/
+    images:
+      - /images/garden/rake.png
+      - /images/garden/watering_can.png
+      - /images/garden/garden_shears.png
+    text: "Hakke, rive, høtyv, havesaks, vandkande og frø · 10 genstande"
   - title: "Elektronik"
     icon: electronics
     url: /da/electronics/
@@ -104,6 +144,14 @@ cards_jobs:
       - /images/mining/iron_bar.png
     text: "Malm og sten / Metalbarrer og skrot / Træ / Fremstillingsmaterialer / Minedrift og værktøj · 20 genstande"
 cards_crime: 
+  - title: "Indbrud og opbrud"
+    icon: burglary
+    url: /da/burglary/
+    images:
+      - /images/burglary/crowbar.png
+      - /images/burglary/lockpick_set.png
+      - /images/burglary/bolt_cutters.png
+    text: "Dirkesæt, slim jim, boltsaks, brækjern og sprængladning · 9 genstande"
   - title: "Stoffer"
     icon: drugs
     url: /da/drugs/

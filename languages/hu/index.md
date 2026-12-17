@@ -62,15 +62,55 @@ cards_everyday:
       - /images/medical/bandage.png
       - /images/medical/syringe.png
     text: "Elsősegély / Gyógyszerek / Felszerelés és mozgássegítés · 36 tárgy"
-cards_jobs: 
-  - title: "Szerszámok"
-    icon: tools
-    url: /hu/tools/
+  - title: "Takarítás és háztartás"
+    icon: household
+    url: /hu/household/
     images:
-      - /images/tools/power_drill.png
-      - /images/tools/wrench.png
-      - /images/tools/crowbar.png
-    text: "Kéziszerszámok / Elektromos szerszámok és hegesztés / Jármű és szerelés / Betörés és biztonság / Festés és építkezés / Biztonság és szabadtér · 109 tárgy"
+      - /images/household/mop.png
+      - /images/household/sponge.png
+      - /images/household/fire_extinguisher.png
+    text: "Felmosó, szivacs, spray, tűzoltó készülék és izzó · 9 tárgy"
+  - title: "Szabadtér és kempingezés"
+    icon: outdoor
+    url: /hu/outdoor/
+    images:
+      - /images/outdoor/tent.png
+      - /images/outdoor/lantern.png
+      - /images/outdoor/compass.png
+    text: "Sátor, hálózsák, főző, lámpás, iránytű és jelzőfáklya · 11 tárgy"
+  - title: "Sport és szabadidő"
+    icon: sport
+    url: /hu/sport/
+    images:
+      - /images/sport/dumbbell.png
+      - /images/sport/soccer_ball.png
+      - /images/sport/skateboard.png
+    text: "Súlyzó, golfütő, futball-labda, gördeszka és tűzijáték · 6 tárgy"
+cards_jobs: 
+  - title: "Autóalkatrészek"
+    icon: vehicle-parts
+    url: /hu/vehicle-parts/
+    images:
+      - /images/vehicle-parts/engine_block.png
+      - /images/vehicle-parts/turbocharger.png
+      - /images/vehicle-parts/car_jack.png
+    text: "Motor és folyadékok / Kerekek és fékek / Karosszéria és világítás / Javítás és mentés · 39 tárgy"
+  - title: "Építkezés és barkácsolás"
+    icon: construction
+    url: /hu/construction/
+    images:
+      - /images/construction/power_drill.png
+      - /images/construction/wrench.png
+      - /images/construction/hammer.png
+    text: "Kéziszerszámok / Elektromos szerszámok és hegesztés / Festés és építkezés · 25 tárgy"
+  - title: "Kert és mezőgazdaság"
+    icon: garden
+    url: /hu/garden/
+    images:
+      - /images/garden/rake.png
+      - /images/garden/watering_can.png
+      - /images/garden/garden_shears.png
+    text: "Kapa, gereblye, villa, metszőolló, öntözőkanna és magok · 10 tárgy"
   - title: "Elektronika"
     icon: electronics
     url: /hu/electronics/
@@ -104,6 +144,14 @@ cards_jobs:
       - /images/mining/iron_bar.png
     text: "Ércek és kövek / Fémrudak és hulladék / Fa / Alapanyagok / Bányászeszközök · 20 tárgy"
 cards_crime: 
+  - title: "Betörés és feltörés"
+    icon: burglary
+    url: /hu/burglary/
+    images:
+      - /images/burglary/crowbar.png
+      - /images/burglary/lockpick_set.png
+      - /images/burglary/bolt_cutters.png
+    text: "Zárnyitó készlet, slim jim, csavarvágó, feszítővas és robbanótöltet · 9 tárgy"
   - title: "Drogok"
     icon: drugs
     url: /hu/drugs/

@@ -62,15 +62,55 @@ cards_everyday:
       - /images/medical/bandage.png
       - /images/medical/syringe.png
     text: "Pierwsza pomoc / Leki / Sprzęt i mobilność · 36 przedmiotów"
-cards_jobs: 
-  - title: "Narzędzia"
-    icon: tools
-    url: /pl/tools/
+  - title: "Sprzątanie i dom"
+    icon: household
+    url: /pl/household/
     images:
-      - /images/tools/power_drill.png
-      - /images/tools/wrench.png
-      - /images/tools/crowbar.png
-    text: "Narzędzia ręczne / Elektronarzędzia i spawanie / Pojazd i mechanika / Włamanie i zabezpieczenia / Farby i budowa / Bezpieczeństwo i outdoor · 109 przedmiotów"
+      - /images/household/mop.png
+      - /images/household/sponge.png
+      - /images/household/fire_extinguisher.png
+    text: "Mop, gąbka, spryskiwacz, gaśnica i żarówka · 9 przedmiotów"
+  - title: "Outdoor i camping"
+    icon: outdoor
+    url: /pl/outdoor/
+    images:
+      - /images/outdoor/tent.png
+      - /images/outdoor/lantern.png
+      - /images/outdoor/compass.png
+    text: "Namiot, śpiwór, kuchenka, latarnia, kompas i raca · 11 przedmiotów"
+  - title: "Sport i rekreacja"
+    icon: sport
+    url: /pl/sport/
+    images:
+      - /images/sport/dumbbell.png
+      - /images/sport/soccer_ball.png
+      - /images/sport/skateboard.png
+    text: "Hantla, kij golfowy, piłka nożna, deskorolka i fajerwerki · 6 przedmiotów"
+cards_jobs: 
+  - title: "Części pojazdów"
+    icon: vehicle-parts
+    url: /pl/vehicle-parts/
+    images:
+      - /images/vehicle-parts/engine_block.png
+      - /images/vehicle-parts/turbocharger.png
+      - /images/vehicle-parts/car_jack.png
+    text: "Silnik i płyny / Koła i hamulce / Karoseria i oświetlenie / Naprawa i holowanie · 39 przedmiotów"
+  - title: "Budowa i majsterkowanie"
+    icon: construction
+    url: /pl/construction/
+    images:
+      - /images/construction/power_drill.png
+      - /images/construction/wrench.png
+      - /images/construction/hammer.png
+    text: "Narzędzia ręczne / Elektronarzędzia i spawanie / Farby i budowa · 25 przedmiotów"
+  - title: "Ogród i rolnictwo"
+    icon: garden
+    url: /pl/garden/
+    images:
+      - /images/garden/rake.png
+      - /images/garden/watering_can.png
+      - /images/garden/garden_shears.png
+    text: "Motyka, grabie, widły, sekator, konewka i nasiona · 10 przedmiotów"
   - title: "Elektronika"
     icon: electronics
     url: /pl/electronics/
@@ -104,6 +144,14 @@ cards_jobs:
       - /images/mining/iron_bar.png
     text: "Rudy i kamienie / Sztabki metalu i złom / Drewno / Materiały do wytwarzania / Narzędzia górnicze · 20 przedmiotów"
 cards_crime: 
+  - title: "Włamanie i forsowanie"
+    icon: burglary
+    url: /pl/burglary/
+    images:
+      - /images/burglary/crowbar.png
+      - /images/burglary/lockpick_set.png
+      - /images/burglary/bolt_cutters.png
+    text: "Zestaw wytrychów, slim jim, nożyce do prętów, łom i ładunek wybuchowy · 9 przedmiotów"
   - title: "Narkotyki"
     icon: drugs
     url: /pl/drugs/

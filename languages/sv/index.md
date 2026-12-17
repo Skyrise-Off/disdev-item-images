@@ -62,15 +62,55 @@ cards_everyday:
       - /images/medical/bandage.png
       - /images/medical/syringe.png
     text: "Första hjälpen / Läkemedel / Utrustning och rörlighet · 36 föremål"
-cards_jobs: 
-  - title: "Verktyg"
-    icon: tools
-    url: /sv/tools/
+  - title: "Städning och hem"
+    icon: household
+    url: /sv/household/
     images:
-      - /images/tools/power_drill.png
-      - /images/tools/wrench.png
-      - /images/tools/crowbar.png
-    text: "Handverktyg / Elverktyg och svetsning / Fordon och mekanik / Inbrott och säkerhet / Färg och bygge / Skydd och friluft · 109 föremål"
+      - /images/household/mop.png
+      - /images/household/sponge.png
+      - /images/household/fire_extinguisher.png
+    text: "Mopp, svamp, sprayflaska, brandsläckare och glödlampa · 9 föremål"
+  - title: "Friluft och camping"
+    icon: outdoor
+    url: /sv/outdoor/
+    images:
+      - /images/outdoor/tent.png
+      - /images/outdoor/lantern.png
+      - /images/outdoor/compass.png
+    text: "Tält, sovsäck, spis, lykta, kompass och nödbloss · 11 föremål"
+  - title: "Sport och fritid"
+    icon: sport
+    url: /sv/sport/
+    images:
+      - /images/sport/dumbbell.png
+      - /images/sport/soccer_ball.png
+      - /images/sport/skateboard.png
+    text: "Hantel, golfklubba, fotboll, skateboard och fyrverkerier · 6 föremål"
+cards_jobs: 
+  - title: "Fordonsdelar"
+    icon: vehicle-parts
+    url: /sv/vehicle-parts/
+    images:
+      - /images/vehicle-parts/engine_block.png
+      - /images/vehicle-parts/turbocharger.png
+      - /images/vehicle-parts/car_jack.png
+    text: "Motor och vätskor / Hjul och bromsar / Kaross och ljus / Reparation och bärgning · 39 föremål"
+  - title: "Bygg och gör-det-själv"
+    icon: construction
+    url: /sv/construction/
+    images:
+      - /images/construction/power_drill.png
+      - /images/construction/wrench.png
+      - /images/construction/hammer.png
+    text: "Handverktyg / Elverktyg och svetsning / Färg och bygge · 25 föremål"
+  - title: "Trädgård och lantbruk"
+    icon: garden
+    url: /sv/garden/
+    images:
+      - /images/garden/rake.png
+      - /images/garden/watering_can.png
+      - /images/garden/garden_shears.png
+    text: "Hacka, kratta, högaffel, trädgårdssax, vattenkanna och frön · 10 föremål"
   - title: "Elektronik"
     icon: electronics
     url: /sv/electronics/
@@ -104,6 +144,14 @@ cards_jobs:
       - /images/mining/iron_bar.png
     text: "Malmer och stenar / Metallbarrar och skrot / Trä / Tillverkningsmaterial / Gruvverktyg · 20 föremål"
 cards_crime: 
+  - title: "Inbrott och påbrytning"
+    icon: burglary
+    url: /sv/burglary/
+    images:
+      - /images/burglary/crowbar.png
+      - /images/burglary/lockpick_set.png
+      - /images/burglary/bolt_cutters.png
+    text: "Dyrkset, slim jim, bultsax, kofot och sprängladdning · 9 föremål"
   - title: "Droger"
     icon: drugs
     url: /sv/drugs/

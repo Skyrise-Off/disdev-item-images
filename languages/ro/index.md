@@ -62,15 +62,55 @@ cards_everyday:
       - /images/medical/bandage.png
       - /images/medical/syringe.png
     text: "Prim ajutor / Medicamente / Echipament și mobilitate · 36 obiecte"
-cards_jobs: 
-  - title: "Unelte"
-    icon: tools
-    url: /ro/tools/
+  - title: "Curățenie și casă"
+    icon: household
+    url: /ro/household/
     images:
-      - /images/tools/power_drill.png
-      - /images/tools/wrench.png
-      - /images/tools/crowbar.png
-    text: "Unelte de mână / Scule electrice și sudură / Vehicul și mecanică / Efracție și securitate / Vopsea și șantier / Siguranță și aer liber · 109 obiecte"
+      - /images/household/mop.png
+      - /images/household/sponge.png
+      - /images/household/fire_extinguisher.png
+    text: "Mop, burete, sticlă cu pulverizator, extinctor și bec · 9 obiecte"
+  - title: "Aer liber și camping"
+    icon: outdoor
+    url: /ro/outdoor/
+    images:
+      - /images/outdoor/tent.png
+      - /images/outdoor/lantern.png
+      - /images/outdoor/compass.png
+    text: "Cort, sac de dormit, aragaz, felinar, busolă și torță de semnalizare · 11 obiecte"
+  - title: "Sport și timp liber"
+    icon: sport
+    url: /ro/sport/
+    images:
+      - /images/sport/dumbbell.png
+      - /images/sport/soccer_ball.png
+      - /images/sport/skateboard.png
+    text: "Gantere, crosă de golf, minge de fotbal, skateboard și artificii · 6 obiecte"
+cards_jobs: 
+  - title: "Piese auto"
+    icon: vehicle-parts
+    url: /ro/vehicle-parts/
+    images:
+      - /images/vehicle-parts/engine_block.png
+      - /images/vehicle-parts/turbocharger.png
+      - /images/vehicle-parts/car_jack.png
+    text: "Motor și fluide / Roți și frâne / Caroserie și iluminare / Reparații și depanare · 39 obiecte"
+  - title: "Construcții și bricolaj"
+    icon: construction
+    url: /ro/construction/
+    images:
+      - /images/construction/power_drill.png
+      - /images/construction/wrench.png
+      - /images/construction/hammer.png
+    text: "Unelte de mână / Scule electrice și sudură / Vopsea și șantier · 25 obiecte"
+  - title: "Grădină și agricultură"
+    icon: garden
+    url: /ro/garden/
+    images:
+      - /images/garden/rake.png
+      - /images/garden/watering_can.png
+      - /images/garden/garden_shears.png
+    text: "Sapă, greblă, furcă, foarfece de grădină, stropitoare și semințe · 10 obiecte"
   - title: "Electronice"
     icon: electronics
     url: /ro/electronics/
@@ -104,6 +144,14 @@ cards_jobs:
       - /images/mining/iron_bar.png
     text: "Minereuri și pietre / Bare de metal și fier vechi / Lemn / Materiale de fabricație / Unelte de minerit · 20 obiecte"
 cards_crime: 
+  - title: "Spargere și forțare"
+    icon: burglary
+    url: /ro/burglary/
+    images:
+      - /images/burglary/crowbar.png
+      - /images/burglary/lockpick_set.png
+      - /images/burglary/bolt_cutters.png
+    text: "Set de șperacle, slim jim, clește tăietor, rangă și încărcătură de spargere · 9 obiecte"
   - title: "Droguri"
     icon: drugs
     url: /ro/drugs/

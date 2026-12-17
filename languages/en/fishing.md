@@ -1,6 +1,6 @@
 ---
 title: "Fishing and hunting"
-nav_order: 13
+nav_order: 18
 permalink: /fishing/
 lang: en
 path_key: "fishing/"

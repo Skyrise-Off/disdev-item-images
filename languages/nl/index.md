@@ -62,15 +62,55 @@ cards_everyday:
       - /images/medical/bandage.png
       - /images/medical/syringe.png
     text: "Eerste hulp / Medicijnen / Apparatuur en mobiliteit · 36 items"
-cards_jobs: 
-  - title: "Gereedschap"
-    icon: tools
-    url: /nl/tools/
+  - title: "Schoonmaak en huishouden"
+    icon: household
+    url: /nl/household/
     images:
-      - /images/tools/power_drill.png
-      - /images/tools/wrench.png
-      - /images/tools/crowbar.png
-    text: "Handgereedschap / Elektrisch gereedschap en lassen / Voertuig en mechanica / Inbraak en beveiliging / Verf en bouwplaats / Veiligheid en outdoor · 109 items"
+      - /images/household/mop.png
+      - /images/household/sponge.png
+      - /images/household/fire_extinguisher.png
+    text: "Dweil, spons, sprayfles, brandblusser en gloeilamp · 9 items"
+  - title: "Outdoor en kamperen"
+    icon: outdoor
+    url: /nl/outdoor/
+    images:
+      - /images/outdoor/tent.png
+      - /images/outdoor/lantern.png
+      - /images/outdoor/compass.png
+    text: "Tent, slaapzak, kooktoestel, lantaarn, kompas en fakkel · 11 items"
+  - title: "Sport en vrije tijd"
+    icon: sport
+    url: /nl/sport/
+    images:
+      - /images/sport/dumbbell.png
+      - /images/sport/soccer_ball.png
+      - /images/sport/skateboard.png
+    text: "Halter, golfclub, voetbal, skateboard en vuurwerk · 6 items"
+cards_jobs: 
+  - title: "Voertuigonderdelen"
+    icon: vehicle-parts
+    url: /nl/vehicle-parts/
+    images:
+      - /images/vehicle-parts/engine_block.png
+      - /images/vehicle-parts/turbocharger.png
+      - /images/vehicle-parts/car_jack.png
+    text: "Motor en vloeistoffen / Wielen en remmen / Carrosserie en verlichting / Reparatie en berging · 39 items"
+  - title: "Bouw en klussen"
+    icon: construction
+    url: /nl/construction/
+    images:
+      - /images/construction/power_drill.png
+      - /images/construction/wrench.png
+      - /images/construction/hammer.png
+    text: "Handgereedschap / Elektrisch gereedschap en lassen / Verf en bouwplaats · 25 items"
+  - title: "Tuin en landbouw"
+    icon: garden
+    url: /nl/garden/
+    images:
+      - /images/garden/rake.png
+      - /images/garden/watering_can.png
+      - /images/garden/garden_shears.png
+    text: "Schoffel, hark, hooivork, snoeischaar, gieter en zaden · 10 items"
   - title: "Elektronica"
     icon: electronics
     url: /nl/electronics/
@@ -104,6 +144,14 @@ cards_jobs:
       - /images/mining/iron_bar.png
     text: "Ertsen en stenen / Metaalstaven en schroot / Hout / Grondstoffen / Mijngereedschap · 20 items"
 cards_crime: 
+  - title: "Inbraak en inbreken"
+    icon: burglary
+    url: /nl/burglary/
+    images:
+      - /images/burglary/crowbar.png
+      - /images/burglary/lockpick_set.png
+      - /images/burglary/bolt_cutters.png
+    text: "Lockpickset, slim jim, boutenschaar, koevoet en breukbom · 9 items"
   - title: "Drugs"
     icon: drugs
     url: /nl/drugs/

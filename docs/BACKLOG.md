@@ -490,24 +490,24 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
-| 447 | `coolhand_lube` | `tools` · Vehicle and mechanics | motor oil can | Coolhand Lube | [wiki](https://gta.fandom.com/wiki/Coolhand_Lube) |
-| 448 | `motion_lotion` | `tools` · Vehicle and mechanics | car care bottle | Motion Lotion | [wiki](https://gta.fandom.com/wiki/Motion_Lotion) |
-| 449 | `bufties_car_wax` | `tools` · Vehicle and mechanics | car wax tin with an applicator pad | Bufties Car Wax | [wiki](https://gta.fandom.com/wiki/Bufties_Car_Wax) |
-| 450 | `pure_lube` | `tools` · Vehicle and mechanics | penetrating oil spray can | Pure Lube | [wiki](https://gta.fandom.com/wiki/Pure_Lube) |
-| 451 | `u_lube_it` | `tools` · Vehicle and mechanics | car care bottle | U Lube It | [wiki](https://gta.fandom.com/wiki/U_Lube_It) |
-| 452 | `atomic_tire` | `tools` · Vehicle and mechanics | car tire with branded sidewall | Atomic | [wiki](https://gta.fandom.com/wiki/Atomic) |
-| 453 | `saul_tire` | `tools` · Vehicle and mechanics | car tire with branded sidewall | Saul Tires | [wiki](https://gta.fandom.com/wiki/Saul_Tires) |
-| 454 | `endo_wheel` | `tools` · Vehicle and mechanics | alloy wheel rim | Endo | [wiki](https://gta.fandom.com/wiki/Endo) |
-| 455 | `lozspeed_wheel` | `tools` · Vehicle and mechanics | alloy wheel rim | LozSpeed | [wiki](https://gta.fandom.com/wiki/LozSpeed) |
-| 456 | `ottos_parts_box` | `tools` · Vehicle and mechanics | cardboard auto parts box | Otto's Auto Parts | [wiki](https://gta.fandom.com/wiki/Otto's_Auto_Parts) |
-| 457 | `coverup_paint_can` | `tools` · Paint and site work | paint can with a drip | Coverup | [wiki](https://gta.fandom.com/wiki/Coverup) |
-| 458 | `epic_spray_paint` | `tools` · Paint and site work | spray paint can | Epic Spray Paint | [wiki](https://gta.fandom.com/wiki/Epic_Spray_Paint) |
-| 459 | `bugstars_sprayer` | `tools` · Paint and site work | pest control pump sprayer | Bugstars | [wiki](https://gta.fandom.com/wiki/Bugstars) |
-| 460 | `stoner_cement_bag` | `tools` · Paint and site work | cement sack | Stoner Cement Works | [wiki](https://gta.fandom.com/wiki/Stoner_Cement_Works) |
-| 461 | `ikes_propane_tank` | `tools` · Paint and site work | propane tank | Ike's Propane | [wiki](https://gta.fandom.com/wiki/Ike's_Propane) |
-| 462 | `rooster_basketball` | `tools` · Safety and outdoor | basketball | Rooster | [wiki](https://gta.fandom.com/wiki/Rooster) |
-| 463 | `bullshot_darts` | `tools` · Safety and outdoor | three darts | Bullshot Dartboards | [wiki](https://gta.fandom.com/wiki/Bullshot_Dartboards) |
-| 464 | `backside_skateboard` | `tools` · Safety and outdoor | skateboard with branded deck | Backside Skateboards | [wiki](https://gta.fandom.com/wiki/Backside_Skateboards) |
+| 447 | `coolhand_lube` | `vehicle-parts` · Engine and fluids | motor oil can | Coolhand Lube | [wiki](https://gta.fandom.com/wiki/Coolhand_Lube) |
+| 448 | `motion_lotion` | `vehicle-parts` · Engine and fluids | car care bottle | Motion Lotion | [wiki](https://gta.fandom.com/wiki/Motion_Lotion) |
+| 449 | `bufties_car_wax` | `vehicle-parts` · Engine and fluids | car wax tin with an applicator pad | Bufties Car Wax | [wiki](https://gta.fandom.com/wiki/Bufties_Car_Wax) |
+| 450 | `pure_lube` | `vehicle-parts` · Engine and fluids | penetrating oil spray can | Pure Lube | [wiki](https://gta.fandom.com/wiki/Pure_Lube) |
+| 451 | `u_lube_it` | `vehicle-parts` · Engine and fluids | car care bottle | U Lube It | [wiki](https://gta.fandom.com/wiki/U_Lube_It) |
+| 452 | `atomic_tire` | `vehicle-parts` · Wheels and brakes | car tire with branded sidewall | Atomic | [wiki](https://gta.fandom.com/wiki/Atomic) |
+| 453 | `saul_tire` | `vehicle-parts` · Wheels and brakes | car tire with branded sidewall | Saul Tires | [wiki](https://gta.fandom.com/wiki/Saul_Tires) |
+| 454 | `endo_wheel` | `vehicle-parts` · Wheels and brakes | alloy wheel rim | Endo | [wiki](https://gta.fandom.com/wiki/Endo) |
+| 455 | `lozspeed_wheel` | `vehicle-parts` · Wheels and brakes | alloy wheel rim | LozSpeed | [wiki](https://gta.fandom.com/wiki/LozSpeed) |
+| 456 | `ottos_parts_box` | `vehicle-parts` · Repair and recovery | cardboard auto parts box | Otto's Auto Parts | [wiki](https://gta.fandom.com/wiki/Otto's_Auto_Parts) |
+| 457 | `coverup_paint_can` | `construction` · Paint and site work | paint can with a drip | Coverup | [wiki](https://gta.fandom.com/wiki/Coverup) |
+| 458 | `epic_spray_paint` | `construction` · Paint and site work | spray paint can | Epic Spray Paint | [wiki](https://gta.fandom.com/wiki/Epic_Spray_Paint) |
+| 459 | `bugstars_sprayer` | `garden` · Other | pest control pump sprayer | Bugstars | [wiki](https://gta.fandom.com/wiki/Bugstars) |
+| 460 | `stoner_cement_bag` | `construction` · Paint and site work | cement sack | Stoner Cement Works | [wiki](https://gta.fandom.com/wiki/Stoner_Cement_Works) |
+| 461 | `ikes_propane_tank` | `construction` · Paint and site work | propane tank | Ike's Propane | [wiki](https://gta.fandom.com/wiki/Ike's_Propane) |
+| 462 | `rooster_basketball` | `sport` · Other | basketball | Rooster | [wiki](https://gta.fandom.com/wiki/Rooster) |
+| 463 | `bullshot_darts` | `sport` · Other | three darts | Bullshot Dartboards | [wiki](https://gta.fandom.com/wiki/Bullshot_Dartboards) |
+| 464 | `backside_skateboard` | `sport` · Other | skateboard with branded deck | Backside Skateboards | [wiki](https://gta.fandom.com/wiki/Backside_Skateboards) |
 
 ### GTA V brands: Electronics (11)
 

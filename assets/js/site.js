@@ -31,7 +31,7 @@
 
   // ---- Category icons in front of the sidebar and breadcrumb links (ids = last part of the address) ----
   const ICONS = new Set(['keys', 'car', 'motorcycle', 'boat', 'aircraft', 'generic', 'drugs', 'weed', 'cocaine', 'meth', 'lab-supplies',
-    'packaging', 'tools', 'electronics', 'valuables',
+    'packaging', 'vehicle-parts', 'construction', 'garden', 'outdoor', 'sport', 'household', 'burglary', 'electronics', 'valuables',
     'food', 'drink', 'medical', 'documents', 'clothing', 'fishing', 'mining', 'restraints', 'tobacco', 'ammo-forensics', 'all']);
   const iconFor = (href) => {
     const parts = new URL(href, location.href).pathname.split('/').filter(Boolean);

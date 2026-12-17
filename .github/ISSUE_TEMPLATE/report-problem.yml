@@ -6,7 +6,7 @@ body:
     id: where
     attributes:
       label: Which icon or page?
-      placeholder: images/drugs/weed/weed_baggy.png or https://skyrise-off.github.io/disdev-item-images/tools/
+      placeholder: images/drugs/weed/weed_baggy.png or https://skyrise-off.github.io/disdev-item-images/vehicle-parts/
     validations:
       required: true
   - type: textarea

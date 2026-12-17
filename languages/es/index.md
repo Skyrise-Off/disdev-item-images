@@ -62,15 +62,55 @@ cards_everyday:
       - /images/medical/bandage.png
       - /images/medical/syringe.png
     text: "Primeros auxilios / Medicamentos / Equipo y movilidad · 36 objetos"
-cards_jobs: 
-  - title: "Herramientas"
-    icon: tools
-    url: /es/tools/
+  - title: "Limpieza y hogar"
+    icon: household
+    url: /es/household/
     images:
-      - /images/tools/power_drill.png
-      - /images/tools/wrench.png
-      - /images/tools/crowbar.png
-    text: "Herramientas manuales / Herramientas eléctricas y soldadura / Vehículo y mecánica / Allanamiento y seguridad / Pintura y obra / Seguridad y aire libre · 109 objetos"
+      - /images/household/mop.png
+      - /images/household/sponge.png
+      - /images/household/fire_extinguisher.png
+    text: "Fregona, esponja, pulverizador, extintor y bombilla · 9 objetos"
+  - title: "Aire libre y camping"
+    icon: outdoor
+    url: /es/outdoor/
+    images:
+      - /images/outdoor/tent.png
+      - /images/outdoor/lantern.png
+      - /images/outdoor/compass.png
+    text: "Tienda, saco de dormir, hornillo, linterna, brújula y bengala · 11 objetos"
+  - title: "Deporte y ocio"
+    icon: sport
+    url: /es/sport/
+    images:
+      - /images/sport/dumbbell.png
+      - /images/sport/soccer_ball.png
+      - /images/sport/skateboard.png
+    text: "Mancuerna, palo de golf, balón de fútbol, monopatín y fuegos artificiales · 6 objetos"
+cards_jobs: 
+  - title: "Piezas de vehículo"
+    icon: vehicle-parts
+    url: /es/vehicle-parts/
+    images:
+      - /images/vehicle-parts/engine_block.png
+      - /images/vehicle-parts/turbocharger.png
+      - /images/vehicle-parts/car_jack.png
+    text: "Motor y fluidos / Ruedas y frenos / Carrocería y luces / Reparación y asistencia · 39 objetos"
+  - title: "Construcción y bricolaje"
+    icon: construction
+    url: /es/construction/
+    images:
+      - /images/construction/power_drill.png
+      - /images/construction/wrench.png
+      - /images/construction/hammer.png
+    text: "Herramientas manuales / Herramientas eléctricas y soldadura / Pintura y obra · 25 objetos"
+  - title: "Jardín y agricultura"
+    icon: garden
+    url: /es/garden/
+    images:
+      - /images/garden/rake.png
+      - /images/garden/watering_can.png
+      - /images/garden/garden_shears.png
+    text: "Azada, rastrillo, horca, tijeras de podar, regadera y semillas · 10 objetos"
   - title: "Electrónica"
     icon: electronics
     url: /es/electronics/
@@ -104,6 +144,14 @@ cards_jobs:
       - /images/mining/iron_bar.png
     text: "Minerales y piedras / Barras de metal y chatarra / Madera / Materiales de fabricación / Herramientas de minería · 20 objetos"
 cards_crime: 
+  - title: "Robo y allanamiento"
+    icon: burglary
+    url: /es/burglary/
+    images:
+      - /images/burglary/crowbar.png
+      - /images/burglary/lockpick_set.png
+      - /images/burglary/bolt_cutters.png
+    text: "Juego de ganzúas, slim jim, cortapernos, palanca y carga de ruptura · 9 objetos"
   - title: "Drogas"
     icon: drugs
     url: /es/drugs/

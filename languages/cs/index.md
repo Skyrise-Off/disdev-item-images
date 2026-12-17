@@ -62,15 +62,55 @@ cards_everyday:
       - /images/medical/bandage.png
       - /images/medical/syringe.png
     text: "První pomoc / Léky / Vybavení a mobilita · 36 předmětů"
-cards_jobs: 
-  - title: "Nářadí"
-    icon: tools
-    url: /cs/tools/
+  - title: "Úklid a domácnost"
+    icon: household
+    url: /cs/household/
     images:
-      - /images/tools/power_drill.png
-      - /images/tools/wrench.png
-      - /images/tools/crowbar.png
-    text: "Ruční nářadí / Elektrické nářadí a svařování / Vozidlo a mechanika / Vloupání a zabezpečení / Barvy a stavba / Bezpečnost a outdoor · 109 předmětů"
+      - /images/household/mop.png
+      - /images/household/sponge.png
+      - /images/household/fire_extinguisher.png
+    text: "Mop, houba, rozprašovač, hasicí přístroj a žárovka · 9 předmětů"
+  - title: "Outdoor a kempování"
+    icon: outdoor
+    url: /cs/outdoor/
+    images:
+      - /images/outdoor/tent.png
+      - /images/outdoor/lantern.png
+      - /images/outdoor/compass.png
+    text: "Stan, spacák, vařič, lucerna, kompas a světlice · 11 předmětů"
+  - title: "Sport a volný čas"
+    icon: sport
+    url: /cs/sport/
+    images:
+      - /images/sport/dumbbell.png
+      - /images/sport/soccer_ball.png
+      - /images/sport/skateboard.png
+    text: "Činka, golfová hůl, fotbalový míč, skateboard a ohňostroj · 6 předmětů"
+cards_jobs: 
+  - title: "Autodíly"
+    icon: vehicle-parts
+    url: /cs/vehicle-parts/
+    images:
+      - /images/vehicle-parts/engine_block.png
+      - /images/vehicle-parts/turbocharger.png
+      - /images/vehicle-parts/car_jack.png
+    text: "Motor a kapaliny / Kola a brzdy / Karoserie a světla / Oprava a odtah · 39 předmětů"
+  - title: "Stavba a kutilství"
+    icon: construction
+    url: /cs/construction/
+    images:
+      - /images/construction/power_drill.png
+      - /images/construction/wrench.png
+      - /images/construction/hammer.png
+    text: "Ruční nářadí / Elektrické nářadí a svařování / Barvy a stavba · 25 předmětů"
+  - title: "Zahrada a zemědělství"
+    icon: garden
+    url: /cs/garden/
+    images:
+      - /images/garden/rake.png
+      - /images/garden/watering_can.png
+      - /images/garden/garden_shears.png
+    text: "Motyka, hrábě, vidle, zahradní nůžky, konev a semínka · 10 předmětů"
   - title: "Elektronika"
     icon: electronics
     url: /cs/electronics/
@@ -104,6 +144,14 @@ cards_jobs:
       - /images/mining/iron_bar.png
     text: "Rudy a kameny / Kovové pruty a šrot / Dřevo / Výrobní materiály / Důlní nástroje · 20 předmětů"
 cards_crime: 
+  - title: "Vloupání a vypáčení"
+    icon: burglary
+    url: /cs/burglary/
+    images:
+      - /images/burglary/crowbar.png
+      - /images/burglary/lockpick_set.png
+      - /images/burglary/bolt_cutters.png
+    text: "Sada paklíčů, slim jim, štípací kleště, páčidlo a výbušná nálož · 9 předmětů"
   - title: "Drogy"
     icon: drugs
     url: /cs/drugs/

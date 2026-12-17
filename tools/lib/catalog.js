@@ -39,24 +39,31 @@ const CATEGORIES = [
   { slug: 'drink', featured: ['sprunk', 'coffee', 'wine_bottle'] },
   { slug: 'tobacco', featured: ['cigarette_pack', 'lighter', 'cigarette_carton'] },
   { slug: 'medical', featured: ['medikit', 'bandage', 'syringe'] },
+  { slug: 'household', featured: ['mop', 'sponge', 'fire_extinguisher'] },
+  { slug: 'outdoor', featured: ['tent', 'lantern', 'compass'] },
+  { slug: 'sport', featured: ['dumbbell', 'soccer_ball', 'skateboard'] },
   // Jobs and tools
-  { slug: 'tools', featured: ['power_drill', 'wrench', 'crowbar'] },
+  { slug: 'vehicle-parts', featured: ['engine_block', 'turbocharger', 'car_jack'] },
+  { slug: 'construction', featured: ['power_drill', 'wrench', 'hammer'] },
+  { slug: 'garden', featured: ['rake', 'watering_can', 'garden_shears'] },
   { slug: 'electronics', featured: ['tablet_yellow', 'radio', 'hacking_device'] },
   { slug: 'packaging', featured: ['empty_baggies', 'cardboard_box', 'briefcase'] },
   { slug: 'fishing', featured: ['fishingrod', 'fish', 'tackle_box'] },
   { slug: 'mining', featured: ['pickaxe', 'gold_nugget', 'iron_bar'] },
   // Crime and police
+  { slug: 'burglary', featured: ['crowbar', 'lockpick_set', 'bolt_cutters'] },
   { slug: 'drugs', featured: ['weed/weed_baggy', 'cocaine/coke_brick', 'meth/meth_baggy'], children: ['weed', 'cocaine', 'meth', 'lab-supplies'].map((slug) => ({ slug })) },
   { slug: 'valuables', featured: ['diamond', 'goldbar', 'money'] },
   { slug: 'restraints', featured: ['handcuffs', 'zipties', 'rope'] },
   { slug: 'ammo-forensics', featured: ['pistol_ammo', 'casing_9mm', 'evidence_bag_casing'] },
 ];
 
-// Old category addresses (split in 2.0.0). Each keeps a small page that sends visitors to the new category of the item
+// Old category addresses (food-drink and fishing-mining split in 2.0.0, tools in 3.1.0). Each keeps a small page that sends visitors to the new category of the item
 // in the address (#apple), or to the first new category.
 const MOVED = [
   { slug: 'food-drink', to: ['food', 'drink'] },
   { slug: 'fishing-mining', to: ['fishing', 'mining'] },
+  { slug: 'tools', to: ['vehicle-parts', 'construction', 'garden', 'outdoor', 'sport', 'household', 'burglary'] },
 ];
 
 const LANGS = require('../i18n');

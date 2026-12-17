@@ -28,12 +28,12 @@ Upload these from the repository (the file names are real):
 |---|---|---|
 | 1 (preview) | `.github/assets/cover.webp` | Cover of the project |
 | 2 | Screenshot of https://skyrise-off.github.io/disdev-item-images/ | Home page with the three groups of categories |
-| 3 | Screenshot of https://skyrise-off.github.io/disdev-item-images/tools/ | A category page with the sub-group filters |
+| 3 | Screenshot of https://skyrise-off.github.io/disdev-item-images/vehicle-parts/ | A category page with the sub-group filters |
 | 4 | Screenshot of an icon panel (click an icon on the website) | Large preview, Download PNG, item definitions for ox_inventory / QBCore / ESX |
 
 Icons that carry no brand logo and look good side by side (raw links, 256 px):
 
-- https://raw.githubusercontent.com/Skyrise-Off/disdev-item-images/main/images/tools/power_drill.png
+- https://raw.githubusercontent.com/Skyrise-Off/disdev-item-images/main/images/construction/power_drill.png
 - https://raw.githubusercontent.com/Skyrise-Off/disdev-item-images/main/images/drugs/weed/weed_baggy.png
 - https://raw.githubusercontent.com/Skyrise-Off/disdev-item-images/main/images/valuables/diamond.png
 - https://raw.githubusercontent.com/Skyrise-Off/disdev-item-images/main/images/electronics/hacking_usb.png
