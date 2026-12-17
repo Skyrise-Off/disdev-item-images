@@ -292,7 +292,8 @@ Generic items that everyone uses stay where they are (zip ties, rope, bullet cas
 - Website in 14 languages: live filter, categories, large preview, downloads and item definitions for ox_inventory, QBCore and ESX, dark and light themes.
 - Release downloads: every icon in one zip, every full-size picture in another.
 
-[Unreleased]: https://github.com/Skyrise-Off/disdev-item-images/compare/v3.0.0...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/disdev-item-images/compare/v3.1.0...HEAD
+[3.1.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v3.0.0...v3.1.0
 [3.0.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v2.8.0...v3.0.0
 [2.8.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v2.7.0...v2.8.0
 [2.7.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v2.6.0...v2.7.0
