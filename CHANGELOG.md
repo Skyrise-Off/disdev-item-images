@@ -10,7 +10,7 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ### Changed
 
-- **Icons moved to the category of what they are (file paths change: the next release is 3.0.0).** 17 icons and their full-size pictures:
+- **Icons moved to the category of what they are (file paths change, hence the major version).** 17 icons and their full-size pictures:
   - to Clothing: `balaclava`, `gloves`, `backpack` (from Packaging), `armor_vest`, `gas_mask`, `welding_mask`, `diving_gear`, `parachute`, `harness` (from Tools), `sunglasses` (from Money and valuables);
   - to Fishing and hunting: `hunting_knife` (from Tools);
   - to Ammo and forensics: `police_tape` (from Restraints);
@@ -259,7 +259,8 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 - Website in 14 languages: live filter, categories, large preview, downloads and item definitions for ox_inventory, QBCore and ESX, dark and light themes.
 - Release downloads: every icon in one zip, every full-size picture in another.
 
-[Unreleased]: https://github.com/Skyrise-Off/disdev-item-images/compare/v2.8.0...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/disdev-item-images/compare/v3.0.0...HEAD
+[3.0.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v2.8.0...v3.0.0
 [2.8.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v2.7.0...v2.8.0
 [2.7.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v2.6.0...v2.7.0
 [2.6.0]: https://github.com/Skyrise-Off/disdev-item-images/compare/v2.5.0...v2.6.0
