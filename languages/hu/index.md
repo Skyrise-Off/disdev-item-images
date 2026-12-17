@@ -26,10 +26,10 @@ cards_everyday:
     icon: clothing
     url: /hu/clothing/
     images:
-      - /images/clothing/bandana.png
-      - /images/clothing/hard_hat.png
-      - /images/clothing/safety_vest.png
-    text: "Bandana, védősisak és láthatósági mellény · 3 tárgy"
+      - /images/clothing/balaclava.png
+      - /images/clothing/armor_vest.png
+      - /images/clothing/sunglasses.png
+    text: "Ruházat és kiegészítők / Védőfelszerelés / Búvárkodás, ejtőernyő és mászás · 13 tárgy"
   - title: "Étel"
     icon: food
     url: /hu/food/
@@ -70,7 +70,7 @@ cards_jobs:
       - /images/tools/power_drill.png
       - /images/tools/wrench.png
       - /images/tools/crowbar.png
-    text: "Kéziszerszámok / Elektromos szerszámok és hegesztés / Jármű és szerelés / Betörés és biztonság / Festés és építkezés / Biztonság és szabadtér · 107 tárgy"
+    text: "Kéziszerszámok / Elektromos szerszámok és hegesztés / Jármű és szerelés / Betörés és biztonság / Festés és építkezés / Biztonság és szabadtér · 101 tárgy"
   - title: "Elektronika"
     icon: electronics
     url: /hu/electronics/
@@ -86,7 +86,7 @@ cards_jobs:
       - /images/packaging/empty_baggies.png
       - /images/packaging/cardboard_box.png
       - /images/packaging/briefcase.png
-    text: "Dobozok és ládák / Táskák és bőröndök / Csomagolóanyagok / Ruházat és felszerelés · 20 tárgy"
+    text: "Dobozok és ládák / Táskák és bőröndök / Csomagolóanyagok · 12 tárgy"
   - title: "Horgászat és vadászat"
     icon: fishing
     url: /hu/fishing/
@@ -94,7 +94,7 @@ cards_jobs:
       - /images/fishing/fishingrod.png
       - /images/fishing/fish.png
       - /images/fishing/tackle_box.png
-    text: "Horgászfelszerelés / Fogás / Vadászat · 11 tárgy"
+    text: "Horgászfelszerelés / Fogás / Vadászat · 12 tárgy"
   - title: "Bányászat és nyersanyagok"
     icon: mining
     url: /hu/mining/
@@ -102,7 +102,7 @@ cards_jobs:
       - /images/mining/pickaxe.png
       - /images/mining/gold_nugget.png
       - /images/mining/iron_bar.png
-    text: "Ércek és kövek / Fémrudak és hulladék / Fa / Bányászeszközök · 17 tárgy"
+    text: "Ércek és kövek / Fémrudak és hulladék / Fa / Alapanyagok / Bányászeszközök · 20 tárgy"
 cards_crime: 
   - title: "Drogok"
     icon: drugs
@@ -119,7 +119,7 @@ cards_crime:
       - /images/valuables/diamond.png
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
-    text: "Készpénz és kártyák / Drágakövek és arany / Ékszerek és órák · 19 tárgy"
+    text: "Készpénz és kártyák / Drágakövek és arany / Ékszerek és órák · 18 tárgy"
   - title: "Bilincsek"
     icon: restraints
     url: /hu/restraints/
@@ -127,7 +127,7 @@ cards_crime:
       - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Bilincs, gyorskötöző és kötél · 4 tárgy"
+    text: "Bilincs, gyorskötöző és kötél · 3 tárgy"
   - title: "Lőszer és bűnügyi labor"
     icon: ammo-forensics
     url: /hu/ammo-forensics/
@@ -135,7 +135,7 @@ cards_crime:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
       - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Lőszer / Hüvelyek / Bizonyítékok · 13 tárgy"
+    text: "Lőszer / Hüvelyek / Bizonyítékok · 14 tárgy"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
@@ -150,7 +150,7 @@ Ingyenes tárgyikonok FiveM-inventárokhoz.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**454** ikon az **ox_inventory**, a **qb-inventory** és bármely FiveM-inventár számára. PNG 256 × 256, átlátszó háttér, fájlnév = tárgynév. Ingyenes, CC0 1.0 (közkincs) licenc alatt, forrásmegjelölés nélkül.
+**453** ikon az **ox_inventory**, a **qb-inventory** és bármely FiveM-inventár számára. PNG 256 × 256, átlátszó háttér, fájlnév = tárgynév. Ingyenes, CC0 1.0 (közkincs) licenc alatt, forrásmegjelölés nélkül.
 
 Válassz kategóriát, vagy [nézd meg az összes tárgyat]({{ '/hu/all/' | relative_url }}). Kattints egy ikonra a nagyításhoz, letöltéshez vagy a tárgydefiníció másolásához (ox_inventory, QBCore, ESX).
 

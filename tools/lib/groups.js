@@ -13,13 +13,18 @@ const GROUPS = [
 
 // category -> [[sub-group id, [item names]], ...]
 const SUBGROUPS = {
+  clothing: [
+    ['wear', ['bandana', 'balaclava', 'gloves', 'sunglasses', 'backpack']],
+    ['protection', ['hard_hat', 'safety_vest', 'armor_vest', 'gas_mask', 'welding_mask']],
+    ['sport', ['diving_gear', 'parachute', 'harness']],
+  ],
   tools: [
     ['hand', ['nails_box', 'sledgehammer', 'utility_knife', 'hammer', 'pliers', 'screwdriver_set', 'wrench', 'saw', 'wire_cutters', 'axe', 'toolbox', 'tools_crate', 'socket_set', 'frying_pan']],
-    ['power', ['multimeter', 'soldering_iron', 'chainsaw', 'power_drill', 'angle_grinder', 'cutting_torch', 'welding_mask']],
+    ['power', ['multimeter', 'soldering_iron', 'chainsaw', 'power_drill', 'angle_grinder', 'cutting_torch']],
     ['vehicle', ['sandpaper', 'gas_bottle', 'wheel_clamp', 'tow_strap', 'body_repair_kit', 'spray_gun', 'brake_fluid', 'coolant', 'tuning_chip', 'diagnostic_scanner', 'lug_wrench', 'steering_wheel', 'exhaust_pipe', 'air_filter', 'piston', 'alternator', 'radiator', 'license_plate', 'window_tint', 'neon_kit', 'headlight_bulb', 'transmission', 'advancedrepairkit', 'suspension_kit', 'wheel_rim', 'engine_block', 'turbocharger', 'tirerepairkit', 'repairkit', 'brake_pads', 'car_battery', 'spare_tire', 'tire', 'spark_plug', 'nitrous_bottle', 'jerry_can', 'brake_disc', 'car_jack', 'engine_oil', 'jumper_cables', 'oil_filter']],
     ['breakin', ['glass_cutter', 'slim_jim', 'lockpick_set', 'crowbar', 'bolt_cutters', 'breaching_charge', 'padlock', 'chain']],
     ['site', ['light_bulb', 'batteries', 'electrical_wire', 'spray_bottle', 'sponge', 'mop', 'bucket', 'ladder', 'duct_tape', 'paint_bucket', 'paint_roller', 'spray_can', 'traffic_cone', 'hose', 'tape_measure']],
-    ['outdoor', ['canteen', 'headlamp', 'flare', 'hoe', 'garden_shears', 'seed_packet', 'rake', 'pitchfork', 'watering_can', 'armor_vest', 'gas_mask', 'fire_extinguisher', 'diving_gear', 'parachute', 'harness', 'flashlight', 'lantern', 'tent', 'compass', 'hunting_knife', 'cleaningkit', 'rope_coil']],
+    ['outdoor', ['headlamp', 'flare', 'hoe', 'garden_shears', 'seed_packet', 'rake', 'pitchfork', 'watering_can', 'fire_extinguisher', 'flashlight', 'lantern', 'tent', 'sleeping_bag', 'umbrella', 'compass', 'cleaningkit', 'rope_coil']],
   ],
   electronics: [
     ['phones', ['phone', 'ifruit_phone', 'laptop', 'tablet_black', 'tablet_blue', 'tablet_green', 'tablet_pink', 'tablet_rugged', 'tablet_silver', 'tablet_yellow']],
@@ -30,7 +35,7 @@ const SUBGROUPS = {
   valuables: [
     ['cash', ['money', 'markedbills', 'cash_bag', 'fleeca_card', 'maze_bank_card', 'casino_chips']],
     ['gems', ['diamond', 'emerald', 'ruby', 'sapphire', 'goldbar']],
-    ['jewelry', ['diamond_ring', 'gold_chain', 'pearl_necklace', 'crowex_watch', 'watch_silver', 'watch_box', 'watch_crate', 'sunglasses']],
+    ['jewelry', ['diamond_ring', 'gold_chain', 'pearl_necklace', 'crowex_watch', 'watch_silver', 'watch_box', 'watch_crate']],
   ],
   food: [
     ['meals', ['wigwam_burger', 'cluckinbell_fries', 'up_n_atom_fries', 'burger', 'burgershot_burger', 'burgershot_fries', 'cluckinbell_bucket', 'hot_dog', 'pizza_this_pizza', 'taco_bomb_taco', 'up_n_atom_burger', 'sandwich', 'toasted_sandwich']],
@@ -56,24 +61,24 @@ const SUBGROUPS = {
   fishing: [
     ['gear', ['fishingrod', 'fishing_bait', 'fishing_lure', 'fishing_net', 'tackle_box']],
     ['catch', ['fish', 'crab', 'lobster']],
-    ['hunting', ['animal_pelt', 'deer_antlers', 'feathers']],
+    ['hunting', ['hunting_knife', 'animal_pelt', 'deer_antlers', 'feathers']],
   ],
   mining: [
     ['ores', ['coal', 'copper_ore', 'iron_ore', 'diamond_raw', 'gold_nugget', 'stone']],
     ['bars', ['aluminum_bar', 'copper_bar', 'iron_bar', 'silver_bar', 'steel_bar', 'scrap_metal']],
     ['wood', ['wood_log', 'wood_plank']],
+    ['materials', ['cloth', 'rubber', 'glass_pane']],
     ['tools', ['pickaxe', 'shovel', 'gold_pan']],
   ],
   packaging: [
     ['boxes', ['cardboard_box', 'action_figure_box', 'car_parts_box', 'clothes_box', 'electronics_box', 'toy_box_empty']],
-    ['bags', ['backpack', 'briefcase', 'paper_bag', 'empty_baggies']],
-    ['wrap', ['stretch_wrap_tape', 'tarp', 'plastic_sheet', 'cloth', 'rubber', 'glass_pane']],
-    ['clothes', ['balaclava', 'gloves', 'sleeping_bag', 'umbrella']],
+    ['bags', ['briefcase', 'paper_bag', 'empty_baggies']],
+    ['wrap', ['stretch_wrap_tape', 'tarp', 'plastic_sheet']],
   ],
   'ammo-forensics': [
     ['ammo', ['pistol_ammo', 'smg_ammo', 'shotgun_shell_12ga']],
     ['casings', ['bullet_casing', 'casing_9mm', 'casing_45acp', 'casing_50ae', 'casing_556', 'casing_762x39', 'casing_762x51', 'casing_50bmg']],
-    ['evidence', ['evidence_bag_casing', 'evidence_bag_empty']],
+    ['evidence', ['evidence_bag_casing', 'evidence_bag_empty', 'police_tape']],
   ],
 };
 

@@ -11,7 +11,7 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 
 ## To make, in order
 
-Resume at row 58 (`camping_stove`). ChatGPT image quota was exhausted on 15/12 (back after about 17:05).
+Resume at row 57 (`canteen`, to make again without a background: the first one was removed on 17/12 because it kept a white background), then row 58 (`camping_stove`). ChatGPT image quota was exhausted on 15/12 (back after about 17:05).
 
 Brand rows: the wiki page is only used to check the logo and the pack. Generic rows: no logo, no text, no real brand.
 
@@ -19,9 +19,10 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
+| 57 | `canteen` | `tools` · Safety and outdoor | olive green military canteen in a canvas pouch with a screw cap, fully transparent background (remake) |  |  |
 | 58 | `camping_stove` | `tools` · Safety and outdoor | small portable camping stove with a blue gas cartridge |  |  |
-| 59 | `safety_goggles` | `tools` · Safety and outdoor | clear safety goggles with a grey strap |  |  |
-| 60 | `earmuffs` | `tools` · Safety and outdoor | yellow ear defenders with a black headband |  |  |
+| 59 | `safety_goggles` | `clothing` · Protective gear | clear safety goggles with a grey strap |  |  |
+| 60 | `earmuffs` | `clothing` · Protective gear | yellow ear defenders with a black headband |  |  |
 | 61 | `firework_rocket` | `tools` · Safety and outdoor | red and gold firework rocket on a wooden stick |  |  |
 | 62 | `dumbbell` | `tools` · Safety and outdoor | black iron dumbbell with chrome handle |  |  |
 | 63 | `skateboard` | `tools` · Safety and outdoor | plain wooden skateboard, black grip tape, white wheels |  |  |
@@ -313,10 +314,10 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 | 294 | `glass_jar` | `packaging` · Boxes and crates | empty glass jar with a metal lid |  |  |
 | 295 | `burlap_sack` | `packaging` · Bags and cases | empty burlap sack tied with string |  |  |
 | 296 | `packing_tape` | `packaging` · Wrapping materials | roll of clear packing tape on a red dispenser |  |  |
-| 297 | `fabric_roll` | `packaging` · Wrapping materials | roll of blue cotton fabric |  |  |
-| 298 | `wool` | `packaging` · Wrapping materials | ball of white wool yarn |  |  |
-| 299 | `leather` | `packaging` · Wrapping materials | folded sheet of brown tanned leather |  |  |
-| 300 | `cotton` | `packaging` · Wrapping materials | cotton boll on a dry stem |  |  |
+| 297 | `fabric_roll` | `mining` · Crafting materials | roll of blue cotton fabric |  |  |
+| 298 | `wool` | `mining` · Crafting materials | ball of white wool yarn |  |  |
+| 299 | `leather` | `mining` · Crafting materials | folded sheet of brown tanned leather |  |  |
+| 300 | `cotton` | `mining` · Crafting materials | cotton boll on a dry stem |  |  |
 | 301 | `sewing_kit` | `packaging` · Wrapping materials | small open tin with spools of thread, needles and scissors |  |  |
 | 302 | `toilet_paper` | `packaging` · Other | roll of white toilet paper |  |  |
 | 303 | `toothbrush` | `packaging` · Other | blue toothbrush |  |  |
@@ -329,24 +330,24 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
-| 308 | `cap` | `clothing` · Clothing | black baseball cap, no logo |  |  |
-| 309 | `beanie` | `clothing` · Clothing | grey knitted beanie |  |  |
-| 310 | `cowboy_hat` | `clothing` · Clothing | brown leather cowboy hat |  |  |
-| 311 | `motorcycle_helmet` | `clothing` · Clothing | black full-face motorcycle helmet with a dark visor |  |  |
-| 312 | `glasses` | `clothing` · Clothing | black rectangular prescription glasses |  |  |
-| 313 | `tshirt` | `clothing` · Clothing | folded plain white t-shirt |  |  |
-| 314 | `hoodie` | `clothing` · Clothing | grey hoodie, no logo |  |  |
-| 315 | `jeans` | `clothing` · Clothing | folded blue jeans |  |  |
-| 316 | `jacket` | `clothing` · Clothing | black leather jacket |  |  |
-| 317 | `sneakers` | `clothing` · Clothing | pair of white sneakers, no logo |  |  |
-| 318 | `boots` | `clothing` · Clothing | pair of brown work boots |  |  |
-| 319 | `tie` | `clothing` · Clothing | dark blue silk necktie |  |  |
-| 320 | `lab_coat` | `clothing` · Clothing | white lab coat on a hanger |  |  |
-| 321 | `scrubs` | `clothing` · Clothing | folded teal medical scrubs |  |  |
-| 322 | `chef_hat` | `clothing` · Clothing | white chef toque |  |  |
-| 323 | `apron` | `clothing` · Clothing | black kitchen apron |  |  |
-| 324 | `coveralls` | `clothing` · Clothing | folded navy mechanic coveralls |  |  |
-| 325 | `life_jacket` | `clothing` · Clothing | orange life jacket with buckles |  |  |
+| 308 | `cap` | `clothing` · Clothes and accessories | black baseball cap, no logo |  |  |
+| 309 | `beanie` | `clothing` · Clothes and accessories | grey knitted beanie |  |  |
+| 310 | `cowboy_hat` | `clothing` · Clothes and accessories | brown leather cowboy hat |  |  |
+| 311 | `motorcycle_helmet` | `clothing` · Protective gear | black full-face motorcycle helmet with a dark visor |  |  |
+| 312 | `glasses` | `clothing` · Clothes and accessories | black rectangular prescription glasses |  |  |
+| 313 | `tshirt` | `clothing` · Clothes and accessories | folded plain white t-shirt |  |  |
+| 314 | `hoodie` | `clothing` · Clothes and accessories | grey hoodie, no logo |  |  |
+| 315 | `jeans` | `clothing` · Clothes and accessories | folded blue jeans |  |  |
+| 316 | `jacket` | `clothing` · Clothes and accessories | black leather jacket |  |  |
+| 317 | `sneakers` | `clothing` · Clothes and accessories | pair of white sneakers, no logo |  |  |
+| 318 | `boots` | `clothing` · Clothes and accessories | pair of brown work boots |  |  |
+| 319 | `tie` | `clothing` · Clothes and accessories | dark blue silk necktie |  |  |
+| 320 | `lab_coat` | `clothing` · Clothes and accessories | white lab coat on a hanger |  |  |
+| 321 | `scrubs` | `clothing` · Clothes and accessories | folded teal medical scrubs |  |  |
+| 322 | `chef_hat` | `clothing` · Clothes and accessories | white chef toque |  |  |
+| 323 | `apron` | `clothing` · Clothes and accessories | black kitchen apron |  |  |
+| 324 | `coveralls` | `clothing` · Clothes and accessories | folded navy mechanic coveralls |  |  |
+| 325 | `life_jacket` | `clothing` · Protective gear | orange life jacket with buckles |  |  |
 
 ### Everyday objects: Tobacco (9)
 
@@ -552,16 +553,16 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
-| 476 | `vespucci_movie_mask` | `clothing` · Clothing | latex movie mask | Vespucci Movie Masks | [wiki](https://gta.fandom.com/wiki/Vespucci_Movie_Masks) |
-| 477 | `binco_tshirt` | `clothing` · Clothing | folded t-shirt | Binco | [wiki](https://gta.fandom.com/wiki/Binco_(HD_Universe)) |
-| 478 | `suburban_hoodie` | `clothing` · Clothing | hoodie | Sub Urban | [wiki](https://gta.fandom.com/wiki/Sub_Urban_(HD_Universe)) |
-| 479 | `ponsonbys_tie` | `clothing` · Clothing | silk necktie in a gift box | Ponsonbys | [wiki](https://gta.fandom.com/wiki/Ponsonbys) |
-| 480 | `lobon_tracksuit` | `clothing` · Clothing | tracksuit jacket | Lobon Sportswear | [wiki](https://gta.fandom.com/wiki/Lobon_Sportswear) |
-| 481 | `broker_cap` | `clothing` · Clothing | baseball cap | Broker | [wiki](https://gta.fandom.com/wiki/Broker_(brand)) |
-| 482 | `santo_capra_jacket` | `clothing` · Clothing | designer jacket | Santo Capra | [wiki](https://gta.fandom.com/wiki/Santo_Capra) |
-| 483 | `yeti_jacket` | `clothing` · Clothing | puffer jacket | Yeti | [wiki](https://gta.fandom.com/wiki/Yeti) |
-| 484 | `hinterland_boots` | `clothing` · Clothing | outdoor boots | Hinterland | [wiki](https://gta.fandom.com/wiki/Hinterland) |
-| 485 | `rearwall_backpack` | `clothing` · Clothing | hiking backpack | Rearwall | [wiki](https://gta.fandom.com/wiki/Rearwall) |
+| 476 | `vespucci_movie_mask` | `clothing` · Clothes and accessories | latex movie mask | Vespucci Movie Masks | [wiki](https://gta.fandom.com/wiki/Vespucci_Movie_Masks) |
+| 477 | `binco_tshirt` | `clothing` · Clothes and accessories | folded t-shirt | Binco | [wiki](https://gta.fandom.com/wiki/Binco_(HD_Universe)) |
+| 478 | `suburban_hoodie` | `clothing` · Clothes and accessories | hoodie | Sub Urban | [wiki](https://gta.fandom.com/wiki/Sub_Urban_(HD_Universe)) |
+| 479 | `ponsonbys_tie` | `clothing` · Clothes and accessories | silk necktie in a gift box | Ponsonbys | [wiki](https://gta.fandom.com/wiki/Ponsonbys) |
+| 480 | `lobon_tracksuit` | `clothing` · Clothes and accessories | tracksuit jacket | Lobon Sportswear | [wiki](https://gta.fandom.com/wiki/Lobon_Sportswear) |
+| 481 | `broker_cap` | `clothing` · Clothes and accessories | baseball cap | Broker | [wiki](https://gta.fandom.com/wiki/Broker_(brand)) |
+| 482 | `santo_capra_jacket` | `clothing` · Clothes and accessories | designer jacket | Santo Capra | [wiki](https://gta.fandom.com/wiki/Santo_Capra) |
+| 483 | `yeti_jacket` | `clothing` · Clothes and accessories | puffer jacket | Yeti | [wiki](https://gta.fandom.com/wiki/Yeti) |
+| 484 | `hinterland_boots` | `clothing` · Clothes and accessories | outdoor boots | Hinterland | [wiki](https://gta.fandom.com/wiki/Hinterland) |
+| 485 | `rearwall_backpack` | `clothing` · Clothes and accessories | hiking backpack | Rearwall | [wiki](https://gta.fandom.com/wiki/Rearwall) |
 
 ### GTA V brands: Documents (8)
 

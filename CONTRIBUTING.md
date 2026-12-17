@@ -8,13 +8,15 @@ Thanks for helping. Small and focused changes are the easiest to accept.
 
 ## Proposing an icon
 
-1. **Format:** PNG, 256 x 256 px, transparent background, the object centred with a little margin. No text, no watermark, no real brand. Logos of fictional GTA V brands only on vehicle keys and on brand items, which go in the category of what the object is (a Burger Shot burger in `images/food/`, Redwood cigarettes in `images/tobacco/`).
+1. **Format:** PNG, 256 x 256 px, fully transparent background (no white or grey backdrop left around the object, even faint), the object centred with a little margin. No text, no watermark, no real brand. Logos of fictional GTA V brands only on vehicle keys and on brand items, which go in the category of what the object is (a Burger Shot burger in `images/food/`, Redwood cigarettes in `images/tobacco/`).
 2. **Full size (optional):** the original picture, same file name, in the `sources/` folder next to the icon.
 3. **Name:** the file name is the item name, in `snake_case`, in English, without a script or studio prefix.
    - Name what the item is: `weed_baggy`, `power_drill`, `casing_9mm`.
    - Variants end with what changes: `tablet_yellow`, `watch_silver`.
    - Keys: `car_key_<brand>`, `motorcycle_key_<brand>`, `boat_key_<brand>`, `aircraft_key_<brand>`; keys without a logo get a descriptive name (`car_key_flip_chrome`).
 4. **Category:** put it in the folder of what the item represents, never of the script that uses it:
+
+   Worn items always go in `images/clothing/`, whatever job uses them (a gas mask, a welding mask, body armour). Three exceptions keep their own category: jewelry and watches (`valuables/`, they are loot), worn electronics (`electronics/`: headphones, night vision goggles) and medical items (`medical/`: surgical mask, neck brace, medical gloves). A bag that is carried and not worn (briefcase, duffel bag) goes in `packaging/`.
 
    | Folder | What goes there |
    |---|---|
@@ -28,16 +30,17 @@ Thanks for helping. Small and focused changes are the easiest to accept.
    | `images/drink/` | Drinks, brand ones included (eCola, Sprunk, Pißwasser…) |
    | `images/medical/` | Bandages, medkits, medicine |
    | `images/documents/` | ID cards, licenses, wallets |
+| `images/clothing/` | Everything worn on the body: clothes, hats and helmets, masks, gloves, glasses, vests and body armour, backpacks, diving gear, parachute, harness |
    | `images/fishing/` | Fishing and hunting gear and what they bring in |
-   | `images/mining/` | Mining gear, ores, metal bars and raw materials (wood, stone, scrap) |
+   | `images/mining/` | Mining gear, ores, metal bars and raw materials (wood, stone, scrap, cloth, rubber, glass) |
    | `images/restraints/` | Handcuffs, zip ties, rope |
    | `images/tobacco/` | Cigarettes (brand packs included), lighters |
-   | `images/ammo-forensics/` | Casings, evidence |
+   | `images/ammo-forensics/` | Ammo, casings, evidence, crime scene tape |
 
 5. **Rights:** only send images you made or have the right to share. By contributing, you agree to release your images under [CC0 1.0](LICENSE) (public domain), like the rest of the project. Never real-world brands; fictional GTA V brand logos stay the property of Rockstar Games (see the trademark notice in the README).
 6. **Previews (maintainers):** `node tools/previews.js` makes the large lightbox previews from the full-size pictures (needs `playwright-core` and Chrome). Without a preview the website shows the 256 px icon.
 7. **Backlog (maintainers):** `docs/BACKLOG.md` lists the icons still to make; `node tools/check-backlog.mjs` checks it against `images/` (names already made, synonyms, duplicates).
-8. **Build:** run `node tools/build.js` (Node 18 or later). It rebuilds the website pages and the README, then checks every link. It must end with `0 problem(s)`.
+8. **Build:** run `node tools/build.js` (Node 18 or later). It rebuilds the website pages and the README, then checks every link, every translation and the background of every image (`tools/check-transparency.js`: transparent corners and border, no light backdrop left around the object). It must end with `0 problem(s)`. An image with a background is removed, not retouched, and goes back to `docs/BACKLOG.md` to be made again.
 
 New icons are published in the next minor release (1.1.0, 1.2.0…), listed in the [changelog](CHANGELOG.md).
 

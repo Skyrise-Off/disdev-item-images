@@ -6,6 +6,28 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+### Changed
+
+- **Icons moved to the category of what they are (file paths change: the next release is 3.0.0).** 17 icons and their full-size pictures:
+  - to Clothing: `balaclava`, `gloves`, `backpack` (from Packaging), `armor_vest`, `gas_mask`, `welding_mask`, `diving_gear`, `parachute`, `harness` (from Tools), `sunglasses` (from Money and valuables);
+  - to Fishing and hunting: `hunting_knife` (from Tools);
+  - to Ammo and forensics: `police_tape` (from Restraints);
+  - to Tools: `sleeping_bag`, `umbrella` (from Packaging);
+  - to Mining and raw materials: `cloth`, `rubber`, `glass_pane` (from Packaging).
+
+  File names and download links (`releases/latest/download/<item>.png`) do not change; links to `images/<category>/<item>.png` in the repository do.
+- Clothing is split in sub-groups (Clothes and accessories, Protective gear, Diving, parachute and climbing); Mining gets a "Crafting materials" sub-group; the "Clothes and gear" sub-group of Packaging is gone.
+- `CONTRIBUTING.md`: the Clothing folder is in the category table, with the rule for worn items (always Clothing, except jewelry and watches, worn electronics and medical items).
+- `docs/BACKLOG.md`: rows of worn items and raw materials follow the same rule (`safety_goggles`, `earmuffs` to Clothing; `fabric_roll`, `wool`, `leather`, `cotton` to Mining), and the Clothing rows use the new sub-groups.
+
+### Added
+
+- `tools/check-transparency.js`, run by `node tools/build.js`: every icon and full-size picture must have transparent corners and border and no light backdrop left around the object. It reads PNG files without any dependency (`tools/lib/png.js`).
+
+### Removed
+
+- `canteen` (Tools) and its full-size picture: it kept a white background. It is back in `docs/BACKLOG.md` (row 57) to be made again with a transparent background.
+
 ## [2.8.0] - 2026-12-15
 
 ### Added

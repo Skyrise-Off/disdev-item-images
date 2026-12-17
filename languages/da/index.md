@@ -26,10 +26,10 @@ cards_everyday:
     icon: clothing
     url: /da/clothing/
     images:
-      - /images/clothing/bandana.png
-      - /images/clothing/hard_hat.png
-      - /images/clothing/safety_vest.png
-    text: "Bandana, sikkerhedshjelm og sikkerhedsvest · 3 genstande"
+      - /images/clothing/balaclava.png
+      - /images/clothing/armor_vest.png
+      - /images/clothing/sunglasses.png
+    text: "Tøj og tilbehør / Beskyttelsesudstyr / Dykning, faldskærm og klatring · 13 genstande"
   - title: "Mad"
     icon: food
     url: /da/food/
@@ -70,7 +70,7 @@ cards_jobs:
       - /images/tools/power_drill.png
       - /images/tools/wrench.png
       - /images/tools/crowbar.png
-    text: "Håndværktøj / Elværktøj og svejsning / Køretøj og mekanik / Indbrud og sikkerhed / Maling og byggeplads / Sikkerhed og friluftsliv · 107 genstande"
+    text: "Håndværktøj / Elværktøj og svejsning / Køretøj og mekanik / Indbrud og sikkerhed / Maling og byggeplads / Sikkerhed og friluftsliv · 101 genstande"
   - title: "Elektronik"
     icon: electronics
     url: /da/electronics/
@@ -86,7 +86,7 @@ cards_jobs:
       - /images/packaging/empty_baggies.png
       - /images/packaging/cardboard_box.png
       - /images/packaging/briefcase.png
-    text: "Æsker og kasser / Tasker og kufferter / Emballagemateriale / Tøj og udstyr · 20 genstande"
+    text: "Æsker og kasser / Tasker og kufferter / Emballagemateriale · 12 genstande"
   - title: "Fiskeri og jagt"
     icon: fishing
     url: /da/fishing/
@@ -94,7 +94,7 @@ cards_jobs:
       - /images/fishing/fishingrod.png
       - /images/fishing/fish.png
       - /images/fishing/tackle_box.png
-    text: "Fiskeudstyr / Fangst / Jagt · 11 genstande"
+    text: "Fiskeudstyr / Fangst / Jagt · 12 genstande"
   - title: "Minedrift og råstoffer"
     icon: mining
     url: /da/mining/
@@ -102,7 +102,7 @@ cards_jobs:
       - /images/mining/pickaxe.png
       - /images/mining/gold_nugget.png
       - /images/mining/iron_bar.png
-    text: "Malm og sten / Metalbarrer og skrot / Træ / Minedrift og værktøj · 17 genstande"
+    text: "Malm og sten / Metalbarrer og skrot / Træ / Fremstillingsmaterialer / Minedrift og værktøj · 20 genstande"
 cards_crime: 
   - title: "Stoffer"
     icon: drugs
@@ -119,7 +119,7 @@ cards_crime:
       - /images/valuables/diamond.png
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
-    text: "Kontanter og kort / Ædelsten og guld / Smykker og ure · 19 genstande"
+    text: "Kontanter og kort / Ædelsten og guld / Smykker og ure · 18 genstande"
   - title: "Fastholdelse"
     icon: restraints
     url: /da/restraints/
@@ -127,7 +127,7 @@ cards_crime:
       - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Håndjern, strips og reb · 4 genstande"
+    text: "Håndjern, strips og reb · 3 genstande"
   - title: "Ammunition og kriminalteknik"
     icon: ammo-forensics
     url: /da/ammo-forensics/
@@ -135,7 +135,7 @@ cards_crime:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
       - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Ammunition / Hylstre / Beviser · 13 genstande"
+    text: "Ammunition / Hylstre / Beviser · 14 genstande"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
@@ -150,7 +150,7 @@ Gratis genstandsikoner til FiveM-inventarer.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**454** ikoner til **ox_inventory**, **qb-inventory** og alle FiveM-inventarer. PNG 256 × 256, gennemsigtig baggrund, filnavn = genstandens navn. Gratis under CC0 1.0 (public domain), ingen kreditering påkrævet.
+**453** ikoner til **ox_inventory**, **qb-inventory** og alle FiveM-inventarer. PNG 256 × 256, gennemsigtig baggrund, filnavn = genstandens navn. Gratis under CC0 1.0 (public domain), ingen kreditering påkrævet.
 
 Vælg en kategori eller [se alle genstande]({{ '/da/all/' | relative_url }}). Klik på et ikon for at se det stort, hente det eller kopiere genstandens definition til ox_inventory, QBCore eller ESX.
 

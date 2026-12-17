@@ -26,10 +26,10 @@ cards_everyday:
     icon: clothing
     url: /pt-br/clothing/
     images:
-      - /images/clothing/bandana.png
-      - /images/clothing/hard_hat.png
-      - /images/clothing/safety_vest.png
-    text: "Bandana, capacete de obra e colete de segurança · 3 itens"
+      - /images/clothing/balaclava.png
+      - /images/clothing/armor_vest.png
+      - /images/clothing/sunglasses.png
+    text: "Roupas e acessórios / Equipamento de proteção / Mergulho, paraquedas e escalada · 13 itens"
   - title: "Comida"
     icon: food
     url: /pt-br/food/
@@ -70,7 +70,7 @@ cards_jobs:
       - /images/tools/power_drill.png
       - /images/tools/wrench.png
       - /images/tools/crowbar.png
-    text: "Ferramentas manuais / Ferramentas elétricas e solda / Veículo e mecânica / Arrombamento e segurança / Tinta e obra / Segurança e ar livre · 107 itens"
+    text: "Ferramentas manuais / Ferramentas elétricas e solda / Veículo e mecânica / Arrombamento e segurança / Tinta e obra / Segurança e ar livre · 101 itens"
   - title: "Eletrônicos"
     icon: electronics
     url: /pt-br/electronics/
@@ -86,7 +86,7 @@ cards_jobs:
       - /images/packaging/empty_baggies.png
       - /images/packaging/cardboard_box.png
       - /images/packaging/briefcase.png
-    text: "Caixas e engradados / Bolsas e maletas / Materiais de embalagem / Roupas e equipamento · 20 itens"
+    text: "Caixas e engradados / Bolsas e maletas / Materiais de embalagem · 12 itens"
   - title: "Pesca e caça"
     icon: fishing
     url: /pt-br/fishing/
@@ -94,7 +94,7 @@ cards_jobs:
       - /images/fishing/fishingrod.png
       - /images/fishing/fish.png
       - /images/fishing/tackle_box.png
-    text: "Equipamento de pesca / Capturas / Caça · 11 itens"
+    text: "Equipamento de pesca / Capturas / Caça · 12 itens"
   - title: "Mineração e materiais"
     icon: mining
     url: /pt-br/mining/
@@ -102,7 +102,7 @@ cards_jobs:
       - /images/mining/pickaxe.png
       - /images/mining/gold_nugget.png
       - /images/mining/iron_bar.png
-    text: "Minérios e pedras / Barras de metal e sucata / Madeira / Ferramentas de mineração · 17 itens"
+    text: "Minérios e pedras / Barras de metal e sucata / Madeira / Materiais de fabricação / Ferramentas de mineração · 20 itens"
 cards_crime: 
   - title: "Drogas"
     icon: drugs
@@ -119,7 +119,7 @@ cards_crime:
       - /images/valuables/diamond.png
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
-    text: "Dinheiro e cartões / Gemas e ouro / Joias e relógios · 19 itens"
+    text: "Dinheiro e cartões / Gemas e ouro / Joias e relógios · 18 itens"
   - title: "Contenção"
     icon: restraints
     url: /pt-br/restraints/
@@ -127,7 +127,7 @@ cards_crime:
       - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Algemas, abraçadeiras e corda · 4 itens"
+    text: "Algemas, abraçadeiras e corda · 3 itens"
   - title: "Munição e perícia"
     icon: ammo-forensics
     url: /pt-br/ammo-forensics/
@@ -135,7 +135,7 @@ cards_crime:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
       - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Munição / Estojos / Provas · 13 itens"
+    text: "Munição / Estojos / Provas · 14 itens"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
@@ -150,7 +150,7 @@ cards_crime:
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**454** ícones para **ox_inventory**, **qb-inventory** e qualquer inventário de FiveM. PNG 256 × 256, fundo transparente, nome do arquivo = nome do item. Grátis sob CC0 1.0 (domínio público), sem crédito obrigatório.
+**453** ícones para **ox_inventory**, **qb-inventory** e qualquer inventário de FiveM. PNG 256 × 256, fundo transparente, nome do arquivo = nome do item. Grátis sob CC0 1.0 (domínio público), sem crédito obrigatório.
 
 Escolha uma categoria ou [veja todos os itens]({{ '/pt-br/all/' | relative_url }}). Clique em um ícone para vê-lo grande, baixá-lo ou copiar a definição do item para ox_inventory, QBCore ou ESX.
 

@@ -26,10 +26,10 @@ cards_everyday:
     icon: clothing
     url: /tr/clothing/
     images:
-      - /images/clothing/bandana.png
-      - /images/clothing/hard_hat.png
-      - /images/clothing/safety_vest.png
-    text: "Bandana, koruyucu baret ve güvenlik yeleği · 3 eşya"
+      - /images/clothing/balaclava.png
+      - /images/clothing/armor_vest.png
+      - /images/clothing/sunglasses.png
+    text: "Giysi ve aksesuarlar / Koruyucu ekipman / Dalış, paraşüt ve tırmanış · 13 eşya"
   - title: "Yiyecek"
     icon: food
     url: /tr/food/
@@ -70,7 +70,7 @@ cards_jobs:
       - /images/tools/power_drill.png
       - /images/tools/wrench.png
       - /images/tools/crowbar.png
-    text: "El aletleri / Elektrikli aletler ve kaynak / Araç ve mekanik / Hırsızlık ve güvenlik / Boya ve şantiye / Güvenlik ve açık hava · 107 eşya"
+    text: "El aletleri / Elektrikli aletler ve kaynak / Araç ve mekanik / Hırsızlık ve güvenlik / Boya ve şantiye / Güvenlik ve açık hava · 101 eşya"
   - title: "Elektronik"
     icon: electronics
     url: /tr/electronics/
@@ -86,7 +86,7 @@ cards_jobs:
       - /images/packaging/empty_baggies.png
       - /images/packaging/cardboard_box.png
       - /images/packaging/briefcase.png
-    text: "Kutular ve sandıklar / Çantalar ve valizler / Ambalaj malzemeleri / Giysi ve ekipman · 20 eşya"
+    text: "Kutular ve sandıklar / Çantalar ve valizler / Ambalaj malzemeleri · 12 eşya"
   - title: "Balıkçılık ve avcılık"
     icon: fishing
     url: /tr/fishing/
@@ -94,7 +94,7 @@ cards_jobs:
       - /images/fishing/fishingrod.png
       - /images/fishing/fish.png
       - /images/fishing/tackle_box.png
-    text: "Balıkçılık ekipmanı / Av / Avcılık · 11 eşya"
+    text: "Balıkçılık ekipmanı / Av / Avcılık · 12 eşya"
   - title: "Madencilik ve hammadde"
     icon: mining
     url: /tr/mining/
@@ -102,7 +102,7 @@ cards_jobs:
       - /images/mining/pickaxe.png
       - /images/mining/gold_nugget.png
       - /images/mining/iron_bar.png
-    text: "Cevherler ve taşlar / Metal çubuklar ve hurda / Odun / Madencilik aletleri · 17 eşya"
+    text: "Cevherler ve taşlar / Metal çubuklar ve hurda / Odun / Üretim malzemeleri / Madencilik aletleri · 20 eşya"
 cards_crime: 
   - title: "Uyuşturucular"
     icon: drugs
@@ -119,7 +119,7 @@ cards_crime:
       - /images/valuables/diamond.png
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
-    text: "Nakit ve kartlar / Değerli taşlar ve altın / Takı ve saatler · 19 eşya"
+    text: "Nakit ve kartlar / Değerli taşlar ve altın / Takı ve saatler · 18 eşya"
   - title: "Kelepçeleme"
     icon: restraints
     url: /tr/restraints/
@@ -127,7 +127,7 @@ cards_crime:
       - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Kelepçe, plastik kelepçe ve ip · 4 eşya"
+    text: "Kelepçe, plastik kelepçe ve ip · 3 eşya"
   - title: "Mühimmat ve adli"
     icon: ammo-forensics
     url: /tr/ammo-forensics/
@@ -135,7 +135,7 @@ cards_crime:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
       - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Mühimmat / Kovanlar / Deliller · 13 eşya"
+    text: "Mühimmat / Kovanlar / Deliller · 14 eşya"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
@@ -150,7 +150,7 @@ FiveM envanterleri için ücretsiz eşya ikonları.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**ox_inventory**, **qb-inventory** ve tüm FiveM envanterleri için **454** ikon. PNG 256 × 256, şeffaf arka plan, dosya adı = eşya adı. CC0 1.0 (kamu malı) ile ücretsiz, atıf gerekmez.
+**ox_inventory**, **qb-inventory** ve tüm FiveM envanterleri için **453** ikon. PNG 256 × 256, şeffaf arka plan, dosya adı = eşya adı. CC0 1.0 (kamu malı) ile ücretsiz, atıf gerekmez.
 
 Bir kategori seçin veya [tüm eşyalara göz atın]({{ '/tr/all/' | relative_url }}). Büyük görmek, indirmek ya da ox_inventory, QBCore veya ESX için eşya tanımını kopyalamak için bir ikona tıklayın.
 
