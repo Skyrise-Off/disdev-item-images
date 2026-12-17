@@ -21,7 +21,7 @@ cards_everyday:
       - /images/documents/id_card.png
       - /images/documents/passport.png
       - /images/documents/driver_license.png
-    text: "Identidade e licenças / Papéis e notas · 13 itens"
+    text: "Identidade e licenças / Papéis e notas · 12 itens"
   - title: "Roupas"
     icon: clothing
     url: /pt-br/clothing/
@@ -94,7 +94,7 @@ cards_jobs:
       - /images/vehicle-parts/engine_block.png
       - /images/vehicle-parts/turbocharger.png
       - /images/vehicle-parts/car_jack.png
-    text: "Motor e fluidos / Rodas e freios / Carroceria e luzes / Reparo e assistência · 39 itens"
+    text: "Motor e fluidos / Rodas e freios / Carroceria e luzes / Reparo e assistência · 38 itens"
   - title: "Construção e bricolagem"
     icon: construction
     url: /pt-br/construction/
@@ -168,22 +168,29 @@ cards_crime:
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
     text: "Dinheiro e cartões / Gemas e ouro / Joias e relógios · 18 itens"
+  - title: "Polícia"
+    icon: police
+    url: /pt-br/police/
+    images:
+      - /images/police/handcuffs.png
+      - /images/police/police_badge.png
+      - /images/police/wheel_clamp.png
+    text: "Algemas, distintivo policial, fita de isolamento, sacos de provas e trava de roda · 6 itens"
   - title: "Contenção"
     icon: restraints
     url: /pt-br/restraints/
     images:
-      - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Algemas, abraçadeiras e corda · 3 itens"
+    text: "Algemas, abraçadeiras e corda · 2 itens"
   - title: "Munição e perícia"
     icon: ammo-forensics
     url: /pt-br/ammo-forensics/
     images:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
-      - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Munição / Estojos / Provas · 14 itens"
+      - /images/ammo-forensics/shotgun_shell_12ga.png
+    text: "Munição / Estojos · 11 itens"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

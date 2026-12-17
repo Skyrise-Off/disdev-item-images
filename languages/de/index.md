@@ -21,7 +21,7 @@ cards_everyday:
       - /images/documents/id_card.png
       - /images/documents/passport.png
       - /images/documents/driver_license.png
-    text: "Ausweise und Lizenzen / Papier und Notizen · 13 Items"
+    text: "Ausweise und Lizenzen / Papier und Notizen · 12 Items"
   - title: "Kleidung"
     icon: clothing
     url: /de/clothing/
@@ -94,7 +94,7 @@ cards_jobs:
       - /images/vehicle-parts/engine_block.png
       - /images/vehicle-parts/turbocharger.png
       - /images/vehicle-parts/car_jack.png
-    text: "Motor und Flüssigkeiten / Räder und Bremsen / Karosserie und Licht / Reparatur und Pannenhilfe · 39 Items"
+    text: "Motor und Flüssigkeiten / Räder und Bremsen / Karosserie und Licht / Reparatur und Pannenhilfe · 38 Items"
   - title: "Bau und Heimwerken"
     icon: construction
     url: /de/construction/
@@ -168,22 +168,29 @@ cards_crime:
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
     text: "Bargeld und Karten / Edelsteine und Gold / Schmuck und Uhren · 18 Items"
+  - title: "Polizei"
+    icon: police
+    url: /de/police/
+    images:
+      - /images/police/handcuffs.png
+      - /images/police/police_badge.png
+      - /images/police/wheel_clamp.png
+    text: "Handschellen, Polizeimarke, Absperrband, Beweisbeutel und Parkkralle · 6 Items"
   - title: "Fesseln"
     icon: restraints
     url: /de/restraints/
     images:
-      - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Handschellen, Kabelbinder und Seil · 3 Items"
+    text: "Handschellen, Kabelbinder und Seil · 2 Items"
   - title: "Munition und Spurensicherung"
     icon: ammo-forensics
     url: /de/ammo-forensics/
     images:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
-      - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Munition / Hülsen / Beweismittel · 14 Items"
+      - /images/ammo-forensics/shotgun_shell_12ga.png
+    text: "Munition / Hülsen · 11 Items"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

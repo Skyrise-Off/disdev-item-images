@@ -62,7 +62,6 @@ const LINES = {
 
   'ammo-forensics.ammo': 'Ammunition | Munitions | Munition | Munición | Munição | Munitie | Amunicja | Mühimmat | Munizioni | Munice | Ammunition | Ammunition | Muniție | Lőszer',
   'ammo-forensics.casings': 'Casings | Douilles | Hülsen | Casquillos | Estojos | Hulzen | Łuski | Kovanlar | Bossoli | Nábojnice | Hylsor | Hylstre | Tuburi | Hüvelyek',
-  'ammo-forensics.evidence': 'Evidence | Preuves | Beweismittel | Pruebas | Provas | Bewijsmateriaal | Dowody | Deliller | Prove | Důkazy | Bevismaterial | Beviser | Probe | Bizonyítékok',
 };
 
 /** Label of a sub-group or home group in one language ("tools.hand", "group.jobs", "other"). */

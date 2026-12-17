@@ -21,7 +21,7 @@ cards_everyday:
       - /images/documents/id_card.png
       - /images/documents/passport.png
       - /images/documents/driver_license.png
-    text: "Identitate și licențe / Hârtii și notițe · 13 obiecte"
+    text: "Identitate și licențe / Hârtii și notițe · 12 obiecte"
   - title: "Haine"
     icon: clothing
     url: /ro/clothing/
@@ -94,7 +94,7 @@ cards_jobs:
       - /images/vehicle-parts/engine_block.png
       - /images/vehicle-parts/turbocharger.png
       - /images/vehicle-parts/car_jack.png
-    text: "Motor și fluide / Roți și frâne / Caroserie și iluminare / Reparații și depanare · 39 obiecte"
+    text: "Motor și fluide / Roți și frâne / Caroserie și iluminare / Reparații și depanare · 38 obiecte"
   - title: "Construcții și bricolaj"
     icon: construction
     url: /ro/construction/
@@ -168,22 +168,29 @@ cards_crime:
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
     text: "Numerar și carduri / Pietre prețioase și aur / Bijuterii și ceasuri · 18 obiecte"
+  - title: "Poliție"
+    icon: police
+    url: /ro/police/
+    images:
+      - /images/police/handcuffs.png
+      - /images/police/police_badge.png
+      - /images/police/wheel_clamp.png
+    text: "Cătușe, insignă de poliție, bandă de poliție, pungi de probe și sabot de blocare · 6 obiecte"
   - title: "Imobilizare"
     icon: restraints
     url: /ro/restraints/
     images:
-      - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Cătușe, coliere de plastic și frânghie · 3 obiecte"
+    text: "Cătușe, coliere de plastic și frânghie · 2 obiecte"
   - title: "Muniție și criminalistică"
     icon: ammo-forensics
     url: /ro/ammo-forensics/
     images:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
-      - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Muniție / Tuburi / Probe · 14 obiecte"
+      - /images/ammo-forensics/shotgun_shell_12ga.png
+    text: "Muniție / Tuburi · 11 obiecte"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

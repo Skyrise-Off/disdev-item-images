@@ -21,7 +21,7 @@ cards_everyday:
       - /images/documents/id_card.png
       - /images/documents/passport.png
       - /images/documents/driver_license.png
-    text: "Kimlik ve ruhsatlar / Kâğıtlar ve notlar · 13 eşya"
+    text: "Kimlik ve ruhsatlar / Kâğıtlar ve notlar · 12 eşya"
   - title: "Giysiler"
     icon: clothing
     url: /tr/clothing/
@@ -94,7 +94,7 @@ cards_jobs:
       - /images/vehicle-parts/engine_block.png
       - /images/vehicle-parts/turbocharger.png
       - /images/vehicle-parts/car_jack.png
-    text: "Motor ve sıvılar / Tekerlekler ve frenler / Kaporta ve aydınlatma / Onarım ve kurtarma · 39 eşya"
+    text: "Motor ve sıvılar / Tekerlekler ve frenler / Kaporta ve aydınlatma / Onarım ve kurtarma · 38 eşya"
   - title: "İnşaat ve yapı-onarım"
     icon: construction
     url: /tr/construction/
@@ -168,22 +168,29 @@ cards_crime:
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
     text: "Nakit ve kartlar / Değerli taşlar ve altın / Takı ve saatler · 18 eşya"
+  - title: "Polis"
+    icon: police
+    url: /tr/police/
+    images:
+      - /images/police/handcuffs.png
+      - /images/police/police_badge.png
+      - /images/police/wheel_clamp.png
+    text: "Kelepçe, polis rozeti, polis şeridi, delil torbaları ve tekerlek kilidi · 6 eşya"
   - title: "Kelepçeleme"
     icon: restraints
     url: /tr/restraints/
     images:
-      - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Kelepçe, plastik kelepçe ve ip · 3 eşya"
+    text: "Kelepçe, plastik kelepçe ve ip · 2 eşya"
   - title: "Mühimmat ve adli"
     icon: ammo-forensics
     url: /tr/ammo-forensics/
     images:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
-      - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Mühimmat / Kovanlar / Deliller · 14 eşya"
+      - /images/ammo-forensics/shotgun_shell_12ga.png
+    text: "Mühimmat / Kovanlar · 11 eşya"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

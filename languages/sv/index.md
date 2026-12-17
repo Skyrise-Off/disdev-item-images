@@ -21,7 +21,7 @@ cards_everyday:
       - /images/documents/id_card.png
       - /images/documents/passport.png
       - /images/documents/driver_license.png
-    text: "Legitimation och licenser / Papper och anteckningar · 13 föremål"
+    text: "Legitimation och licenser / Papper och anteckningar · 12 föremål"
   - title: "Kläder"
     icon: clothing
     url: /sv/clothing/
@@ -94,7 +94,7 @@ cards_jobs:
       - /images/vehicle-parts/engine_block.png
       - /images/vehicle-parts/turbocharger.png
       - /images/vehicle-parts/car_jack.png
-    text: "Motor och vätskor / Hjul och bromsar / Kaross och ljus / Reparation och bärgning · 39 föremål"
+    text: "Motor och vätskor / Hjul och bromsar / Kaross och ljus / Reparation och bärgning · 38 föremål"
   - title: "Bygg och gör-det-själv"
     icon: construction
     url: /sv/construction/
@@ -168,22 +168,29 @@ cards_crime:
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
     text: "Kontanter och kort / Ädelstenar och guld / Smycken och klockor · 18 föremål"
+  - title: "Polisen"
+    icon: police
+    url: /sv/police/
+    images:
+      - /images/police/handcuffs.png
+      - /images/police/police_badge.png
+      - /images/police/wheel_clamp.png
+    text: "Handbojor, polisbricka, avspärrningsband, bevispåsar och hjulklämma · 6 föremål"
   - title: "Fängsel"
     icon: restraints
     url: /sv/restraints/
     images:
-      - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Handbojor, buntband och rep · 3 föremål"
+    text: "Handbojor, buntband och rep · 2 föremål"
   - title: "Ammunition och kriminalteknik"
     icon: ammo-forensics
     url: /sv/ammo-forensics/
     images:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
-      - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Ammunition / Hylsor / Bevismaterial · 14 föremål"
+      - /images/ammo-forensics/shotgun_shell_12ga.png
+    text: "Ammunition / Hylsor · 11 föremål"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

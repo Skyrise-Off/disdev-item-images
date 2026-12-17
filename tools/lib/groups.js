@@ -8,7 +8,7 @@
 const GROUPS = [
   { id: 'everyday', cats: ['keys', 'documents', 'clothing', 'food', 'drink', 'tobacco', 'medical', 'household', 'outdoor', 'sport'] },
   { id: 'jobs', cats: ['vehicle-parts', 'construction', 'garden', 'electronics', 'packaging', 'fishing', 'mining'] },
-  { id: 'crime', cats: ['burglary', 'drugs', 'valuables', 'restraints', 'ammo-forensics'] },
+  { id: 'crime', cats: ['burglary', 'drugs', 'valuables', 'police', 'restraints', 'ammo-forensics'] },
 ];
 
 // category -> [[sub-group id, [item names]], ...]
@@ -21,7 +21,7 @@ const SUBGROUPS = {
   'vehicle-parts': [
     ['engine', ['engine_block', 'piston', 'turbocharger', 'transmission', 'exhaust_pipe', 'spark_plug', 'air_filter', 'oil_filter', 'engine_oil', 'coolant', 'brake_fluid', 'nitrous_bottle', 'tuning_chip', 'radiator', 'alternator', 'car_battery']],
     ['wheels', ['tire', 'wheel_rim', 'spare_tire', 'brake_disc', 'brake_pads', 'suspension_kit', 'steering_wheel', 'lug_wrench', 'tirerepairkit']],
-    ['body', ['body_repair_kit', 'spray_gun', 'headlight_bulb', 'neon_kit', 'window_tint', 'license_plate', 'wheel_clamp']],
+    ['body', ['body_repair_kit', 'spray_gun', 'headlight_bulb', 'neon_kit', 'window_tint', 'license_plate']],
     ['repair', ['advancedrepairkit', 'repairkit', 'diagnostic_scanner', 'car_jack', 'jumper_cables', 'tow_strap', 'jerry_can']],
   ],
   construction: [
@@ -58,7 +58,7 @@ const SUBGROUPS = {
     ['equipment', ['blood_bag', 'defibrillator', 'stethoscope', 'stretcher', 'thermometer', 'surgical_mask', 'crutch', 'walking_cane', 'saline_bag', 'neck_brace', 'oxygen_tank', 'medical_scissors', 'ems_bag', 'wheelchair', 'arm_cast', 'scalpel', 'tweezers', 'medical_gloves']],
   ],
   documents: [
-    ['identity', ['id_card', 'driver_license', 'passport', 'weapon_license', 'police_badge', 'wallet']],
+    ['identity', ['id_card', 'driver_license', 'passport', 'weapon_license', 'wallet']],
     ['paper', ['binder', 'clipboard', 'notebook', 'sticky_note', 'map', 'shipping_manifest', 'lottery_ticket']],
   ],
   fishing: [
@@ -81,7 +81,6 @@ const SUBGROUPS = {
   'ammo-forensics': [
     ['ammo', ['pistol_ammo', 'smg_ammo', 'shotgun_shell_12ga']],
     ['casings', ['bullet_casing', 'casing_9mm', 'casing_45acp', 'casing_50ae', 'casing_556', 'casing_762x39', 'casing_762x51', 'casing_50bmg']],
-    ['evidence', ['evidence_bag_casing', 'evidence_bag_empty', 'police_tape']],
   ],
 };
 

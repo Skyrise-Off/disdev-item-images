@@ -21,7 +21,7 @@ cards_everyday:
       - /images/documents/id_card.png
       - /images/documents/passport.png
       - /images/documents/driver_license.png
-    text: "Identidad y licencias / Papeles y notas · 13 objetos"
+    text: "Identidad y licencias / Papeles y notas · 12 objetos"
   - title: "Ropa"
     icon: clothing
     url: /es/clothing/
@@ -94,7 +94,7 @@ cards_jobs:
       - /images/vehicle-parts/engine_block.png
       - /images/vehicle-parts/turbocharger.png
       - /images/vehicle-parts/car_jack.png
-    text: "Motor y fluidos / Ruedas y frenos / Carrocería y luces / Reparación y asistencia · 39 objetos"
+    text: "Motor y fluidos / Ruedas y frenos / Carrocería y luces / Reparación y asistencia · 38 objetos"
   - title: "Construcción y bricolaje"
     icon: construction
     url: /es/construction/
@@ -168,22 +168,29 @@ cards_crime:
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
     text: "Efectivo y tarjetas / Gemas y oro / Joyas y relojes · 18 objetos"
+  - title: "Policía"
+    icon: police
+    url: /es/police/
+    images:
+      - /images/police/handcuffs.png
+      - /images/police/police_badge.png
+      - /images/police/wheel_clamp.png
+    text: "Esposas, placa de policía, cinta policial, bolsas de pruebas y cepo · 6 objetos"
   - title: "Inmovilización"
     icon: restraints
     url: /es/restraints/
     images:
-      - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Esposas, bridas y cuerda · 3 objetos"
+    text: "Esposas, bridas y cuerda · 2 objetos"
   - title: "Munición y forense"
     icon: ammo-forensics
     url: /es/ammo-forensics/
     images:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
-      - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Munición / Casquillos / Pruebas · 14 objetos"
+      - /images/ammo-forensics/shotgun_shell_12ga.png
+    text: "Munición / Casquillos · 11 objetos"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -21,7 +21,7 @@ cards_everyday:
       - /images/documents/id_card.png
       - /images/documents/passport.png
       - /images/documents/driver_license.png
-    text: "Tożsamość i licencje / Papiery i notatki · 13 przedmiotów"
+    text: "Tożsamość i licencje / Papiery i notatki · 12 przedmiotów"
   - title: "Odzież"
     icon: clothing
     url: /pl/clothing/
@@ -94,7 +94,7 @@ cards_jobs:
       - /images/vehicle-parts/engine_block.png
       - /images/vehicle-parts/turbocharger.png
       - /images/vehicle-parts/car_jack.png
-    text: "Silnik i płyny / Koła i hamulce / Karoseria i oświetlenie / Naprawa i holowanie · 39 przedmiotów"
+    text: "Silnik i płyny / Koła i hamulce / Karoseria i oświetlenie / Naprawa i holowanie · 38 przedmiotów"
   - title: "Budowa i majsterkowanie"
     icon: construction
     url: /pl/construction/
@@ -168,22 +168,29 @@ cards_crime:
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
     text: "Gotówka i karty / Klejnoty i złoto / Biżuteria i zegarki · 18 przedmiotów"
+  - title: "Policja"
+    icon: police
+    url: /pl/police/
+    images:
+      - /images/police/handcuffs.png
+      - /images/police/police_badge.png
+      - /images/police/wheel_clamp.png
+    text: "Kajdanki, odznaka policyjna, taśma policyjna, worki na dowody i blokada na koło · 6 przedmiotów"
   - title: "Krępowanie"
     icon: restraints
     url: /pl/restraints/
     images:
-      - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Kajdanki, opaski zaciskowe i lina · 3 przedmiotów"
+    text: "Kajdanki, opaski zaciskowe i lina · 2 przedmiotów"
   - title: "Amunicja i kryminalistyka"
     icon: ammo-forensics
     url: /pl/ammo-forensics/
     images:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
-      - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Amunicja / Łuski / Dowody · 14 przedmiotów"
+      - /images/ammo-forensics/shotgun_shell_12ga.png
+    text: "Amunicja / Łuski · 11 przedmiotów"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

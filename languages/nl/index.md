@@ -21,7 +21,7 @@ cards_everyday:
       - /images/documents/id_card.png
       - /images/documents/passport.png
       - /images/documents/driver_license.png
-    text: "Identiteit en vergunningen / Papier en notities · 13 items"
+    text: "Identiteit en vergunningen / Papier en notities · 12 items"
   - title: "Kleding"
     icon: clothing
     url: /nl/clothing/
@@ -94,7 +94,7 @@ cards_jobs:
       - /images/vehicle-parts/engine_block.png
       - /images/vehicle-parts/turbocharger.png
       - /images/vehicle-parts/car_jack.png
-    text: "Motor en vloeistoffen / Wielen en remmen / Carrosserie en verlichting / Reparatie en berging · 39 items"
+    text: "Motor en vloeistoffen / Wielen en remmen / Carrosserie en verlichting / Reparatie en berging · 38 items"
   - title: "Bouw en klussen"
     icon: construction
     url: /nl/construction/
@@ -168,22 +168,29 @@ cards_crime:
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
     text: "Contant geld en kaarten / Edelstenen en goud / Sieraden en horloges · 18 items"
+  - title: "Politie"
+    icon: police
+    url: /nl/police/
+    images:
+      - /images/police/handcuffs.png
+      - /images/police/police_badge.png
+      - /images/police/wheel_clamp.png
+    text: "Handboeien, politiepenning, politielint, bewijszakken en wielklem · 6 items"
   - title: "Boeien"
     icon: restraints
     url: /nl/restraints/
     images:
-      - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Handboeien, tiewraps en touw · 3 items"
+    text: "Handboeien, tiewraps en touw · 2 items"
   - title: "Munitie en forensisch"
     icon: ammo-forensics
     url: /nl/ammo-forensics/
     images:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
-      - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Munitie / Hulzen / Bewijsmateriaal · 14 items"
+      - /images/ammo-forensics/shotgun_shell_12ga.png
+    text: "Munitie / Hulzen · 11 items"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

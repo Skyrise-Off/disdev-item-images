@@ -54,8 +54,9 @@ const CATEGORIES = [
   { slug: 'burglary', featured: ['crowbar', 'lockpick_set', 'bolt_cutters'] },
   { slug: 'drugs', featured: ['weed/weed_baggy', 'cocaine/coke_brick', 'meth/meth_baggy'], children: ['weed', 'cocaine', 'meth', 'lab-supplies'].map((slug) => ({ slug })) },
   { slug: 'valuables', featured: ['diamond', 'goldbar', 'money'] },
-  { slug: 'restraints', featured: ['handcuffs', 'zipties', 'rope'] },
-  { slug: 'ammo-forensics', featured: ['pistol_ammo', 'casing_9mm', 'evidence_bag_casing'] },
+  { slug: 'police', featured: ['handcuffs', 'police_badge', 'wheel_clamp'] },
+  { slug: 'restraints', featured: ['zipties', 'rope'] },
+  { slug: 'ammo-forensics', featured: ['pistol_ammo', 'casing_9mm', 'shotgun_shell_12ga'] },
 ];
 
 // Old category addresses (food-drink and fishing-mining split in 2.0.0, tools in 3.1.0). Each keeps a small page that sends visitors to the new category of the item

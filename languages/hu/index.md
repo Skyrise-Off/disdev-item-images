@@ -21,7 +21,7 @@ cards_everyday:
       - /images/documents/id_card.png
       - /images/documents/passport.png
       - /images/documents/driver_license.png
-    text: "Igazolványok és engedélyek / Papírok és jegyzetek · 13 tárgy"
+    text: "Igazolványok és engedélyek / Papírok és jegyzetek · 12 tárgy"
   - title: "Ruházat"
     icon: clothing
     url: /hu/clothing/
@@ -94,7 +94,7 @@ cards_jobs:
       - /images/vehicle-parts/engine_block.png
       - /images/vehicle-parts/turbocharger.png
       - /images/vehicle-parts/car_jack.png
-    text: "Motor és folyadékok / Kerekek és fékek / Karosszéria és világítás / Javítás és mentés · 39 tárgy"
+    text: "Motor és folyadékok / Kerekek és fékek / Karosszéria és világítás / Javítás és mentés · 38 tárgy"
   - title: "Építkezés és barkácsolás"
     icon: construction
     url: /hu/construction/
@@ -168,22 +168,29 @@ cards_crime:
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
     text: "Készpénz és kártyák / Drágakövek és arany / Ékszerek és órák · 18 tárgy"
+  - title: "Rendőrség"
+    icon: police
+    url: /hu/police/
+    images:
+      - /images/police/handcuffs.png
+      - /images/police/police_badge.png
+      - /images/police/wheel_clamp.png
+    text: "Bilincs, rendőrjelvény, rendőrségi szalag, bizonyítékzacskók és kerékbilincs · 6 tárgy"
   - title: "Bilincsek"
     icon: restraints
     url: /hu/restraints/
     images:
-      - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Bilincs, gyorskötöző és kötél · 3 tárgy"
+    text: "Bilincs, gyorskötöző és kötél · 2 tárgy"
   - title: "Lőszer és bűnügyi labor"
     icon: ammo-forensics
     url: /hu/ammo-forensics/
     images:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
-      - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Lőszer / Hüvelyek / Bizonyítékok · 14 tárgy"
+      - /images/ammo-forensics/shotgun_shell_12ga.png
+    text: "Lőszer / Hüvelyek · 11 tárgy"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -18,7 +18,7 @@ Thanks for helping. Small and focused changes are the easiest to accept.
 
    Worn items always go in `images/clothing/`, whatever job uses them (a gas mask, a welding mask, body armour). Three exceptions keep their own category: jewelry and watches (`valuables/`, they are loot), worn electronics (`electronics/`: headphones, night vision goggles) and medical items (`medical/`: surgical mask, neck brace, medical gloves). A bag that is carried and not worn (briefcase, duffel bag) goes in `packaging/`.
 
-   Rules for the tool-like folders, so the same object always goes to the same place: an item fitted to a vehicle (wheel clamp, license plate, tow strap, jerry can) goes in `vehicle-parts/`; a tool for forcing, cutting through or securing a lock or door (crowbar, bolt cutters, cutting torch, slim jim, padlock, chain) goes in `burglary/`; a tool for the yard or for cutting wood (chainsaw, axe, bucket, hose) goes in `garden/`; a tool of a building or repair trade, including paint, goes in `construction/`; an item found in every home (light bulb, batteries, duct tape, frying pan, fire extinguisher) goes in `household/`; gear for camping or walking (lantern, compass, flare, rope) goes in `outdoor/`.
+   Rules for the tool-like folders, so the same object always goes to the same place: an item fitted to a vehicle (license plate, tow strap, jerry can) goes in `vehicle-parts/`; police-specific equipment (handcuffs, police badge, police tape, evidence bags, wheel clamp, breathalyzer, radar gun, evidence kits) goes in `police/`, even when it looks like another category (a wheel clamp is a vehicle item, a police badge is a document); generic items that everyone uses stay where they are (zip ties, rope, bullet casings, a megaphone, a rugged tablet); a tool for forcing, cutting through or securing a lock or door (crowbar, bolt cutters, cutting torch, slim jim, padlock, chain) goes in `burglary/`; a tool for the yard or for cutting wood (chainsaw, axe, bucket, hose) goes in `garden/`; a tool of a building or repair trade, including paint, goes in `construction/`; an item found in every home (light bulb, batteries, duct tape, frying pan, fire extinguisher) goes in `household/`; gear for camping or walking (lantern, compass, flare, rope) goes in `outdoor/`.
 
    | Folder | What goes there |
    |---|---|
@@ -31,6 +31,7 @@ Thanks for helping. Small and focused changes are the easiest to accept.
    | `images/outdoor/` | Camping and hiking gear: tent, sleeping bag, stove, lantern, compass, flare, rope, umbrella |
    | `images/sport/` | Sports and leisure gear, fireworks |
    | `images/household/` | Cleaning and household items: mop, sponge, spray bottle, fire extinguisher, light bulb, batteries, tape, frying pan |
+   | `images/police/` | Police-specific equipment: handcuffs, police badge, police tape, evidence bags, wheel clamp, breathalyzer, radar gun |
    | `images/burglary/` | Lockpicks, bolt cutters, crowbars, torches, breaching charges, padlocks and chains |
    | `images/electronics/` | Phones, radios, tablets, hacking devices |
    | `images/valuables/` | Cash, gold, jewels, watches, bank cards |

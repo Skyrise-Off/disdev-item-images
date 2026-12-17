@@ -21,7 +21,7 @@ cards_everyday:
       - /images/documents/id_card.png
       - /images/documents/passport.png
       - /images/documents/driver_license.png
-    text: "Identitet og licenser / Papirer og noter · 13 genstande"
+    text: "Identitet og licenser / Papirer og noter · 12 genstande"
   - title: "Tøj"
     icon: clothing
     url: /da/clothing/
@@ -94,7 +94,7 @@ cards_jobs:
       - /images/vehicle-parts/engine_block.png
       - /images/vehicle-parts/turbocharger.png
       - /images/vehicle-parts/car_jack.png
-    text: "Motor og væsker / Hjul og bremser / Karosseri og lys / Reparation og bjærgning · 39 genstande"
+    text: "Motor og væsker / Hjul og bremser / Karosseri og lys / Reparation og bjærgning · 38 genstande"
   - title: "Byggeri og gør-det-selv"
     icon: construction
     url: /da/construction/
@@ -168,22 +168,29 @@ cards_crime:
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
     text: "Kontanter og kort / Ædelsten og guld / Smykker og ure · 18 genstande"
+  - title: "Politi"
+    icon: police
+    url: /da/police/
+    images:
+      - /images/police/handcuffs.png
+      - /images/police/police_badge.png
+      - /images/police/wheel_clamp.png
+    text: "Håndjern, politimærke, politibånd, bevisposer og hjulklemme · 6 genstande"
   - title: "Fastholdelse"
     icon: restraints
     url: /da/restraints/
     images:
-      - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Håndjern, strips og reb · 3 genstande"
+    text: "Håndjern, strips og reb · 2 genstande"
   - title: "Ammunition og kriminalteknik"
     icon: ammo-forensics
     url: /da/ammo-forensics/
     images:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
-      - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Ammunition / Hylstre / Beviser · 14 genstande"
+      - /images/ammo-forensics/shotgun_shell_12ga.png
+    text: "Ammunition / Hylstre · 11 genstande"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

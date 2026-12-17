@@ -180,22 +180,22 @@ Brand rows: the wiki page is only used to check the logo and the pack. Generic r
 
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
-| 212 | `fingerprint_kit` | `ammo-forensics` · Evidence | open black case with a powder jar, a brush and lifting tape |  |  |
-| 213 | `gsr_kit` | `ammo-forensics` · Evidence | small white test kit box with swabs and sealed tubes, no text |  |  |
-| 214 | `dna_swab` | `ammo-forensics` · Evidence | long cotton swab in a clear sealed tube |  |  |
-| 215 | `evidence_marker` | `ammo-forensics` · Evidence | yellow folding evidence tent marker, blank |  |  |
-| 216 | `evidence_box` | `ammo-forensics` · Evidence | brown cardboard archive box with a red tape seal |  |  |
-| 217 | `uv_flashlight` | `ammo-forensics` · Evidence | black flashlight with a purple UV beam |  |  |
-| 218 | `blood_sample` | `ammo-forensics` · Evidence | glass test tube with red liquid and a purple cap |  |  |
-| 219 | `breathalyzer` | `ammo-forensics` · Evidence | handheld breathalyzer, grey with a white mouthpiece, blank screen |  |  |
-| 220 | `drug_test_kit` | `ammo-forensics` · Evidence | white plastic test cassette with two windows and a dropper |  |  |
+| 212 | `fingerprint_kit` | `police` · Other | open black case with a powder jar, a brush and lifting tape |  |  |
+| 213 | `gsr_kit` | `police` · Other | small white test kit box with swabs and sealed tubes, no text |  |  |
+| 214 | `dna_swab` | `police` · Other | long cotton swab in a clear sealed tube |  |  |
+| 215 | `evidence_marker` | `police` · Other | yellow folding evidence tent marker, blank |  |  |
+| 216 | `evidence_box` | `police` · Other | brown cardboard archive box with a red tape seal |  |  |
+| 217 | `uv_flashlight` | `police` · Other | black flashlight with a purple UV beam |  |  |
+| 218 | `blood_sample` | `police` · Other | glass test tube with red liquid and a purple cap |  |  |
+| 219 | `breathalyzer` | `police` · Other | handheld breathalyzer, grey with a white mouthpiece, blank screen |  |  |
+| 220 | `drug_test_kit` | `police` · Other | white plastic test cassette with two windows and a dropper |  |  |
 
 ### Everyday objects: Restraints (3)
 
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
-| 221 | `handcuff_key` | `restraints` · Restraints | small silver handcuff key on a ring |  |  |
-| 222 | `leg_cuffs` | `restraints` · Restraints | steel leg shackles with a chain |  |  |
+| 221 | `handcuff_key` | `police` · Other | small silver handcuff key on a ring |  |  |
+| 222 | `leg_cuffs` | `police` · Other | steel leg shackles with a chain |  |  |
 | 223 | `blindfold` | `restraints` · Restraints | black fabric blindfold |  |  |
 
 ### Everyday objects: Money and valuables (23)

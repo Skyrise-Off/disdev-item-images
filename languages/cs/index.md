@@ -21,7 +21,7 @@ cards_everyday:
       - /images/documents/id_card.png
       - /images/documents/passport.png
       - /images/documents/driver_license.png
-    text: "Doklady a licence / Papíry a poznámky · 13 předmětů"
+    text: "Doklady a licence / Papíry a poznámky · 12 předmětů"
   - title: "Oblečení"
     icon: clothing
     url: /cs/clothing/
@@ -94,7 +94,7 @@ cards_jobs:
       - /images/vehicle-parts/engine_block.png
       - /images/vehicle-parts/turbocharger.png
       - /images/vehicle-parts/car_jack.png
-    text: "Motor a kapaliny / Kola a brzdy / Karoserie a světla / Oprava a odtah · 39 předmětů"
+    text: "Motor a kapaliny / Kola a brzdy / Karoserie a světla / Oprava a odtah · 38 předmětů"
   - title: "Stavba a kutilství"
     icon: construction
     url: /cs/construction/
@@ -168,22 +168,29 @@ cards_crime:
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
     text: "Hotovost a karty / Drahokamy a zlato / Šperky a hodinky · 18 předmětů"
+  - title: "Policie"
+    icon: police
+    url: /cs/police/
+    images:
+      - /images/police/handcuffs.png
+      - /images/police/police_badge.png
+      - /images/police/wheel_clamp.png
+    text: "Pouta, policejní odznak, policejní páska, sáčky na důkazy a botička · 6 předmětů"
   - title: "Pouta"
     icon: restraints
     url: /cs/restraints/
     images:
-      - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Pouta, stahovací pásky a lano · 3 předmětů"
+    text: "Pouta, stahovací pásky a lano · 2 předmětů"
   - title: "Střelivo a kriminalistika"
     icon: ammo-forensics
     url: /cs/ammo-forensics/
     images:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
-      - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Munice / Nábojnice / Důkazy · 14 předmětů"
+      - /images/ammo-forensics/shotgun_shell_12ga.png
+    text: "Munice / Nábojnice · 11 předmětů"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

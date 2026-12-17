@@ -20,7 +20,7 @@ cards_everyday:
       - /images/documents/id_card.png
       - /images/documents/passport.png
       - /images/documents/driver_license.png
-    text: "Identity and licenses / Paper and notes · 13 items"
+    text: "Identity and licenses / Paper and notes · 12 items"
   - title: "Clothing"
     icon: clothing
     url: /clothing/
@@ -93,7 +93,7 @@ cards_jobs:
       - /images/vehicle-parts/engine_block.png
       - /images/vehicle-parts/turbocharger.png
       - /images/vehicle-parts/car_jack.png
-    text: "Engine and fluids / Wheels and brakes / Body and lights / Repair and recovery · 39 items"
+    text: "Engine and fluids / Wheels and brakes / Body and lights / Repair and recovery · 38 items"
   - title: "Construction and DIY"
     icon: construction
     url: /construction/
@@ -167,22 +167,29 @@ cards_crime:
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
     text: "Cash and cards / Gems and gold / Jewelry and watches · 18 items"
+  - title: "Police"
+    icon: police
+    url: /police/
+    images:
+      - /images/police/handcuffs.png
+      - /images/police/police_badge.png
+      - /images/police/wheel_clamp.png
+    text: "Handcuffs, police badge, police tape, evidence bags and wheel clamp · 6 items"
   - title: "Restraints"
     icon: restraints
     url: /restraints/
     images:
-      - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Handcuffs, zip ties and rope · 3 items"
+    text: "Handcuffs, zip ties and rope · 2 items"
   - title: "Ammo and forensics"
     icon: ammo-forensics
     url: /ammo-forensics/
     images:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
-      - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Ammunition / Casings / Evidence · 14 items"
+      - /images/ammo-forensics/shotgun_shell_12ga.png
+    text: "Ammunition / Casings · 11 items"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -21,7 +21,7 @@ cards_everyday:
       - /images/documents/id_card.png
       - /images/documents/passport.png
       - /images/documents/driver_license.png
-    text: "Identité et permis / Papiers et notes · 13 objets"
+    text: "Identité et permis / Papiers et notes · 12 objets"
   - title: "Vêtements"
     icon: clothing
     url: /fr/clothing/
@@ -94,7 +94,7 @@ cards_jobs:
       - /images/vehicle-parts/engine_block.png
       - /images/vehicle-parts/turbocharger.png
       - /images/vehicle-parts/car_jack.png
-    text: "Moteur et fluides / Roues et freins / Carrosserie et éclairage / Réparation et dépannage · 39 objets"
+    text: "Moteur et fluides / Roues et freins / Carrosserie et éclairage / Réparation et dépannage · 38 objets"
   - title: "Bricolage et chantier"
     icon: construction
     url: /fr/construction/
@@ -168,22 +168,29 @@ cards_crime:
       - /images/valuables/goldbar.png
       - /images/valuables/money.png
     text: "Argent et cartes / Gemmes et or / Bijoux et montres · 18 objets"
+  - title: "Police"
+    icon: police
+    url: /fr/police/
+    images:
+      - /images/police/handcuffs.png
+      - /images/police/police_badge.png
+      - /images/police/wheel_clamp.png
+    text: "Menottes, badge de police, ruban de police, sachets de preuves et sabot de Denver · 6 objets"
   - title: "Entraves"
     icon: restraints
     url: /fr/restraints/
     images:
-      - /images/restraints/handcuffs.png
       - /images/restraints/zipties.png
       - /images/restraints/rope.png
-    text: "Menottes, colliers de serrage et corde · 3 objets"
+    text: "Menottes, colliers de serrage et corde · 2 objets"
   - title: "Munitions et police scientifique"
     icon: ammo-forensics
     url: /fr/ammo-forensics/
     images:
       - /images/ammo-forensics/pistol_ammo.png
       - /images/ammo-forensics/casing_9mm.png
-      - /images/ammo-forensics/evidence_bag_casing.png
-    text: "Munitions / Douilles / Preuves · 14 objets"
+      - /images/ammo-forensics/shotgun_shell_12ga.png
+    text: "Munitions / Douilles · 11 objets"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

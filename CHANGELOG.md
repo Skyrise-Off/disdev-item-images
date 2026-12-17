@@ -12,7 +12,7 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 The Tools category mixed too many trades, so it is split in seven categories, each a real folder in `images/`. **All 109 icons of `images/tools/` move, with their full-size pictures in `sources/`** (the `images/tools/` folder is gone; `lockpick_set` has no full-size picture). File names do not change and the download links (`releases/latest/download/<item>.png`, `<item>_full.png`) keep working. Links to `images/tools/<item>.png` in the repository must use the new path:
 
-  - `images/tools/<item>.png` to `images/vehicle-parts/<item>.png` (Vehicle parts, 39): `advancedrepairkit`, `air_filter`, `alternator`, `body_repair_kit`, `brake_disc`, `brake_fluid`, `brake_pads`, `car_battery`, `car_jack`, `coolant`, `diagnostic_scanner`, `engine_block`, `engine_oil`, `exhaust_pipe`, `headlight_bulb`, `jerry_can`, `jumper_cables`, `license_plate`, `lug_wrench`, `neon_kit`, `nitrous_bottle`, `oil_filter`, `piston`, `radiator`, `repairkit`, `spare_tire`, `spark_plug`, `spray_gun`, `steering_wheel`, `suspension_kit`, `tire`, `tirerepairkit`, `tow_strap`, `transmission`, `tuning_chip`, `turbocharger`, `wheel_clamp`, `wheel_rim`, `window_tint`;
+  - `images/tools/<item>.png` to `images/vehicle-parts/<item>.png` (Vehicle parts, 38): `advancedrepairkit`, `air_filter`, `alternator`, `body_repair_kit`, `brake_disc`, `brake_fluid`, `brake_pads`, `car_battery`, `car_jack`, `coolant`, `diagnostic_scanner`, `engine_block`, `engine_oil`, `exhaust_pipe`, `headlight_bulb`, `jerry_can`, `jumper_cables`, `license_plate`, `lug_wrench`, `neon_kit`, `nitrous_bottle`, `oil_filter`, `piston`, `radiator`, `repairkit`, `spare_tire`, `spark_plug`, `spray_gun`, `steering_wheel`, `suspension_kit`, `tire`, `tirerepairkit`, `tow_strap`, `transmission`, `tuning_chip`, `turbocharger`, `wheel_rim`, `window_tint`;
   - `images/tools/<item>.png` to `images/construction/<item>.png` (Construction and DIY, 25): `angle_grinder`, `electrical_wire`, `gas_bottle`, `hammer`, `ladder`, `multimeter`, `nails_box`, `paint_bucket`, `paint_roller`, `pliers`, `power_drill`, `sandpaper`, `saw`, `screwdriver_set`, `sledgehammer`, `socket_set`, `soldering_iron`, `spray_can`, `tape_measure`, `toolbox`, `tools_crate`, `traffic_cone`, `utility_knife`, `wire_cutters`, `wrench`;
   - `images/tools/<item>.png` to `images/garden/<item>.png` (Garden and farming, 10): `axe`, `bucket`, `chainsaw`, `garden_shears`, `hoe`, `hose`, `pitchfork`, `rake`, `seed_packet`, `watering_can`;
   - `images/tools/<item>.png` to `images/outdoor/<item>.png` (Outdoor and camping, 11): `camping_stove`, `canteen`, `compass`, `flare`, `flashlight`, `headlamp`, `lantern`, `rope_coil`, `sleeping_bag`, `tent`, `umbrella`;
@@ -22,10 +22,21 @@ The Tools category mixed too many trades, so it is split in seven categories, ea
 
 How to update a direct link: keep the file name, replace `images/tools/` by the folder above. The old website address `/tools/` forwards to the right new category (the item stays in the address after `#`).
 
+### Police
+
+Police-specific equipment goes to a new `images/police/` category (6 icons, in Crime and police), whatever its old folder, with the full-size pictures:
+
+  - `images/tools/wheel_clamp.png` to `images/police/wheel_clamp.png`;
+  - `images/ammo-forensics/<item>.png` to `images/police/<item>.png`: `police_tape`, `evidence_bag_casing`, `evidence_bag_empty`;
+  - `images/restraints/handcuffs.png` to `images/police/handcuffs.png`;
+  - `images/documents/police_badge.png` to `images/police/police_badge.png`.
+
+Generic items that everyone uses stay where they are (zip ties, rope, bullet casings, ammunition, megaphone, rugged tablet).
+
 ### Changed
 
 - Categories on the website, in 14 languages: Vehicle parts (4 sub-groups: engine and fluids, wheels and brakes, body and lights, repair and recovery), Construction and DIY (hand tools, power tools and welding, paint and site work), Garden and farming, Outdoor and camping, Sport and leisure, Cleaning and household, Burglary and breaching. They sit in the home groups: Everyday (household, outdoor, sport), Jobs and tools (vehicle parts, construction, garden) and Crime and police (burglary).
-- `CONTRIBUTING.md`: the category table lists the seven folders, with the rule for objects that fit two of them (fitted to a vehicle: vehicle parts; forcing or securing a lock or door: burglary; yard and wood cutting: garden; building or repair trade, paint included: construction; found in every home: household; camping and walking gear: outdoor).
+- `CONTRIBUTING.md`: the category table lists the eight folders (seven new ones and Police), with the rule "police-specific equipment goes to Police"; with the rule for objects that fit two of them (fitted to a vehicle: vehicle parts; forcing or securing a lock or door: burglary; yard and wood cutting: garden; building or repair trade, paint included: construction; found in every home: household; camping and walking gear: outdoor).
 - `docs/BACKLOG.md`: the category column of the 18 GTA brand rows that were in Tools follows the new folders.
 
 ## [3.0.0] - 2026-12-17

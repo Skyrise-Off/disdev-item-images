@@ -18,6 +18,7 @@ const { COPY } = require('./lib/readme');
 // Texts that may be identical to the English one. "<lang>:<key>" for one language, "*:<key>" for all of them.
 // Keys: the key of tools/i18n.js, "cat.<slug>" (name), "catText.<slug>" (description), or a groups-i18n key.
 const SAME_AS_ENGLISH = new Set([
+  'fr:cat.police', // same word in French
   '*:cat.weed', '*:cat.meth', '*:cat.car', // street names and brands used as they are
   '*:catText.weed', '*:catText.meth',
   // Same spelling as English in that language (checked by a native-style read of the word).
