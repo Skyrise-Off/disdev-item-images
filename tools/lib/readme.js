@@ -125,6 +125,7 @@ const MORE_ALL = [
   ['DisDev Item Images', 'disdev-item-images', 'free item icons for FiveM inventories (CC0).', 'icônes d’objets gratuites pour les inventaires FiveM (CC0).'],
   ['DisDev GTA5 Minigames', 'disdev-gta5-minigames', 'the GTA V minigames (hacking, drilling, safe cracking) for FiveM developers (MIT).', 'les minijeux de GTA V (piratage, perçage, coffre-fort) pour les développeurs FiveM (MIT).'],
   ['DisDev ox_target', 'disdev-ox-target', 'proximity prompts for ox_target: walk up and press E (MIT).', 'invites de proximité pour ox_target : approchez-vous et appuyez sur E (MIT).'],
+  ['DisDev Vehicles', 'disdev-vehicles', 'keys, locks, doors, seats, trunks, theft and fuel for FiveM vehicles (MIT).', 'clés, verrouillage, portes, sièges, coffres, vol et carburant pour les véhicules FiveM (MIT).'],
 ];
 const MORE = MORE_ALL.filter((m) => m[1] !== 'disdev-item-images');
 

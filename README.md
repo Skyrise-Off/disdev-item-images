@@ -116,6 +116,7 @@ Free and open source projects from the same team:
 - [DisDev GTA Docs](https://github.com/Skyrise-Off/disdev-gta-docs): documentation for FiveM developers: GTA V game data and FiveM essentials, in 14 languages (CC0).
 - [DisDev GTA5 Minigames](https://github.com/Skyrise-Off/disdev-gta5-minigames): the GTA V minigames (hacking, drilling, safe cracking) for FiveM developers (MIT).
 - [DisDev ox_target](https://github.com/Skyrise-Off/disdev-ox-target): proximity prompts for ox_target: walk up and press E (MIT).
+- [DisDev Vehicles](https://github.com/Skyrise-Off/disdev-vehicles): keys, locks, doors, seats, trunks, theft and fuel for FiveM vehicles (MIT).
 
 ## Credits
 
