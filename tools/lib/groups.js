@@ -15,7 +15,7 @@ const GROUPS = [
 const SUBGROUPS = {
   clothing: [
     ['wear', ['bandana', 'balaclava', 'gloves', 'sunglasses', 'backpack']],
-    ['protection', ['hard_hat', 'safety_vest', 'armor_vest', 'gas_mask', 'welding_mask']],
+    ['protection', ['hard_hat', 'safety_vest', 'armor_vest', 'gas_mask', 'welding_mask', 'safety_goggles', 'earmuffs']],
     ['sport', ['diving_gear', 'parachute', 'harness']],
   ],
   tools: [
@@ -24,7 +24,7 @@ const SUBGROUPS = {
     ['vehicle', ['sandpaper', 'gas_bottle', 'wheel_clamp', 'tow_strap', 'body_repair_kit', 'spray_gun', 'brake_fluid', 'coolant', 'tuning_chip', 'diagnostic_scanner', 'lug_wrench', 'steering_wheel', 'exhaust_pipe', 'air_filter', 'piston', 'alternator', 'radiator', 'license_plate', 'window_tint', 'neon_kit', 'headlight_bulb', 'transmission', 'advancedrepairkit', 'suspension_kit', 'wheel_rim', 'engine_block', 'turbocharger', 'tirerepairkit', 'repairkit', 'brake_pads', 'car_battery', 'spare_tire', 'tire', 'spark_plug', 'nitrous_bottle', 'jerry_can', 'brake_disc', 'car_jack', 'engine_oil', 'jumper_cables', 'oil_filter']],
     ['breakin', ['glass_cutter', 'slim_jim', 'lockpick_set', 'crowbar', 'bolt_cutters', 'breaching_charge', 'padlock', 'chain']],
     ['site', ['light_bulb', 'batteries', 'electrical_wire', 'spray_bottle', 'sponge', 'mop', 'bucket', 'ladder', 'duct_tape', 'paint_bucket', 'paint_roller', 'spray_can', 'traffic_cone', 'hose', 'tape_measure']],
-    ['outdoor', ['headlamp', 'flare', 'hoe', 'garden_shears', 'seed_packet', 'rake', 'pitchfork', 'watering_can', 'fire_extinguisher', 'flashlight', 'lantern', 'tent', 'sleeping_bag', 'umbrella', 'compass', 'cleaningkit', 'rope_coil']],
+    ['outdoor', ['headlamp', 'flare', 'hoe', 'garden_shears', 'seed_packet', 'rake', 'pitchfork', 'watering_can', 'fire_extinguisher', 'flashlight', 'lantern', 'tent', 'sleeping_bag', 'umbrella', 'compass', 'cleaningkit', 'rope_coil', 'canteen', 'camping_stove', 'firework_rocket', 'dumbbell', 'skateboard', 'soccer_ball', 'golf_club', 'golf_ball']],
   ],
   electronics: [
     ['phones', ['phone', 'ifruit_phone', 'laptop', 'tablet_black', 'tablet_blue', 'tablet_green', 'tablet_pink', 'tablet_rugged', 'tablet_silver', 'tablet_yellow']],
@@ -50,9 +50,9 @@ const SUBGROUPS = {
     ['alcohol', ['jakeys_lager', 'barracho_beer', 'am_beer', 'patriot_beer', 'benedict_beer', 'dusche_gold_beer', 'stronzo_beer', 'beer_bottle', 'logger_beer', 'pisswasser', 'bleuterd_champagne', 'cherenkov_vodka', 'richards_whiskey', 'whiskey_bottle', 'wine_bottle', 'spirits_crate', 'cocktail']],
   ],
   medical: [
-    ['firstaid', ['bandage', 'bandaid_box', 'gauze', 'first_aid_kit', 'medikit', 'tourniquet', 'splint', 'ice_pack']],
-    ['medicine', ['painkillers', 'pill_blister', 'pill_bottle', 'inhaler', 'eye_drops', 'epinephrine_pen', 'syringe']],
-    ['equipment', ['blood_bag', 'defibrillator', 'stethoscope', 'stretcher', 'thermometer', 'surgical_mask', 'crutch', 'walking_cane', 'saline_bag', 'neck_brace', 'oxygen_tank', 'medical_scissors']],
+    ['firstaid', ['bandage', 'bandaid_box', 'gauze', 'first_aid_kit', 'medikit', 'tourniquet', 'splint', 'ice_pack', 'arm_sling', 'suture_kit']],
+    ['medicine', ['painkillers', 'pill_blister', 'pill_bottle', 'inhaler', 'eye_drops', 'epinephrine_pen', 'syringe', 'morphine']],
+    ['equipment', ['blood_bag', 'defibrillator', 'stethoscope', 'stretcher', 'thermometer', 'surgical_mask', 'crutch', 'walking_cane', 'saline_bag', 'neck_brace', 'oxygen_tank', 'medical_scissors', 'ems_bag', 'wheelchair', 'arm_cast', 'scalpel', 'tweezers', 'medical_gloves']],
   ],
   documents: [
     ['identity', ['id_card', 'driver_license', 'passport', 'weapon_license', 'police_badge', 'wallet']],

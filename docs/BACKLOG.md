@@ -11,38 +11,14 @@ Want one of these faster, or one that is missing? [Request an icon](https://gith
 
 ## To make, in order
 
-Resume at row 57 (`canteen`, to make again without a background: the first one was removed on 17/12 because it kept a white background), then row 58 (`camping_stove`). ChatGPT image quota was exhausted on 15/12 (back after about 17:05).
+Resume at row 76 (`medical_tape`). 19 icons were made on 17/12 (rows 57 to 75; `canteen` redone with a transparent background).
 
 Brand rows: the wiki page is only used to check the logo and the pack. Generic rows: no logo, no text, no real brand.
 
-### Everyday objects: Tools (66)
+### Everyday objects: Medical (11)
 
 | # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
 |---|---|---|---|---|---|
-| 57 | `canteen` | `tools` · Safety and outdoor | olive green military canteen in a canvas pouch with a screw cap, fully transparent background (remake) |  |  |
-| 58 | `camping_stove` | `tools` · Safety and outdoor | small portable camping stove with a blue gas cartridge |  |  |
-| 59 | `safety_goggles` | `clothing` · Protective gear | clear safety goggles with a grey strap |  |  |
-| 60 | `earmuffs` | `clothing` · Protective gear | yellow ear defenders with a black headband |  |  |
-| 61 | `firework_rocket` | `tools` · Safety and outdoor | red and gold firework rocket on a wooden stick |  |  |
-| 62 | `dumbbell` | `tools` · Safety and outdoor | black iron dumbbell with chrome handle |  |  |
-| 63 | `skateboard` | `tools` · Safety and outdoor | plain wooden skateboard, black grip tape, white wheels |  |  |
-| 64 | `soccer_ball` | `tools` · Safety and outdoor | classic black and white football |  |  |
-| 65 | `golf_club` | `tools` · Safety and outdoor | golf driver club, black head, grey grip |  |  |
-| 66 | `golf_ball` | `tools` · Safety and outdoor | white golf ball on a wooden tee |  |  |
-
-### Everyday objects: Medical (20)
-
-| # | File name | Category | Object (image prompt, no text) | GTA brand | Wiki |
-|---|---|---|---|---|---|
-| 67 | `morphine` | `medical` · Medicine | small glass vial of clear liquid with a grey rubber stopper |  |  |
-| 68 | `ems_bag` | `medical` · Equipment and mobility | red paramedic duffel bag with a white cross |  |  |
-| 69 | `wheelchair` | `medical` · Equipment and mobility | folding wheelchair, black seat, chrome frame |  |  |
-| 70 | `arm_sling` | `medical` · First aid | blue fabric arm sling with a shoulder strap |  |  |
-| 71 | `arm_cast` | `medical` · Equipment and mobility | white plaster arm cast |  |  |
-| 72 | `suture_kit` | `medical` · First aid | small open pouch with a curved needle, thread and forceps |  |  |
-| 73 | `scalpel` | `medical` · Equipment and mobility | surgical scalpel, steel handle, small blade |  |  |
-| 74 | `tweezers` | `medical` · Equipment and mobility | pair of steel medical tweezers |  |  |
-| 75 | `medical_gloves` | `medical` · Equipment and mobility | pair of blue nitrile gloves |  |  |
 | 76 | `medical_tape` | `medical` · First aid | roll of white medical tape |  |  |
 | 77 | `burn_cream` | `medical` · Medicine | white tube of cream with a blue cap, no text |  |  |
 | 78 | `antiseptic_spray` | `medical` · Medicine | small white spray bottle with a green cap, no text |  |  |

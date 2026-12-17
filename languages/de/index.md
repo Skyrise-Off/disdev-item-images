@@ -29,7 +29,7 @@ cards_everyday:
       - /images/clothing/balaclava.png
       - /images/clothing/armor_vest.png
       - /images/clothing/sunglasses.png
-    text: "Kleidung und Accessoires / Schutzausrüstung / Tauchen, Fallschirm und Klettern · 13 Items"
+    text: "Kleidung und Accessoires / Schutzausrüstung / Tauchen, Fallschirm und Klettern · 15 Items"
   - title: "Essen"
     icon: food
     url: /de/food/
@@ -61,7 +61,7 @@ cards_everyday:
       - /images/medical/medikit.png
       - /images/medical/bandage.png
       - /images/medical/syringe.png
-    text: "Erste Hilfe / Medikamente / Ausrüstung und Mobilität · 27 Items"
+    text: "Erste Hilfe / Medikamente / Ausrüstung und Mobilität · 36 Items"
 cards_jobs: 
   - title: "Werkzeuge"
     icon: tools
@@ -70,7 +70,7 @@ cards_jobs:
       - /images/tools/power_drill.png
       - /images/tools/wrench.png
       - /images/tools/crowbar.png
-    text: "Handwerkzeug / Elektrowerkzeug und Schweißen / Fahrzeug und Mechanik / Einbruch und Sicherheit / Farbe und Baustelle / Schutz und Outdoor · 101 Items"
+    text: "Handwerkzeug / Elektrowerkzeug und Schweißen / Fahrzeug und Mechanik / Einbruch und Sicherheit / Farbe und Baustelle / Schutz und Outdoor · 109 Items"
   - title: "Elektronik"
     icon: electronics
     url: /de/electronics/
@@ -150,7 +150,7 @@ Kostenlose Item-Icons für FiveM-Inventare.
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**453** Icons für **ox_inventory**, **qb-inventory** und jedes FiveM-Inventar. PNG 256 × 256, transparenter Hintergrund, Dateiname = Item-Name. Kostenlos unter CC0 1.0 (gemeinfrei), keine Namensnennung nötig.
+**472** Icons für **ox_inventory**, **qb-inventory** und jedes FiveM-Inventar. PNG 256 × 256, transparenter Hintergrund, Dateiname = Item-Name. Kostenlos unter CC0 1.0 (gemeinfrei), keine Namensnennung nötig.
 
 Wähle eine Kategorie oder [sieh dir alle Items an]({{ '/de/all/' | relative_url }}). Klicke auf ein Icon, um es groß zu sehen, herunterzuladen oder seine Item-Definition für ox_inventory, QBCore oder ESX zu kopieren.
 

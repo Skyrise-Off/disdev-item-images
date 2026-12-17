@@ -6,6 +6,8 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 
 ## [Unreleased]
 
+## [3.0.0] - 2026-12-17
+
 ### Changed
 
 - **Icons moved to the category of what they are (file paths change: the next release is 3.0.0).** 17 icons and their full-size pictures:
@@ -23,10 +25,14 @@ new icons make a minor release (1.1.0, 1.2.0…), fixes to existing icons or to 
 ### Added
 
 - `tools/check-transparency.js`, run by `node tools/build.js`: every icon and full-size picture must have transparent corners and border and no light backdrop left around the object. It reads PNG files without any dependency (`tools/lib/png.js`).
+- 19 icons, each with its full-size picture:
+  - Tools: `canteen` (made again with a transparent background), `camping_stove`, `firework_rocket`, `dumbbell`, `skateboard`, `soccer_ball`, `golf_club`, `golf_ball`;
+  - Clothing: `safety_goggles`, `earmuffs`;
+  - Medical: `morphine`, `ems_bag`, `wheelchair`, `arm_sling`, `arm_cast`, `suture_kit`, `scalpel`, `tweezers`, `medical_gloves`.
 
 ### Removed
 
-- `canteen` (Tools) and its full-size picture: it kept a white background. It is back in `docs/BACKLOG.md` (row 57) to be made again with a transparent background.
+- The first `canteen` and its full-size picture: it kept a white background. It was made again with a transparent background (see Added).
 
 ## [2.8.0] - 2026-12-15
 

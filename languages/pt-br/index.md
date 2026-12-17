@@ -29,7 +29,7 @@ cards_everyday:
       - /images/clothing/balaclava.png
       - /images/clothing/armor_vest.png
       - /images/clothing/sunglasses.png
-    text: "Roupas e acessórios / Equipamento de proteção / Mergulho, paraquedas e escalada · 13 itens"
+    text: "Roupas e acessórios / Equipamento de proteção / Mergulho, paraquedas e escalada · 15 itens"
   - title: "Comida"
     icon: food
     url: /pt-br/food/
@@ -61,7 +61,7 @@ cards_everyday:
       - /images/medical/medikit.png
       - /images/medical/bandage.png
       - /images/medical/syringe.png
-    text: "Primeiros socorros / Medicamentos / Equipamento e mobilidade · 27 itens"
+    text: "Primeiros socorros / Medicamentos / Equipamento e mobilidade · 36 itens"
 cards_jobs: 
   - title: "Ferramentas"
     icon: tools
@@ -70,7 +70,7 @@ cards_jobs:
       - /images/tools/power_drill.png
       - /images/tools/wrench.png
       - /images/tools/crowbar.png
-    text: "Ferramentas manuais / Ferramentas elétricas e solda / Veículo e mecânica / Arrombamento e segurança / Tinta e obra / Segurança e ar livre · 101 itens"
+    text: "Ferramentas manuais / Ferramentas elétricas e solda / Veículo e mecânica / Arrombamento e segurança / Tinta e obra / Segurança e ar livre · 109 itens"
   - title: "Eletrônicos"
     icon: electronics
     url: /pt-br/electronics/
@@ -150,7 +150,7 @@ cards_crime:
 
 <p class="repo-stats"><a href="https://github.com/Skyrise-Off/disdev-item-images/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/v/release/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Release" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Stars" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/forks/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Forks" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/watchers/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Watchers" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Last commit" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/commit-activity" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Commit activity" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Repository size" height="20" loading="lazy"></a><a href="https://github.com/Skyrise-Off/disdev-item-images/graphs/contributors" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/contributors/Skyrise-Off/disdev-item-images?style=flat-square&amp;labelColor=23252f&amp;color=7c3aed" alt="Contributors" height="20" loading="lazy"></a></p>
 
-**453** ícones para **ox_inventory**, **qb-inventory** e qualquer inventário de FiveM. PNG 256 × 256, fundo transparente, nome do arquivo = nome do item. Grátis sob CC0 1.0 (domínio público), sem crédito obrigatório.
+**472** ícones para **ox_inventory**, **qb-inventory** e qualquer inventário de FiveM. PNG 256 × 256, fundo transparente, nome do arquivo = nome do item. Grátis sob CC0 1.0 (domínio público), sem crédito obrigatório.
 
 Escolha uma categoria ou [veja todos os itens]({{ '/pt-br/all/' | relative_url }}). Clique em um ícone para vê-lo grande, baixá-lo ou copiar a definição do item para ox_inventory, QBCore ou ESX.
 
